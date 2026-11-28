@@ -1,0 +1,105 @@
+Starting evaluate with generation batch size 16
+0it [00:00, ?it/s]14it [00:00, 130.32it/s]20it [00:00, 138.72it/s]
+poor ground truth conformers: Cn1c(NC(=O)C[n+]2cc(-c3ccc(Cl)cc3)n3c2CCC3)cc(=O)n(C)c1=O
+  0%|          | 0/951 [00:00<?, ?it/s]  1%|▏         | 12/951 [00:00<00:08, 116.90it/s]  3%|▎         | 24/951 [00:00<00:08, 112.54it/s]  4%|▍         | 39/951 [00:00<00:07, 128.65it/s]  6%|▌         | 53/951 [00:00<00:06, 132.74it/s]  8%|▊         | 80/951 [00:00<00:04, 180.77it/s] 12%|█▏        | 115/951 [00:00<00:03, 232.10it/s] 15%|█▍        | 142/951 [00:00<00:03, 226.06it/s] 20%|█▉        | 186/951 [00:00<00:02, 289.24it/s] 25%|██▍       | 237/951 [00:00<00:02, 354.44it/s] 30%|██▉       | 284/951 [00:01<00:01, 388.07it/s] 36%|███▌      | 344/951 [00:01<00:01, 450.73it/s] 42%|████▏     | 400/951 [00:01<00:01, 482.28it/s] 48%|████▊     | 459/951 [00:01<00:00, 513.18it/s] 54%|█████▍    | 513/951 [00:01<00:00, 520.62it/s] 60%|█████▉    | 568/951 [00:01<00:00, 529.01it/s] 66%|██████▌   | 627/951 [00:01<00:00, 547.17it/s] 72%|███████▏  | 683/951 [00:01<00:00, 550.77it/s] 78%|███████▊  | 739/951 [00:01<00:00, 539.95it/s] 84%|████████▍ | 799/951 [00:01<00:00, 555.50it/s] 91%|█████████ | 863/951 [00:02<00:00, 579.69it/s] 97%|█████████▋| 922/951 [00:02<00:00, 579.85it/s]100%|██████████| 951/951 [00:02<00:00, 431.52it/s]
+threshold 0.0
+Recall Coverage: Mean = 0.00, Median = 0.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 0.00, Median = 0.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.125
+Recall Coverage: Mean = 8.69, Median = 0.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 6.80, Median = 0.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.25
+Recall Coverage: Mean = 15.97, Median = 3.29
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 13.93, Median = 1.64
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.375
+Recall Coverage: Mean = 31.61, Median = 19.74
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 24.03, Median = 12.17
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.5
+Recall Coverage: Mean = 45.15, Median = 38.60
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 35.05, Median = 24.32
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.625
+Recall Coverage: Mean = 59.53, Median = 58.62
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 47.40, Median = 34.48
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.75
+Recall Coverage: Mean = 70.23, Median = 70.27
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 59.86, Median = 58.62
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 0.875
+Recall Coverage: Mean = 79.93, Median = 82.76
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 70.48, Median = 73.68
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.0
+Recall Coverage: Mean = 88.65, Median = 90.74
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 77.95, Median = 82.46
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.125
+Recall Coverage: Mean = 95.18, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 83.99, Median = 90.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.25
+Recall Coverage: Mean = 98.14, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 89.18, Median = 96.55
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.375
+Recall Coverage: Mean = 98.90, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 92.23, Median = 97.70
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.5
+Recall Coverage: Mean = 99.34, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 94.64, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.625
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 95.93, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.75
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 97.68, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 1.875
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 98.43, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 2.0
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 99.04, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 2.125
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 99.35, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 2.25
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 99.35, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+threshold 2.375
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.5744, Median = 0.6057
+Precision Coverage: Mean = 99.45, Median = 100.00
+Precision AMR: Mean = 0.7083, Median = 0.7673
+19 conformer sets compared 0 model failures 0 additional failures

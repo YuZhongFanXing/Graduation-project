@@ -1,0 +1,55 @@
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "stages": {
+    "initial": {
+      "median_energy_kcal_mol": 110.43802712248186,
+      "median_nearest_reference_rmsd_angstrom": 0.7290496058701732
+    },
+    "sampled": {
+      "median_energy_kcal_mol": 98.39276971445636,
+      "median_nearest_reference_rmsd_angstrom": 0.8056004053115347
+    },
+    "torsion_optimized": {
+      "median_energy_kcal_mol": 77.94727139120369,
+      "median_nearest_reference_rmsd_angstrom": 0.7376959917748119
+    },
+    "torsion_fixed_relaxed": {
+      "median_energy_kcal_mol": 40.048985952313316,
+      "median_nearest_reference_rmsd_angstrom": 0.657000294975483
+    },
+    "fully_relaxed": {
+      "median_energy_kcal_mol": 37.567005412057625,
+      "median_nearest_reference_rmsd_angstrom": 0.6019879393955005
+    }
+  },
+  "paired_changes": {
+    "initial_to_sampled": {
+      "median_energy_change_kcal_mol": -8.33911274194465,
+      "median_nearest_reference_rmsd_change_angstrom": 0.0,
+      "fraction_energy_decreased": 0.87,
+      "fraction_rmsd_improved": 0.43
+    },
+    "sampled_to_torsion_optimized": {
+      "median_energy_change_kcal_mol": -10.497770508672879,
+      "median_nearest_reference_rmsd_change_angstrom": -0.05314350183078875,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.6
+    },
+    "torsion_optimized_to_torsion_fixed_relaxed": {
+      "median_energy_change_kcal_mol": -37.91248739348734,
+      "median_nearest_reference_rmsd_change_angstrom": -0.037440980264435555,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.65
+    },
+    "torsion_fixed_relaxed_to_fully_relaxed": {
+      "median_energy_change_kcal_mol": -1.2948657238471526,
+      "median_nearest_reference_rmsd_change_angstrom": -0.011545840202494495,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.54
+    }
+  },
+  "torsion_optimization_converged": 96,
+  "torsion_fixed_relaxation_converged": 24,
+  "full_relaxation_converged": 100
+}

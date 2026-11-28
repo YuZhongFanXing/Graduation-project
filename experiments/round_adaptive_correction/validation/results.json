@@ -1,0 +1,306 @@
+{
+  "molecules": [
+    {
+      "id": "d2-row0337",
+      "smiles": "CN1N=C2c3ccccc3CCC[C@@H]2[C@H]1c1ccc(F)cc1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          1,
+          14,
+          15,
+          16
+        ]
+      ],
+      "reference_seconds": 22.695983225479722
+    },
+    {
+      "id": "d2-row0528",
+      "smiles": "COc1ccc2[nH]c3c(c2c1)[C@@H]1CCN2C(=O)CCC[C@H](C3)[C@H]12",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "reference_seconds": 23.62210424989462
+    },
+    {
+      "id": "d3-row0005",
+      "smiles": "C1CCN(c2nc(N3CCCCC3)nc(N3CCNCC3)n2)CC1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "reference_seconds": 33.09717294946313
+    },
+    {
+      "id": "d3-row0094",
+      "smiles": "C[C@@]1(C)CC(=O)C2=C(C1)N=C1SCCC(=O)N1[C@H]2c1ccccc1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          6,
+          17,
+          18,
+          19
+        ]
+      ],
+      "reference_seconds": 23.127225559204817
+    },
+    {
+      "id": "d4-row0026",
+      "smiles": "CC(=O)N1CCN(C(=O)c2ccc3c(c2)S(=O)(=O)c2ccccc2C3=O)CC1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 21,
+      "reference_dihedrals": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          8,
+          7,
+          6,
+          5
+        ],
+        [
+          10,
+          9,
+          7,
+          6
+        ]
+      ],
+      "reference_seconds": 329.92780456878245
+    },
+    {
+      "id": "d4-row0054",
+      "smiles": "CC(C)(C)n1cn[nH]c1=S",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 20,
+      "reference_dihedrals": [
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "reference_seconds": 54.69229698367417
+    }
+  ],
+  "means": [
+    {
+      "method": "uncorrected",
+      "budget": 0,
+      "js_distance": 0.47570623200744316,
+      "state_mae": 0.17246998084401322,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.0,
+      "total_seconds": 12.777603958547115,
+      "energy_evaluations": 0.0
+    },
+    {
+      "method": "fixed",
+      "budget": 8,
+      "js_distance": 0.3375999962697071,
+      "state_mae": 0.13437696506011237,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.13715488811333973,
+      "total_seconds": 12.914758846660455,
+      "accepted_fraction": 0.2695068359375,
+      "energy_evaluations": 4608.0
+    },
+    {
+      "method": "adaptive",
+      "budget": 8,
+      "js_distance": 0.3282246024021748,
+      "state_mae": 0.13086819154796958,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.13782351420571406,
+      "total_seconds": 12.91542747275283,
+      "accepted_fraction": 0.27702229817708335,
+      "energy_evaluations": 4608.0
+    },
+    {
+      "method": "round_random",
+      "budget": 8,
+      "js_distance": 0.34109822535508666,
+      "state_mae": 0.13571059526948684,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.13807995558405917,
+      "total_seconds": 12.915683914131174,
+      "accepted_fraction": 0.2673583984375,
+      "energy_evaluations": 4608.0
+    },
+    {
+      "method": "round_adaptive",
+      "budget": 8,
+      "js_distance": 0.31823589508734185,
+      "state_mae": 0.12560336954721307,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.13933904025082786,
+      "total_seconds": 12.916942998797943,
+      "accepted_fraction": 0.28970540364583336,
+      "energy_evaluations": 4608.0
+    },
+    {
+      "method": "fixed",
+      "budget": 20,
+      "js_distance": 0.25105131418021653,
+      "state_mae": 0.11116878147543513,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.31918374641487995,
+      "total_seconds": 13.096787704961995,
+      "accepted_fraction": 0.22107584635416666,
+      "energy_evaluations": 10752.0
+    },
+    {
+      "method": "adaptive",
+      "budget": 20,
+      "js_distance": 0.24771562179075898,
+      "state_mae": 0.11069601178403175,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.3206652075673143,
+      "total_seconds": 13.098269166114429,
+      "accepted_fraction": 0.22314290364583333,
+      "energy_evaluations": 10752.0
+    },
+    {
+      "method": "round_random",
+      "budget": 20,
+      "js_distance": 0.26678350920300514,
+      "state_mae": 0.11649154259189312,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.32002137222637733,
+      "total_seconds": 13.097625330773493,
+      "accepted_fraction": 0.21708333333333335,
+      "energy_evaluations": 10752.0
+    },
+    {
+      "method": "round_adaptive",
+      "budget": 20,
+      "js_distance": 0.23737626926521738,
+      "state_mae": 0.10940366039911768,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.3213234329285721,
+      "total_seconds": 13.098927391475687,
+      "accepted_fraction": 0.2297639973958333,
+      "energy_evaluations": 10752.0
+    },
+    {
+      "method": "fixed",
+      "budget": 40,
+      "js_distance": 0.21956934576388673,
+      "state_mae": 0.10941806986013412,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.6140607696337005,
+      "total_seconds": 13.391664728180816,
+      "accepted_fraction": 0.18793701171875002,
+      "energy_evaluations": 20992.0
+    },
+    {
+      "method": "adaptive",
+      "budget": 40,
+      "js_distance": 0.2202503252900517,
+      "state_mae": 0.10901037419561521,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.6185087038824956,
+      "total_seconds": 13.39611266242961,
+      "accepted_fraction": 0.18790608723958335,
+      "energy_evaluations": 20992.0
+    },
+    {
+      "method": "round_random",
+      "budget": 40,
+      "js_distance": 0.23676845510717898,
+      "state_mae": 0.11238515397860323,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.6167440010234714,
+      "total_seconds": 13.394347959570586,
+      "accepted_fraction": 0.1851033528645833,
+      "energy_evaluations": 20992.0
+    },
+    {
+      "method": "round_adaptive",
+      "budget": 40,
+      "js_distance": 0.22673113886168184,
+      "state_mae": 0.11032688327373988,
+      "diffusion_seconds": 12.777603958547115,
+      "correction_seconds": 0.6261056324467063,
+      "total_seconds": 13.403709590993822,
+      "accepted_fraction": 0.1912150065104167,
+      "energy_evaluations": 20992.0
+    }
+  ],
+  "paired_bootstrap": {
+    "js_distance_round_adaptive_minus_adaptive": {
+      "mean_difference": -0.010339352525541589,
+      "ci95": [
+        -0.013039215709483482,
+        -0.007726473971066571
+      ]
+    },
+    "js_distance_round_adaptive_minus_round_random": {
+      "mean_difference": -0.029407239937787696,
+      "ci95": [
+        -0.03255544317769349,
+        -0.026299438289660967
+      ]
+    },
+    "js_distance_round_adaptive_minus_fixed": {
+      "mean_difference": -0.0136750449149991,
+      "ci95": [
+        -0.016261518982940225,
+        -0.011101657415072613
+      ]
+    },
+    "state_mae_round_adaptive_minus_adaptive": {
+      "mean_difference": -0.0012923513849140843,
+      "ci95": [
+        -0.0024139001216509537,
+        -0.000127227480326157
+      ]
+    },
+    "state_mae_round_adaptive_minus_round_random": {
+      "mean_difference": -0.007087882192775436,
+      "ci95": [
+        -0.008844747917815492,
+        -0.005348227129883167
+      ]
+    },
+    "state_mae_round_adaptive_minus_fixed": {
+      "mean_difference": -0.0017651210763174599,
+      "ci95": [
+        -0.0028779012078507847,
+        -0.0006995084236767278
+      ]
+    }
+  }
+}

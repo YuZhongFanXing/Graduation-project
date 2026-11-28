@@ -1,0 +1,8 @@
+best_model.pt: OK
+model_parameters.yml: OK
+CUDA device: NVIDIA H200
+CCCC
+0 rotable_bonds=3 n_confs=8 CCCC
+Generated conformers for 1 molecules
+Verified 8 CCCC conformers
+MMFF94s energy range: 0.664114 to 8.654001 kcal/mol

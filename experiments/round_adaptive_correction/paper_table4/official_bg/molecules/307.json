@@ -1,0 +1,9 @@
+{
+  "smiles": "N#C/C(=C\\c1ccc(N2CCOCC2)o1)C(=O)NC1CCCCC1",
+  "seed": 2026,
+  "rotors": 7,
+  "importance_ess": 2.0343863242339584,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 160,
+  "elapsed_seconds": 2.1234472151845694
+}

@@ -1,0 +1,9 @@
+{
+  "smiles": "COc1ccc(S(=O)(=O)N2CCN(c3ccccn3)CC2)c(OC)c1",
+  "seed": 2026,
+  "rotors": 7,
+  "importance_ess": 5.7512270138195785,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 160,
+  "elapsed_seconds": 2.0976620595902205
+}

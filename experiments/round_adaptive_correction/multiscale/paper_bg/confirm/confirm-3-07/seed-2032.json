@@ -1,0 +1,9 @@
+{
+  "smiles": "O=c1[nH]cnc2c1ncn2Cc1ccc([N+](=O)[O-])cc1",
+  "seed": 2032,
+  "rotors": 3,
+  "importance_ess": 17.325964716028462,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 80,
+  "elapsed_seconds": 1.3382031563669443
+}

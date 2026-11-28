@@ -1,0 +1,23 @@
+[
+  {
+    "csv_row": 328,
+    "smiles": "CN(Cc1ccccc1)C(=O)c1ccc([N+](=O)[O-])o1",
+    "status": "undefined_torsion_coordinates",
+    "generated": 8,
+    "references": 4,
+    "energy_evaluations": 0,
+    "acceptance": null,
+    "baseline": {
+      "recall_coverage": 0.75,
+      "recall_amr": 0.4433217486087169,
+      "precision_coverage": 0.5,
+      "precision_amr": 0.842221252597154
+    },
+    "corrected": {
+      "recall_coverage": 0.75,
+      "recall_amr": 0.4433217486087169,
+      "precision_coverage": 0.5,
+      "precision_amr": 0.842221252597154
+    }
+  }
+]

@@ -1,0 +1,7 @@
+d2-row0337 CN1N=C2c3ccccc3CCC[C@@H]2[C@H]1c1ccc(F)cc1
+2^16: between=[0.00077 0.00017], refinement=[inf inf]
+2^17: between=[4.8e-04 5.0e-05], refinement=[0.00034 0.     ]
+d2-row0528 COc1ccc2[nH]c3c(c2c1)[C@@H]1CCN2C(=O)CCC[C@H](C3)[C@H]12
+2^16: between=[0.00154 0.     ], refinement=[inf inf]
+2^17: between=[0.00076 0.     ], refinement=[0.00065 0.     ]
+Prepared 2 dimension-2 references, exclusions: []

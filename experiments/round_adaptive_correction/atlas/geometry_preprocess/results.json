@@ -1,0 +1,117 @@
+{
+  "pilot_selected": 100,
+  "evaluated": 2,
+  "metrics": {
+    "preprocessed_baseline": {
+      "recall_coverage": {
+        "raw_mean": 62.5,
+        "final_mean": 79.16666666666667,
+        "change_from_raw": 16.666666666666668,
+        "paired": 2
+      },
+      "recall_amr": {
+        "raw_mean": 0.5462123545531412,
+        "final_mean": 0.488773523260594,
+        "change_from_raw": -0.05743883129254723,
+        "paired": 2
+      },
+      "precision_coverage": {
+        "raw_mean": 49.16666666666667,
+        "final_mean": 57.08333333333333,
+        "change_from_raw": 7.916666666666669,
+        "paired": 2
+      },
+      "precision_amr": {
+        "raw_mean": 0.6885600490285348,
+        "final_mean": 0.5880853085222288,
+        "change_from_raw": -0.100474740506306,
+        "paired": 2
+      }
+    },
+    "fixed": {
+      "recall_coverage": {
+        "raw_mean": 62.5,
+        "final_mean": 79.16666666666667,
+        "change_from_raw": 16.666666666666668,
+        "paired": 2
+      },
+      "recall_amr": {
+        "raw_mean": 0.5462123545531412,
+        "final_mean": 0.5183400742486157,
+        "change_from_raw": -0.027872280304525543,
+        "paired": 2
+      },
+      "precision_coverage": {
+        "raw_mean": 49.16666666666667,
+        "final_mean": 57.08333333333333,
+        "change_from_raw": 7.916666666666669,
+        "paired": 2
+      },
+      "precision_amr": {
+        "raw_mean": 0.6885600490285348,
+        "final_mean": 0.599358144451389,
+        "change_from_raw": -0.08920190457714583,
+        "paired": 2
+      }
+    },
+    "difference": {
+      "recall_coverage": {
+        "raw_mean": 62.5,
+        "final_mean": 78.33333333333333,
+        "change_from_raw": 15.833333333333332,
+        "paired": 2
+      },
+      "recall_amr": {
+        "raw_mean": 0.5462123545531412,
+        "final_mean": 0.4780783346536955,
+        "change_from_raw": -0.06813401989944573,
+        "paired": 2
+      },
+      "precision_coverage": {
+        "raw_mean": 49.16666666666667,
+        "final_mean": 56.25,
+        "change_from_raw": 7.083333333333333,
+        "paired": 2
+      },
+      "precision_amr": {
+        "raw_mean": 0.6885600490285348,
+        "final_mean": 0.5829972152868772,
+        "change_from_raw": -0.1055628337416577,
+        "paired": 2
+      }
+    },
+    "atlas_p50_s30_b2": {
+      "recall_coverage": {
+        "raw_mean": 62.5,
+        "final_mean": 79.16666666666667,
+        "change_from_raw": 16.666666666666668,
+        "paired": 2
+      },
+      "recall_amr": {
+        "raw_mean": 0.5462123545531412,
+        "final_mean": 0.4842605698206105,
+        "change_from_raw": -0.06195178473253074,
+        "paired": 2
+      },
+      "precision_coverage": {
+        "raw_mean": 49.16666666666667,
+        "final_mean": 70.0,
+        "change_from_raw": 20.833333333333336,
+        "paired": 2
+      },
+      "precision_amr": {
+        "raw_mean": 0.6885600490285348,
+        "final_mean": 0.5287879571960495,
+        "change_from_raw": -0.15977209183248534,
+        "paired": 2
+      }
+    }
+  },
+  "note": "Exploratory preprocessing; MMFF minimization cost is additional and shared by all three methods",
+  "preprocessing": {
+    "converged_chains": 129,
+    "total_chains": 132,
+    "seconds": 11.842473395168781,
+    "maximum_torsion_shift_degrees": 1.000373781105262
+  }
+}

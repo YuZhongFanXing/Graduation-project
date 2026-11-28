@@ -1,0 +1,7 @@
+best_model.pt: OK
+model_parameters.yml: OK
+CCCC
+0 rotable_bonds=3 n_confs=8 CCCC
+Generated conformers for 1 molecules
+Verified 8 CCCC conformers
+MMFF94s energy range: -0.236492 to 6.216048 kcal/mol

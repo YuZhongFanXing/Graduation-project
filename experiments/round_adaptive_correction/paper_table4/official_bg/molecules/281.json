@@ -1,0 +1,9 @@
+{
+  "smiles": "Cc1sc2ncnc(NCC[NH+]3CCOCC3)c2c1C",
+  "seed": 2026,
+  "rotors": 6,
+  "importance_ess": 5.224114230650769,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 140,
+  "elapsed_seconds": 1.788428595289588
+}

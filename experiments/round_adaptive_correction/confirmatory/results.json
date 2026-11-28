@@ -1,0 +1,1880 @@
+{
+  "molecules": [
+    {
+      "id": "d2-row0812",
+      "smiles": "Nc1ccc2nn(-c3ccc(Cl)cc3)nc2c1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "reference_seconds": 8.277111953124404
+    },
+    {
+      "id": "d2-row0815",
+      "smiles": "Nc1nc(-c2ccc3ccccc3c2)cs1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          5,
+          4,
+          3,
+          2
+        ]
+      ],
+      "reference_seconds": 8.520874667912722
+    },
+    {
+      "id": "d2-row0955",
+      "smiles": "O=C1c2ccccc2C(=O)N1Cc1ccco1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          1,
+          10,
+          11,
+          12
+        ],
+        [
+          10,
+          11,
+          12,
+          13
+        ]
+      ],
+      "reference_seconds": 8.412920765578747
+    },
+    {
+      "id": "d2-row0977",
+      "smiles": "O=c1c2ccccc2c2ccccc2c(=O)n1Cc1cccnc1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          1,
+          16,
+          17,
+          18
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "reference_seconds": 13.786452556028962
+    },
+    {
+      "id": "d2-row0989",
+      "smiles": "S=C1NC(c2ccccc2)=NCN1c1ccccc1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          12,
+          13,
+          14
+        ]
+      ],
+      "reference_seconds": 11.030147245153785
+    },
+    {
+      "id": "d2-row0997",
+      "smiles": "c1ccc([C@H]2C[C@@H]3C[C@@H](c4ccco4)N2O3)cc1",
+      "torsion_dimension": 2,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      "reference_seconds": 10.83854565396905
+    },
+    {
+      "id": "d3-row0569",
+      "smiles": "CSc1nc2c(c(=O)[nH]1)C(c1ccc(Br)cc1)CC(=O)N2",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          9,
+          10,
+          11
+        ]
+      ],
+      "reference_seconds": 10.877887602895498
+    },
+    {
+      "id": "d3-row0592",
+      "smiles": "Cc1c(C#N)c2ccccc2n1C",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_seconds": 6.333732990548015
+    },
+    {
+      "id": "d3-row0608",
+      "smiles": "Cc1cc(N2CCCCC2)nc2c(C)cccc12",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_seconds": 12.461683958768845
+    },
+    {
+      "id": "d3-row0609",
+      "smiles": "Cc1cc(N2CCOCC2)n2ncc(-c3ccc(Cl)cc3)c2n1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "reference_seconds": 14.038302429020405
+    },
+    {
+      "id": "d3-row0685",
+      "smiles": "Cc1ccc2oc(=O)cc(CN3CCOCC3)c2c1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "reference_seconds": 12.432098450139165
+    },
+    {
+      "id": "d3-row0732",
+      "smiles": "Cc1nn(-c2ccccc2)c2[nH]c(C(F)(F)F)cc(=O)c12",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "reference_seconds": 10.193377632647753
+    },
+    {
+      "id": "d3-row0759",
+      "smiles": "Cn1c(=O)cc(N)n(-c2ccccc2)c1=O",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          5,
+          7,
+          8,
+          9
+        ]
+      ],
+      "reference_seconds": 8.60280836187303
+    },
+    {
+      "id": "d3-row0801",
+      "smiles": "NC(=S)Nc1ccc2cn[nH]c2c1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          3,
+          1
+        ]
+      ],
+      "reference_seconds": 6.492432104423642
+    },
+    {
+      "id": "d3-row0824",
+      "smiles": "O=C([C@@H]1CCCN(c2ncnc3c2nc2n3CCCCC2)C1)N1CCCCC1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 19,
+      "reference_dihedrals": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          22,
+          23
+        ]
+      ],
+      "reference_seconds": 92.58497640863061
+    },
+    {
+      "id": "d3-row0952",
+      "smiles": "O=C1N(Cc2ccc(F)cc2)CCN1c1ccc(F)cc1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          13,
+          14,
+          15
+        ]
+      ],
+      "reference_seconds": 12.933951867744327
+    },
+    {
+      "id": "d3-row0960",
+      "smiles": "O=S(=O)(Cc1nc2ccccc2s1)c1ccccc1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          13,
+          14
+        ]
+      ],
+      "reference_seconds": 11.006743639707565
+    },
+    {
+      "id": "d3-row0965",
+      "smiles": "O=S(=O)(c1ccc(F)cc1)N1CCN(c2ccccn2)CC1",
+      "torsion_dimension": 3,
+      "reference_power_per_scramble": 18,
+      "reference_dihedrals": [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          11,
+          10,
+          1,
+          0
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "reference_seconds": 27.968889886513352
+    },
+    {
+      "id": "d4-row0617",
+      "smiles": "Cc1cc2c(c(=O)o1)[C@@H]([C@@H]1C=CCCC1)C(C#N)=C(N)O2",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 18,
+      "reference_dihedrals": [
+        [
+          4,
+          8,
+          9,
+          10
+        ],
+        [
+          8,
+          15,
+          16,
+          17
+        ]
+      ],
+      "reference_seconds": 24.417458068579435
+    },
+    {
+      "id": "d4-row0660",
+      "smiles": "Cc1ccc(NC(=S)c2nc3ccccc3[nH]2)cc1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 20,
+      "reference_dihedrals": [
+        [
+          6,
+          5,
+          4,
+          3
+        ],
+        [
+          7,
+          6,
+          5,
+          4
+        ],
+        [
+          5,
+          6,
+          8,
+          9
+        ]
+      ],
+      "reference_seconds": 100.45356911048293
+    },
+    {
+      "id": "d4-row0703",
+      "smiles": "Cc1ccccc1NC(=O)[C@H]1COc2ccccc2O1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 19,
+      "reference_dihedrals": [
+        [
+          8,
+          7,
+          6,
+          1
+        ],
+        [
+          9,
+          8,
+          7,
+          6
+        ],
+        [
+          7,
+          8,
+          10,
+          11
+        ]
+      ],
+      "reference_seconds": 54.48331490345299
+    },
+    {
+      "id": "d4-row0708",
+      "smiles": "Cc1cccn2c(=O)c3cc(C(=O)N4CCOCC4)n(C)c3nc12",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 18,
+      "reference_dihedrals": [
+        [
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          10,
+          11,
+          13,
+          14
+        ]
+      ],
+      "reference_seconds": 31.084435410797596
+    },
+    {
+      "id": "d4-row0763",
+      "smiles": "Cn1c(CN2CCN(c3cccc(Cl)c3)CC2)nc2ccccc21",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 18,
+      "reference_dihedrals": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "reference_seconds": 35.726652612909675
+    },
+    {
+      "id": "d4-row0770",
+      "smiles": "Cn1c2c(c(=O)n(C)c1=O)CN(Cc1ccco1)CN2",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 18,
+      "reference_dihedrals": [
+        [
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "reference_seconds": 24.341735063120723
+    },
+    {
+      "id": "d4-row0793",
+      "smiles": "N#Cc1sc2nc(-c3ccccc3)cc(C(F)(F)F)c2c1N",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 17,
+      "reference_dihedrals": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "reference_seconds": 10.199247470125556
+    },
+    {
+      "id": "d4-row0817",
+      "smiles": "Nc1nc(-c2ccco2)nn1C(=O)c1ccccc1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 22,
+      "reference_dihedrals": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          10,
+          11,
+          12
+        ],
+        [
+          10,
+          11,
+          13,
+          14
+        ]
+      ],
+      "reference_seconds": 345.67091277614236
+    },
+    {
+      "id": "d4-row0907",
+      "smiles": "O=C(Nc1cccc(-c2cc3ccccc3oc2=O)c1)c1ccc(Br)o1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 22,
+      "reference_dihedrals": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          20,
+          21
+        ]
+      ],
+      "reference_seconds": 506.46801439113915
+    },
+    {
+      "id": "d4-row0931",
+      "smiles": "O=C(O)[C@@H](O)c1ccccc1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 20,
+      "reference_dihedrals": [
+        [
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          6,
+          5,
+          3,
+          1
+        ]
+      ],
+      "reference_seconds": 45.37570612318814
+    },
+    {
+      "id": "d4-row0943",
+      "smiles": "O=C(Oc1ccc(-c2ccccc2)cc1)N1CCCCC1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 21,
+      "reference_dihedrals": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          15,
+          16
+        ]
+      ],
+      "reference_seconds": 251.14884060248733
+    },
+    {
+      "id": "d4-row0978",
+      "smiles": "O=c1c2cn[nH]c2nc(SCc2cc(=O)n3cc(Br)ccc3n2)n1-c1ccc(Br)cc1",
+      "torsion_dimension": 4,
+      "reference_power_per_scramble": 22,
+      "reference_dihedrals": [
+        [
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          1,
+          23,
+          24,
+          25
+        ]
+      ],
+      "reference_seconds": 614.7491406258196
+    }
+  ],
+  "means": [
+    {
+      "method": "uncorrected",
+      "budget": 0,
+      "js_distance": 0.5681243000660869,
+      "state_mae": 0.1842112161033716,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.0,
+      "total_seconds": 17.424366624793034,
+      "energy_evaluations": 0.0
+    },
+    {
+      "method": "fixed",
+      "budget": 8,
+      "js_distance": 0.3706179783766806,
+      "state_mae": 0.15053249461047052,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.10803893068805331,
+      "total_seconds": 17.532405555481088,
+      "accepted_fraction": 0.24654337565104156,
+      "energy_evaluations": 4607.999999999999
+    },
+    {
+      "method": "adaptive",
+      "budget": 8,
+      "js_distance": 0.3657980220326322,
+      "state_mae": 0.14911215681648995,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.1090148593868232,
+      "total_seconds": 17.53338148417986,
+      "accepted_fraction": 0.251797146267361,
+      "energy_evaluations": 4607.999999999999
+    },
+    {
+      "method": "round_random",
+      "budget": 8,
+      "js_distance": 0.3727421366759493,
+      "state_mae": 0.15122197910726604,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.10904944393162923,
+      "total_seconds": 17.53341606872466,
+      "accepted_fraction": 0.24501410590277764,
+      "energy_evaluations": 4607.999999999999
+    },
+    {
+      "method": "round_adaptive",
+      "budget": 8,
+      "js_distance": 0.3598471362062347,
+      "state_mae": 0.14642623045434985,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.11014270859563512,
+      "total_seconds": 17.534509333388666,
+      "accepted_fraction": 0.2588867187499999,
+      "energy_evaluations": 4607.999999999999
+    },
+    {
+      "method": "fixed",
+      "budget": 20,
+      "js_distance": 0.30274958488814857,
+      "state_mae": 0.13600045850496337,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.2492294564998397,
+      "total_seconds": 17.673596081292875,
+      "accepted_fraction": 0.21135687934027766,
+      "energy_evaluations": 10751.999999999996
+    },
+    {
+      "method": "adaptive",
+      "budget": 20,
+      "js_distance": 0.2999859907621997,
+      "state_mae": 0.13490608962265435,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.2518538948562409,
+      "total_seconds": 17.676220519649274,
+      "accepted_fraction": 0.2128594292534722,
+      "energy_evaluations": 10751.999999999996
+    },
+    {
+      "method": "round_random",
+      "budget": 20,
+      "js_distance": 0.3115515103821585,
+      "state_mae": 0.13759295934517277,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.252512921936189,
+      "total_seconds": 17.67687954672922,
+      "accepted_fraction": 0.20854112413194434,
+      "energy_evaluations": 10751.999999999996
+    },
+    {
+      "method": "round_adaptive",
+      "budget": 20,
+      "js_distance": 0.29422655587078383,
+      "state_mae": 0.13189907912940563,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.25368512795927617,
+      "total_seconds": 17.678051752752307,
+      "accepted_fraction": 0.2170958116319444,
+      "energy_evaluations": 10751.999999999996
+    },
+    {
+      "method": "fixed",
+      "budget": 40,
+      "js_distance": 0.26662561376848143,
+      "state_mae": 0.126461641803942,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.4865622916672791,
+      "total_seconds": 17.91092891646031,
+      "accepted_fraction": 0.18735609266493045,
+      "energy_evaluations": 20992.0
+    },
+    {
+      "method": "adaptive",
+      "budget": 40,
+      "js_distance": 0.2661204817425436,
+      "state_mae": 0.12590947662064825,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.4907889313426695,
+      "total_seconds": 17.915155556135705,
+      "accepted_fraction": 0.18744018554687494,
+      "energy_evaluations": 20992.0
+    },
+    {
+      "method": "round_random",
+      "budget": 40,
+      "js_distance": 0.2775990789752566,
+      "state_mae": 0.1287246734172728,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.494283668660662,
+      "total_seconds": 17.918650293453695,
+      "accepted_fraction": 0.18523708767361108,
+      "energy_evaluations": 20992.0
+    },
+    {
+      "method": "round_adaptive",
+      "budget": 40,
+      "js_distance": 0.2689587618179991,
+      "state_mae": 0.1236274368147156,
+      "diffusion_seconds": 17.424366624793034,
+      "correction_seconds": 0.4958169509811947,
+      "total_seconds": 17.920183575774228,
+      "accepted_fraction": 0.1887929958767361,
+      "energy_evaluations": 20992.0
+    }
+  ],
+  "paired_bootstrap": {
+    "8": {
+      "js_distance_round_adaptive_minus_adaptive": {
+        "molecules_improved": 21,
+        "molecule_differences": {
+          "d2-row0812": 0.0058699904055662345,
+          "d2-row0815": 0.003984427339445221,
+          "d2-row0955": -0.015517696745950776,
+          "d2-row0977": -0.025275545990111854,
+          "d2-row0989": -0.009079832021004031,
+          "d2-row0997": -0.010356593795964453,
+          "d3-row0569": -0.01765952708064723,
+          "d3-row0592": -0.009103805472567927,
+          "d3-row0608": -0.0028648602360825002,
+          "d3-row0609": -0.00936844111343424,
+          "d3-row0685": -0.004651479564173405,
+          "d3-row0732": -0.002549565487838612,
+          "d3-row0759": -0.018162816091973233,
+          "d3-row0801": 8.31408189249927e-05,
+          "d3-row0824": 0.0029703637149957386,
+          "d3-row0952": -0.012901507909132793,
+          "d3-row0960": -0.004573680537875347,
+          "d3-row0965": -0.005386837940648215,
+          "d4-row0617": -0.010907458863524308,
+          "d4-row0660": 0.0029908381572425536,
+          "d4-row0703": 0.0019872620111187956,
+          "d4-row0708": 0.0004477806757239855,
+          "d4-row0763": -0.002174968114767084,
+          "d4-row0770": 0.005391410161430343,
+          "d4-row0793": -0.006466098155219221,
+          "d4-row0817": -0.009690151985546602,
+          "d4-row0907": -0.00251633266412431,
+          "d4-row0931": 0.003587009378552747,
+          "d4-row0943": -0.011202944790906545,
+          "d4-row0978": -0.0007587170437980739
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 4,
+            "mean_difference": -0.008395875134669942
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.007014084741704399
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 7,
+            "mean_difference": -0.0024426976028181432
+          }
+        },
+        "mean_difference": -0.0059508858263974925,
+        "ci95": [
+          -0.009210545670101707,
+          -0.002710055397827249
+        ]
+      },
+      "js_distance_round_adaptive_minus_round_random": {
+        "molecules_improved": 22,
+        "molecule_differences": {
+          "d2-row0812": 0.006502950325905444,
+          "d2-row0815": -0.003836038440136319,
+          "d2-row0955": -0.03653179194863896,
+          "d2-row0977": -0.04784140597994487,
+          "d2-row0989": -0.018843271650242206,
+          "d2-row0997": -0.020241820130271447,
+          "d3-row0569": -0.03182697246069504,
+          "d3-row0592": 0.00032246351487023596,
+          "d3-row0608": -0.010807551140419558,
+          "d3-row0609": -0.023240435388040197,
+          "d3-row0685": -0.008076675766443792,
+          "d3-row0732": -0.004873903072855279,
+          "d3-row0759": -0.036126476986696285,
+          "d3-row0801": 0.0015244576903926832,
+          "d3-row0824": 0.0017048880214145857,
+          "d3-row0952": -0.024419218764973574,
+          "d3-row0960": -0.011763990963783732,
+          "d3-row0965": -0.011266814544411346,
+          "d4-row0617": -0.01923166595033209,
+          "d4-row0660": 0.00522644448814043,
+          "d4-row0703": 0.004998392512250527,
+          "d4-row0708": -0.0007020431529381366,
+          "d4-row0763": -0.0027035848128407645,
+          "d4-row0770": 0.00732966527757557,
+          "d4-row0793": -0.015746089935612946,
+          "d4-row0817": -0.015394013420483516,
+          "d4-row0907": -0.005646016563193112,
+          "d4-row0931": 0.0005479150992406701,
+          "d4-row0943": -0.01957136760159366,
+          "d4-row0978": -0.002894667341641577
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 5,
+            "mean_difference": -0.02013189630388806
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 9,
+            "mean_difference": -0.013237519155136775
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 8,
+            "mean_difference": -0.0053155859501190506
+          }
+        },
+        "mean_difference": -0.012895000469714623,
+        "ci95": [
+          -0.018648171224492673,
+          -0.00720958188003371
+        ]
+      },
+      "js_distance_round_adaptive_minus_fixed": {
+        "molecules_improved": 22,
+        "molecule_differences": {
+          "d2-row0812": 0.009008482579491531,
+          "d2-row0815": 0.0006408462614241467,
+          "d2-row0955": -0.030846168231395042,
+          "d2-row0977": -0.04351800038911925,
+          "d2-row0989": -0.013624640118026448,
+          "d2-row0997": -0.017451580102573895,
+          "d3-row0569": -0.029326390991382362,
+          "d3-row0592": -0.0014695110176668024,
+          "d3-row0608": -0.005145274916708164,
+          "d3-row0609": -0.020604754657091263,
+          "d3-row0685": -0.008266334616182919,
+          "d3-row0732": -0.004869180959494906,
+          "d3-row0759": -0.03197803545942204,
+          "d3-row0801": 0.003054068237946045,
+          "d3-row0824": 0.0021778827379709933,
+          "d3-row0952": -0.023312066989018713,
+          "d3-row0960": -0.01031462954354655,
+          "d3-row0965": -0.0093745272702219,
+          "d4-row0617": -0.02085729045347224,
+          "d4-row0660": 0.0035223500842171407,
+          "d4-row0703": 0.0054280945669082595,
+          "d4-row0708": -0.0001374641688992595,
+          "d4-row0763": -0.0025945838161746115,
+          "d4-row0770": 0.00603738280668763,
+          "d4-row0793": -0.010797105352402298,
+          "d4-row0817": -0.013525311849223625,
+          "d4-row0907": -0.005386230004489784,
+          "d4-row0931": 0.0022113781917487752,
+          "d4-row0943": -0.018068531819603433,
+          "d4-row0978": -0.002572130876129264
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 4,
+            "mean_difference": -0.01596517666669983
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.011619062953734882
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 8,
+            "mean_difference": -0.004728286890902726
+          }
+        },
+        "mean_difference": -0.010770842170445808,
+        "ci95": [
+          -0.01630918884032099,
+          -0.005376311091633599
+        ]
+      },
+      "state_mae_round_adaptive_minus_adaptive": {
+        "molecules_improved": 26,
+        "molecule_differences": {
+          "d2-row0812": -0.0009125391411290652,
+          "d2-row0815": 0.0003906250000000014,
+          "d2-row0955": -0.006144456666251926,
+          "d2-row0977": -0.0036442405978691335,
+          "d2-row0989": -0.004557291666666669,
+          "d2-row0997": -0.0060164656069022545,
+          "d3-row0569": -0.004010805677858917,
+          "d3-row0592": -0.0030643620907260505,
+          "d3-row0608": -0.0002604166666666685,
+          "d3-row0609": -0.004231770833333337,
+          "d3-row0685": -0.004947916666666668,
+          "d3-row0732": -0.004036458333333331,
+          "d3-row0759": -0.01152676017441211,
+          "d3-row0801": -0.0004557291666666685,
+          "d3-row0824": -0.006597222222222232,
+          "d3-row0952": -0.001998219769650589,
+          "d3-row0960": -0.0008541896852395676,
+          "d3-row0965": -0.0009982638888888866,
+          "d4-row0617": -0.00546875,
+          "d4-row0660": 8.611914910499896e-05,
+          "d4-row0703": -0.0022569444444444477,
+          "d4-row0708": -0.0002535927906580221,
+          "d4-row0763": -4.340277777777346e-05,
+          "d4-row0770": -0.0016276041666666713,
+          "d4-row0793": -0.0004658425120213517,
+          "d4-row0817": -0.0012454093957506296,
+          "d4-row0907": -0.00039062499999999444,
+          "d4-row0931": 0.0007161458333333328,
+          "d4-row0943": -0.0010251424821948075,
+          "d4-row0978": 3.255208333333703e-05
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 5,
+            "mean_difference": -0.0034807281131365073
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 12,
+            "mean_difference": -0.0035818429313054186
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 9,
+            "mean_difference": -0.0009952080419785025
+          }
+        },
+        "mean_difference": -0.0026859263621401416,
+        "ci95": [
+          -0.0036330145324648417,
+          -0.0017894378779161617
+        ]
+      },
+      "state_mae_round_adaptive_minus_round_random": {
+        "molecules_improved": 25,
+        "molecule_differences": {
+          "d2-row0812": -0.001559188794706146,
+          "d2-row0815": 0.0007812499999999958,
+          "d2-row0955": -0.010358399410797211,
+          "d2-row0977": -0.006834344764535804,
+          "d2-row0989": -0.009179687500000002,
+          "d2-row0997": -0.006678846893097728,
+          "d3-row0569": -0.011888409844525579,
+          "d3-row0592": -0.0023881763064735368,
+          "d3-row0608": -0.0006510416666666741,
+          "d3-row0609": -0.006899834771145086,
+          "d3-row0685": -0.010807291666666672,
+          "d3-row0732": -0.008463541666666668,
+          "d3-row0759": -0.020058728682157557,
+          "d3-row0801": -0.0009114583333333315,
+          "d3-row0824": -0.012140933132296394,
+          "d3-row0952": -0.0060384324207339735,
+          "d3-row0960": -0.0012309488149235743,
+          "d3-row0965": -0.001215277777777779,
+          "d4-row0617": -0.01280403588467616,
+          "d4-row0660": 0.0006503552602161039,
+          "d4-row0703": -0.006163194444444448,
+          "d4-row0708": 0.0028736620061622586,
+          "d4-row0763": 0.0009114583333333342,
+          "d4-row0770": -0.0012369791666666686,
+          "d4-row0793": -0.00030568649314938396,
+          "d4-row0817": -0.001258680555555558,
+          "d4-row0907": -0.0017903645833333343,
+          "d4-row0931": 0.0009114583333333329,
+          "d4-row0943": -0.00320352825056177,
+          "d4-row0978": -0.00087890625
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 5,
+            "mean_difference": -0.00563820289385615
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 12,
+            "mean_difference": -0.006891172923613901
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 8,
+            "mean_difference": -0.0018578701412785244
+          }
+        },
+        "mean_difference": -0.004795748652916191,
+        "ci95": [
+          -0.006530876985222459,
+          -0.0031222624559348756
+        ]
+      },
+      "state_mae_round_adaptive_minus_fixed": {
+        "molecules_improved": 26,
+        "molecule_differences": {
+          "d2-row0812": -0.0011751518143405253,
+          "d2-row0815": 0.0006510416666666672,
+          "d2-row0955": -0.009251628577463877,
+          "d2-row0977": -0.005727573931202464,
+          "d2-row0989": -0.006315104166666663,
+          "d2-row0997": -0.00433509689309774,
+          "d3-row0569": -0.009459829922262786,
+          "d3-row0592": -0.004033666990722022,
+          "d3-row0608": -0.0002604166666666685,
+          "d3-row0609": -0.00722535560447842,
+          "d3-row0685": -0.010286458333333335,
+          "d3-row0732": -0.0068359375,
+          "d3-row0759": -0.018235812015490887,
+          "d3-row0801": -0.0007161458333333314,
+          "d3-row0824": -0.010460069444444447,
+          "d3-row0952": -0.006038432420733972,
+          "d3-row0960": -0.001317754370479135,
+          "d3-row0965": -0.0014322916666666629,
+          "d4-row0617": -0.01140406580565226,
+          "d4-row0660": 0.0006923852251392887,
+          "d4-row0703": -0.006163194444444448,
+          "d4-row0708": 0.002972391309893552,
+          "d4-row0763": 0.0009114583333333399,
+          "d4-row0770": -0.00013020833333333704,
+          "d4-row0793": -0.00013225154544889152,
+          "d4-row0817": -0.0007245760624172967,
+          "d4-row0907": -0.0016276041666666657,
+          "d4-row0931": -0.00043966976269864676,
+          "d4-row0943": -0.002682694917228441,
+          "d4-row0978": -0.00048828124999999447
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 5,
+            "mean_difference": -0.004358918952684101
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 12,
+            "mean_difference": -0.0063585142307176394
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 9,
+            "mean_difference": -0.0016013592849603165
+          }
+        },
+        "mean_difference": -0.004106264156120684,
+        "ci95": [
+          -0.005612165874135853,
+          -0.0026809751441479726
+        ]
+      }
+    },
+    "20": {
+      "js_distance_round_adaptive_minus_adaptive": {
+        "molecules_improved": 19,
+        "molecule_differences": {
+          "d2-row0812": 0.035872036092638684,
+          "d2-row0815": 0.01119577079044208,
+          "d2-row0955": 0.020509341231510127,
+          "d2-row0977": -0.024035645302092606,
+          "d2-row0989": -0.030440066377066866,
+          "d2-row0997": -0.029664748039014005,
+          "d3-row0569": -0.02347295437851434,
+          "d3-row0592": -0.002688860267916075,
+          "d3-row0608": 0.0007522370831832881,
+          "d3-row0609": -0.02300695264409237,
+          "d3-row0685": -0.025557682492892076,
+          "d3-row0732": -0.005281391645365213,
+          "d3-row0759": -0.04063089542746935,
+          "d3-row0801": -0.0026986067366339683,
+          "d3-row0824": 0.010312654266851035,
+          "d3-row0952": -0.014776946209018454,
+          "d3-row0960": -0.01249211791852466,
+          "d3-row0965": -0.004592206900174606,
+          "d4-row0617": -0.020051729712529144,
+          "d4-row0660": 0.005012619351119058,
+          "d4-row0703": 0.00866634384101993,
+          "d4-row0708": 0.005905092216307051,
+          "d4-row0763": -0.007244970436649833,
+          "d4-row0770": 0.016629619066170415,
+          "d4-row0793": 0.0007347848989933528,
+          "d4-row0817": -0.009743742542780879,
+          "d4-row0907": -0.004542758528516422,
+          "d4-row0931": 0.007741156843221231,
+          "d4-row0943": -0.028574617860209806,
+          "d4-row0978": -0.004611106749381822
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 3,
+            "mean_difference": -0.002760551933930431
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.012011143605880568
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 6,
+            "mean_difference": -0.002506609134436406
+          }
+        },
+        "mean_difference": -0.005759434891415798,
+        "ci95": [
+          -0.01321214760257156,
+          0.0020358236422687638
+        ]
+      },
+      "js_distance_round_adaptive_minus_round_random": {
+        "molecules_improved": 22,
+        "molecule_differences": {
+          "d2-row0812": 0.028533028840084705,
+          "d2-row0815": 0.010662540086818889,
+          "d2-row0955": 0.015386518473347141,
+          "d2-row0977": -0.0592836483158074,
+          "d2-row0989": -0.05270570168022017,
+          "d2-row0997": -0.05531690435836809,
+          "d3-row0569": -0.05043933793311902,
+          "d3-row0592": -0.0011232501948508626,
+          "d3-row0608": -0.0035525582482084372,
+          "d3-row0609": -0.033742456113214095,
+          "d3-row0685": -0.048757454467530104,
+          "d3-row0732": -0.01108372519612929,
+          "d3-row0759": -0.07227683409735705,
+          "d3-row0801": -0.0037366335675383553,
+          "d3-row0824": -0.0029491579031311944,
+          "d3-row0952": -0.03324255261212874,
+          "d3-row0960": -0.019121937382690458,
+          "d3-row0965": -0.010702690036556639,
+          "d4-row0617": -0.04159063952352215,
+          "d4-row0660": 0.0043071797786002845,
+          "d4-row0703": 0.008788737048502238,
+          "d4-row0708": 0.009453677200295186,
+          "d4-row0763": -0.01881099672985413,
+          "d4-row0770": 0.01575206255975208,
+          "d4-row0793": -0.0003980679935617612,
+          "d4-row0817": -0.019452264948428336,
+          "d4-row0907": -0.007759759943248884,
+          "d4-row0931": 0.004993284834340505,
+          "d4-row0943": -0.05117280455831082,
+          "d4-row0978": -0.01163184847330656
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 3,
+            "mean_difference": -0.018787361159024154
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 12,
+            "mean_difference": -0.02422738231270452
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 7,
+            "mean_difference": -0.008960120062395195
+          }
+        },
+        "mean_difference": -0.01732495451137462,
+        "ci95": [
+          -0.028593105967181367,
+          -0.006096109402377717
+        ]
+      },
+      "js_distance_round_adaptive_minus_fixed": {
+        "molecules_improved": 19,
+        "molecule_differences": {
+          "d2-row0812": 0.04450167567498689,
+          "d2-row0815": 0.010203085865551336,
+          "d2-row0955": 0.02300870860308992,
+          "d2-row0977": -0.03835337306867504,
+          "d2-row0989": -0.03908787743791866,
+          "d2-row0997": -0.043095145203804204,
+          "d3-row0569": -0.03406512474506739,
+          "d3-row0592": 0.0004107191090780962,
+          "d3-row0608": -2.0563958601982345e-05,
+          "d3-row0609": -0.02578624155136407,
+          "d3-row0685": -0.03425242263108137,
+          "d3-row0732": -0.006924122865924936,
+          "d3-row0759": -0.04955813464392568,
+          "d3-row0801": -0.0018521803848375261,
+          "d3-row0824": 0.009387181384048066,
+          "d3-row0952": -0.02106383124859647,
+          "d3-row0960": -0.011503394674724504,
+          "d3-row0965": -0.00349754258996996,
+          "d4-row0617": -0.031186787920904364,
+          "d4-row0660": 0.004645968585162336,
+          "d4-row0703": 0.012259054758697308,
+          "d4-row0708": 0.012622639689725013,
+          "d4-row0763": -0.009209753427042028,
+          "d4-row0770": 0.022092765562866927,
+          "d4-row0793": 0.0029988942334800497,
+          "d4-row0817": -0.01605568032597899,
+          "d4-row0907": -0.001952283436574931,
+          "d4-row0931": 0.004954163921211086,
+          "d4-row0943": -0.036234731488418076,
+          "d4-row0978": -0.007391784842846305
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 3,
+            "mean_difference": -0.007137154261128293
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.014893804900080644
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 6,
+            "mean_difference": -0.0035381278908851645
+          }
+        },
+        "mean_difference": -0.008523029017364696,
+        "ci95": [
+          -0.01836203701575817,
+          0.0017710232888039409
+        ]
+      },
+      "state_mae_round_adaptive_minus_adaptive": {
+        "molecules_improved": 22,
+        "molecule_differences": {
+          "d2-row0812": 0.0005207989423800036,
+          "d2-row0815": 0.000390625,
+          "d2-row0955": 0.002527490206139574,
+          "d2-row0977": -0.0018832426269407357,
+          "d2-row0989": -0.007942708333333331,
+          "d2-row0997": -0.015337701059764406,
+          "d3-row0569": 0.0022683827370814703,
+          "d3-row0592": -0.0062248558824139376,
+          "d3-row0608": 0.0,
+          "d3-row0609": -0.014578505751246942,
+          "d3-row0685": -0.009830729166666673,
+          "d3-row0732": -0.004216970428927136,
+          "d3-row0759": -0.012096084302351562,
+          "d3-row0801": -0.0003906250000000028,
+          "d3-row0824": -0.004079861111111102,
+          "d3-row0952": -0.0025205911555453786,
+          "d3-row0960": -0.001787366839597293,
+          "d3-row0965": -0.0007812500000000028,
+          "d4-row0617": -0.005381511563981029,
+          "d4-row0660": -0.00021770029538598356,
+          "d4-row0703": -0.001475694444444442,
+          "d4-row0708": -6.510416666666852e-05,
+          "d4-row0763": -0.0033851304649178877,
+          "d4-row0770": -0.0005208333333333425,
+          "d4-row0793": 0.003516821667374462,
+          "d4-row0817": -6.663197950727145e-05,
+          "d4-row0907": -0.0025065104166666686,
+          "d4-row0931": 0.0012369791666666657,
+          "d4-row0943": -0.0024154252585732367,
+          "d4-row0978": 0.0007162959762981758
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 3,
+            "mean_difference": -0.0036207896452531488
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.004519871408398214
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 9,
+            "mean_difference": -0.0008803704260947688
+          }
+        },
+        "mean_difference": -0.003007010493248709,
+        "ci95": [
+          -0.005022712443473528,
+          -0.001207787132494567
+        ]
+      },
+      "state_mae_round_adaptive_minus_round_random": {
+        "molecules_improved": 23,
+        "molecule_differences": {
+          "d2-row0812": 0.0007801348012509387,
+          "d2-row0815": -0.0018229166666666643,
+          "d2-row0955": 2.534866629259405e-05,
+          "d2-row0977": -0.004998686214155543,
+          "d2-row0989": -0.013802083333333331,
+          "d2-row0997": -0.022070312499999998,
+          "d3-row0569": -3.565507253902728e-05,
+          "d3-row0592": -0.005582467487056956,
+          "d3-row0608": -0.000260416666666663,
+          "d3-row0609": -0.02150731270154848,
+          "d3-row0685": -0.013346354166666676,
+          "d3-row0732": -0.006432855019731748,
+          "d3-row0759": -0.02778951114343033,
+          "d3-row0801": -0.00032552083333333424,
+          "d3-row0824": -0.010112847222222218,
+          "d3-row0952": -0.007964946864447552,
+          "d3-row0960": 0.0002230268084964737,
+          "d3-row0965": -0.0013454861111111133,
+          "d4-row0617": -0.01294443153629996,
+          "d4-row0660": 0.0006055796695837335,
+          "d4-row0703": -0.005295138888888884,
+          "d4-row0708": 0.004429338130153612,
+          "d4-row0763": -0.00555526935380678,
+          "d4-row0770": -0.0032552083333333426,
+          "d4-row0793": 0.00167975014293681,
+          "d4-row0817": -3.6500361534416716e-05,
+          "d4-row0907": -0.004069010416666666,
+          "d4-row0931": 0.0021154521412693763,
+          "d4-row0943": -0.003420910059407055,
+          "d4-row0978": -0.0009759619281406757
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 4,
+            "mean_difference": -0.006981419207768667
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 11,
+            "mean_difference": -0.007873362206688135
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 8,
+            "mean_difference": -0.0022268592328445204
+          }
+        },
+        "mean_difference": -0.005693880215767105,
+        "ci95": [
+          -0.008669884066712723,
+          -0.002990333656356845
+        ]
+      },
+      "state_mae_round_adaptive_minus_fixed": {
+        "molecules_improved": 21,
+        "molecule_differences": {
+          "d2-row0812": 0.0007767892050037546,
+          "d2-row0815": -0.0028645833333333327,
+          "d2-row0955": 0.002952642837051495,
+          "d2-row0977": -0.003891915380822211,
+          "d2-row0989": -0.009830729166666668,
+          "d2-row0997": -0.02044270833333334,
+          "d3-row0569": -0.0005705479407774619,
+          "d3-row0592": -0.003079038400482934,
+          "d3-row0608": -0.0002604166666666685,
+          "d3-row0609": -0.019554187701548487,
+          "d3-row0685": -0.010091145833333337,
+          "d3-row0732": -0.002576176486070289,
+          "d3-row0759": -0.020299209302351563,
+          "d3-row0801": -0.000390625,
+          "d3-row0824": -0.0056423611111111,
+          "d3-row0952": -0.0061123799177638435,
+          "d3-row0960": 0.0004291987190086777,
+          "d3-row0965": -0.0005208333333333398,
+          "d4-row0617": -0.006456610130366714,
+          "d4-row0660": -0.00013089473978389888,
+          "d4-row0703": 0.001605902777777779,
+          "d4-row0708": 0.0015647547968202808,
+          "d4-row0763": -0.003211519353806774,
+          "d4-row0770": 0.000455729166666663,
+          "d4-row0793": 0.00109363379095847,
+          "d4-row0817": -0.0018626013999818738,
+          "d4-row0907": -0.0022786458333333313,
+          "d4-row0931": 0.0008302947626986481,
+          "d4-row0943": -0.004345454981849947,
+          "d4-row0978": 0.0003544849427536634
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 4,
+            "mean_difference": -0.005550084028683383
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 11,
+            "mean_difference": -0.005722310247869195
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 6,
+            "mean_difference": -0.0010317438501205862
+          }
+        },
+        "mean_difference": -0.004101379375557721,
+        "ci95": [
+          -0.006725268157569499,
+          -0.0017967777686172172
+        ]
+      }
+    },
+    "40": {
+      "js_distance_round_adaptive_minus_adaptive": {
+        "molecules_improved": 15,
+        "molecule_differences": {
+          "d2-row0812": 0.05150081791695497,
+          "d2-row0815": 0.013879856934689992,
+          "d2-row0955": 0.03420683439400641,
+          "d2-row0977": 0.009377456632263543,
+          "d2-row0989": -0.017497043547810315,
+          "d2-row0997": -0.016315000341346097,
+          "d3-row0569": 0.008070384664261843,
+          "d3-row0592": -0.00023795180421463252,
+          "d3-row0608": 0.0009560801402165142,
+          "d3-row0609": -0.012648406918686721,
+          "d3-row0685": -0.03059275295325583,
+          "d3-row0732": 0.000991300527758149,
+          "d3-row0759": -0.031545313171864084,
+          "d3-row0801": -0.003699305916926343,
+          "d3-row0824": 0.016919672835556444,
+          "d3-row0952": 0.014099981640480597,
+          "d3-row0960": -0.0024331773819285694,
+          "d3-row0965": -0.0007154273829872104,
+          "d4-row0617": -0.010869629953770835,
+          "d4-row0660": 0.00691066330421643,
+          "d4-row0703": 0.01364351850077325,
+          "d4-row0708": 0.008931235522761228,
+          "d4-row0763": -0.006738866373914182,
+          "d4-row0770": 0.013953688823659294,
+          "d4-row0793": 0.014023114134338488,
+          "d4-row0817": -0.009479889223049747,
+          "d4-row0907": -0.001189160483962831,
+          "d4-row0931": 0.0008134249264828752,
+          "d4-row0943": -0.03141727072350017,
+          "d4-row0978": -0.005873673993564077
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 2,
+            "mean_difference": 0.012525486998126417
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 7,
+            "mean_difference": -0.0034029096434658197
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 6,
+            "mean_difference": -0.0006077371282941894
+          }
+        },
+        "mean_difference": 0.002838280075455469,
+        "ci95": [
+          -0.004519625942184958,
+          0.0105540545064776
+        ]
+      },
+      "js_distance_round_adaptive_minus_round_random": {
+        "molecules_improved": 18,
+        "molecule_differences": {
+          "d2-row0812": 0.0337972997941684,
+          "d2-row0815": 0.006954939451589742,
+          "d2-row0955": 0.033902679082375146,
+          "d2-row0977": -0.007381420596663429,
+          "d2-row0989": -0.04476794950314267,
+          "d2-row0997": -0.043892377916857156,
+          "d3-row0569": -0.00792799675867481,
+          "d3-row0592": 0.006658721022480793,
+          "d3-row0608": -0.002067858417343116,
+          "d3-row0609": -0.03219284389036061,
+          "d3-row0685": -0.06343265585627615,
+          "d3-row0732": -0.002541891350694864,
+          "d3-row0759": -0.07445967296628,
+          "d3-row0801": -0.007835118803936286,
+          "d3-row0824": 0.007186725115126353,
+          "d3-row0952": 0.0003897339072214054,
+          "d3-row0960": -0.011147250883552512,
+          "d3-row0965": -0.005193115689442152,
+          "d4-row0617": -0.02534178408672566,
+          "d4-row0660": 0.004019643824900549,
+          "d4-row0703": 0.007231454987674168,
+          "d4-row0708": 0.011159486686894949,
+          "d4-row0763": -0.0192769649776763,
+          "d4-row0770": 0.012773970093840032,
+          "d4-row0793": 0.015499931549687795,
+          "d4-row0817": -0.017111839031445353,
+          "d4-row0907": -0.00518779527246459,
+          "d4-row0931": 0.008737558397055412,
+          "d4-row0943": -0.05667212895811896,
+          "d4-row0978": -0.011546066926098658
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 3,
+            "mean_difference": -0.0035644716147549944
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 9,
+            "mean_difference": -0.01604693538097766
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 6,
+            "mean_difference": -0.006309544476039719
+          }
+        },
+        "mean_difference": -0.008640317157257457,
+        "ci95": [
+          -0.019162419205777874,
+          0.0016876061991092036
+        ]
+      },
+      "js_distance_round_adaptive_minus_fixed": {
+        "molecules_improved": 13,
+        "molecule_differences": {
+          "d2-row0812": 0.04656528604874839,
+          "d2-row0815": 0.008594440802693868,
+          "d2-row0955": 0.03281737766278322,
+          "d2-row0977": 0.011204451971437736,
+          "d2-row0989": -0.019952621757925178,
+          "d2-row0997": -0.02395962144040377,
+          "d3-row0569": 0.010211933534520734,
+          "d3-row0592": -0.0020988175531081884,
+          "d3-row0608": 0.0005391608028956218,
+          "d3-row0609": -0.02018002195464281,
+          "d3-row0685": -0.041279874597635983,
+          "d3-row0732": -0.0022424002324203827,
+          "d3-row0759": -0.04617065524527046,
+          "d3-row0801": -0.00623277396342195,
+          "d3-row0824": 0.023587864037159744,
+          "d3-row0952": 0.010833721438489343,
+          "d3-row0960": -0.001644461319837573,
+          "d3-row0965": 0.0034274217597556555,
+          "d4-row0617": -0.0014072834385091576,
+          "d4-row0660": 0.005039426312179041,
+          "d4-row0703": 0.012118729745202329,
+          "d4-row0708": 0.012184450036398231,
+          "d4-row0763": 0.0013356584699163842,
+          "d4-row0770": 0.019127741818026595,
+          "d4-row0793": 0.014107774961289047,
+          "d4-row0817": -0.00919177957836968,
+          "d4-row0907": 0.0015916557399561272,
+          "d4-row0931": 0.012887898444380874,
+          "d4-row0943": -0.01964502451719085,
+          "d4-row0978": -0.0034456414917948376
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 2,
+            "mean_difference": 0.009211552214555711
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 7,
+            "mean_difference": -0.00593740860779302
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 4,
+            "mean_difference": 0.003725300541790342
+          }
+        },
+        "mean_difference": 0.0023331480495176775,
+        "ci95": [
+          -0.005492309915820356,
+          0.010341440591016625
+        ]
+      },
+      "state_mae_round_adaptive_minus_adaptive": {
+        "molecules_improved": 21,
+        "molecule_differences": {
+          "d2-row0812": -0.002086644538627188,
+          "d2-row0815": -0.0015625,
+          "d2-row0955": 0.0045257264891368785,
+          "d2-row0977": 0.0004663855832027011,
+          "d2-row0989": -0.008560762306668104,
+          "d2-row0997": -0.004171744542135379,
+          "d3-row0569": -0.0003099540978824727,
+          "d3-row0592": 0.0018346405240634138,
+          "d3-row0608": -0.0002604166666666685,
+          "d3-row0609": -0.01799289459707008,
+          "d3-row0685": -0.019661458333333336,
+          "d3-row0732": -0.00292163429657952,
+          "d3-row0759": -0.006572198158921223,
+          "d3-row0801": 0.0002604166666666685,
+          "d3-row0824": -0.0013454861111110994,
+          "d3-row0952": -0.0015659385840305427,
+          "d3-row0960": 0.0007953439519340688,
+          "d3-row0965": 0.00034722222222222375,
+          "d4-row0617": -0.004896555633088591,
+          "d4-row0660": -0.0007371608158181886,
+          "d4-row0703": -0.0014322916666666657,
+          "d4-row0708": 0.000841893776836003,
+          "d4-row0763": -0.004753693391272076,
+          "d4-row0770": 0.0026262483796407055,
+          "d4-row0793": 0.0043663767758880595,
+          "d4-row0817": -0.0011051142743931514,
+          "d4-row0907": -0.004817708333333334,
+          "d4-row0931": -0.00032552083333333147,
+          "d4-row0943": -0.0009021167204789099,
+          "d4-row0978": -0.0008463541666666685
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 4,
+            "mean_difference": -0.001898256552515182
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 8,
+            "mean_difference": -0.0039493631233923805
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 9,
+            "mean_difference": -0.0009984997418905127
+          }
+        },
+        "mean_difference": -0.002282039805932691,
+        "ci95": [
+          -0.004095455153140864,
+          -0.0005884160032249137
+        ]
+      },
+      "state_mae_round_adaptive_minus_round_random": {
+        "molecules_improved": 25,
+        "molecule_differences": {
+          "d2-row0812": -0.00377942165386718,
+          "d2-row0815": -0.007942708333333335,
+          "d2-row0955": 0.004694120565199987,
+          "d2-row0977": -0.000517978345228752,
+          "d2-row0989": -0.01565711647333477,
+          "d2-row0997": -0.013937369542135387,
+          "d3-row0569": 0.002048562200660803,
+          "d3-row0592": -8.578202685979707e-05,
+          "d3-row0608": -0.00039062500000000555,
+          "d3-row0609": -0.021444622325925013,
+          "d3-row0685": -0.02565104166666667,
+          "d3-row0732": -0.00484208326770727,
+          "d3-row0759": -0.019003771317842443,
+          "d3-row0801": -0.00019531249999999445,
+          "d3-row0824": -0.006684027777777782,
+          "d3-row0952": -0.00397523300632526,
+          "d3-row0960": 0.0015419021009512035,
+          "d3-row0965": -0.00043402777777777347,
+          "d4-row0617": -0.009661106750817092,
+          "d4-row0660": -0.00013089473978389332,
+          "d4-row0703": -0.0021017851693838603,
+          "d4-row0708": 0.0020699029600314473,
+          "d4-row0763": -0.00896319043221896,
+          "d4-row0770": -0.0005859375000000055,
+          "d4-row0793": -0.0020366384187622344,
+          "d4-row0817": -0.002473958333333333,
+          "d4-row0907": -0.00380859375,
+          "d4-row0931": 0.0009926219039680204,
+          "d4-row0943": -0.002395263376652164,
+          "d4-row0978": -0.0010086641544388459
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 5,
+            "mean_difference": -0.00619007896378324
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.006593005197105833
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.0025086256467825763
+          }
+        },
+        "mean_difference": -0.005097236602557214,
+        "ci95": [
+          -0.007802777831274016,
+          -0.002483620285034818
+        ]
+      },
+      "state_mae_round_adaptive_minus_fixed": {
+        "molecules_improved": 21,
+        "molecule_differences": {
+          "d2-row0812": -0.0028657329230357244,
+          "d2-row0815": -0.007942708333333335,
+          "d2-row0955": 0.006112259097433733,
+          "d2-row0977": 0.0014303684483786493,
+          "d2-row0989": -0.00833045889291497,
+          "d2-row0997": -0.008208202875468713,
+          "d3-row0569": 0.00135250470441564,
+          "d3-row0592": 0.00035206062222505123,
+          "d3-row0608": -0.000520833333333337,
+          "d3-row0609": -0.01923228755477995,
+          "d3-row0685": -0.02076822916666667,
+          "d3-row0732": -0.0018554015391644835,
+          "d3-row0759": -0.00786763614343034,
+          "d3-row0801": 0.0,
+          "d3-row0824": -0.0017795138888888728,
+          "d3-row0952": -0.0034322580284749903,
+          "d3-row0960": 0.0001844530894878099,
+          "d3-row0965": 0.0004340277777777846,
+          "d4-row0617": -0.0031393924537837154,
+          "d4-row0660": -0.000781250000046535,
+          "d4-row0703": 0.004415130602959519,
+          "d4-row0708": -0.0013626779063594357,
+          "d4-row0763": -0.005492113016991854,
+          "d4-row0770": 0.003993435879640708,
+          "d4-row0793": -0.0012327183184354222,
+          "d4-row0817": -0.0017024307295594177,
+          "d4-row0907": -0.0015625,
+          "d4-row0931": -0.0002443572626986454,
+          "d4-row0943": -0.0009109858096475202,
+          "d4-row0978": -0.001269456178517589
+        },
+        "by_dimension": {
+          "2": {
+            "molecules": 6,
+            "molecules_improved": 4,
+            "mean_difference": -0.0033007459131567268
+          },
+          "3": {
+            "molecules": 12,
+            "molecules_improved": 7,
+            "mean_difference": -0.004427759455069363
+          },
+          "4": {
+            "molecules": 12,
+            "molecules_improved": 10,
+            "mean_difference": -0.0007741095994533254
+          }
+        },
+        "mean_difference": -0.002834204989226471,
+        "ci95": [
+          -0.004926313052620393,
+          -0.0007715150919605165
+        ]
+      }
+    }
+  },
+  "aggregation": {
+    "weighting": "equal_torsion_dimensions",
+    "dimension_counts": {
+      "2": 6,
+      "3": 12,
+      "4": 12
+    }
+  }
+}

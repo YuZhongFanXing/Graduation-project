@@ -1,0 +1,14 @@
+d4-row0026 CC(=O)N1CCN(C(=O)c2ccc3c(c2)S(=O)(=O)c2ccccc2C3=O)CC1
+2^16: between=[0.21195 0.0796 ], refinement=[inf inf]
+2^17: between=[0.18582 0.05887], refinement=[0.10015 0.04554]
+2^18: between=[0.08511 0.02842], refinement=[0.07334 0.04886]
+2^19: between=[0.05554 0.02544], refinement=[0.06638 0.01697]
+2^20: between=[0.04334 0.02305], refinement=[0.02074 0.00888]
+2^21: between=[0.01681 0.00949], refinement=[0.02992 0.00349]
+d4-row0054 CC(C)(C)n1cn[nH]c1=S
+2^16: between=[0.07306 0.05784], refinement=[inf inf]
+2^17: between=[0.05665 0.04642], refinement=[0.01287 0.00971]
+2^18: between=[0.02112 0.01913], refinement=[0.02346 0.01505]
+2^19: between=[0.01369 0.01141], refinement=[0.00504 0.00241]
+2^20: between=[0.01305 0.00997], refinement=[0.00499 0.00309]
+Prepared 2 dimension-4 references, exclusions: []

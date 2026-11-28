@@ -1,0 +1,47 @@
+{
+  "csv_row": 91,
+  "smiles": "C[C@@H]([NH2+]CCc1ccc(S(N)(=O)=O)cc1)C(=O)NCCc1ccc(F)cc1",
+  "chain": 60,
+  "generated": 82,
+  "references": 41,
+  "selection": "median initial MMFF energy chain; three torsion-optimization starts",
+  "scores": {
+    "initial": {
+      "energy_kcal_mol": 169.51759586016072,
+      "nearest_reference_rmsd_angstrom": 1.502946587236911
+    },
+    "sampled": {
+      "energy_kcal_mol": 101.26202324640673,
+      "nearest_reference_rmsd_angstrom": 2.0358389577135836
+    },
+    "torsion_optimized": {
+      "energy_kcal_mol": 28.581048971918428,
+      "nearest_reference_rmsd_angstrom": 3.0624013872073976
+    },
+    "torsion_fixed_relaxed": {
+      "energy_kcal_mol": -4.933343447586369,
+      "nearest_reference_rmsd_angstrom": 3.158326567898266
+    },
+    "fully_relaxed": {
+      "energy_kcal_mol": -5.597453829892542,
+      "nearest_reference_rmsd_angstrom": 3.008557363436143
+    }
+  },
+  "torsion_optimization": {
+    "start_count": 3,
+    "successful_starts": 3,
+    "best_converged": true,
+    "best_energy": 28.58104897191853,
+    "function_evaluations": 1235
+  },
+  "torsion_fixed_relaxation": {
+    "converged": false,
+    "status": 1,
+    "maximum_torsion_change_degrees": 1.0005039973279493
+  },
+  "full_relaxation": {
+    "converged": true,
+    "status": 0,
+    "maximum_torsion_change_degrees": 11.432268478776185
+  }
+}

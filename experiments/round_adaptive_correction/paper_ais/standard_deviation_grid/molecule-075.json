@@ -1,0 +1,13 @@
+{
+  "smiles": "CCN1CC[NH+](C(c2ccc(F)cc2)c2nnnn2Cc2ccc3c(c2)OCO3)CC1",
+  "rotors": 7,
+  "ess": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0000000000095497
+  ]
+}

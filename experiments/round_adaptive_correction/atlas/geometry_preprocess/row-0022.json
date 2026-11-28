@@ -1,0 +1,93 @@
+{
+  "csv_row": 22,
+  "smiles": "CC(=O)N(c1ccc(C)cc1)[C@H]1C=CS(=O)(=O)C1",
+  "generated": 12,
+  "references": 6,
+  "raw_baseline": {
+    "recall_coverage": 0.5,
+    "recall_amr": 0.6359599092846683,
+    "precision_coverage": 0.3333333333333333,
+    "precision_amr": 0.7847506682766164
+  },
+  "methods": {
+    "fixed": {
+      "metrics": {
+        "recall_coverage": 0.8333333333333334,
+        "recall_amr": 0.5768563122548576,
+        "precision_coverage": 0.5,
+        "precision_amr": 0.6175891239449011
+      },
+      "target_evaluations": 252,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 8,
+          "difference": 0
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 240,
+          "difference": 0
+        }
+      },
+      "correction_seconds": 0.03605285845696926
+    },
+    "difference": {
+      "metrics": {
+        "recall_coverage": 0.8333333333333334,
+        "recall_amr": 0.4725035702102252,
+        "precision_coverage": 0.5,
+        "precision_amr": 0.5745605922507381
+      },
+      "target_evaluations": 252,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 3,
+          "difference": 1
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 111,
+          "difference": 129
+        }
+      },
+      "correction_seconds": 0.03626400791108608
+    },
+    "atlas_p50_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.8333333333333334,
+        "recall_amr": 0.5082380984308768,
+        "precision_coverage": 0.75,
+        "precision_amr": 0.4861358808549526
+      },
+      "target_evaluations": 252,
+      "moves": {
+        "accepted": {
+          "global": 3,
+          "gaussian": 2,
+          "difference": 2
+        },
+        "attempted": {
+          "global": 116,
+          "gaussian": 62,
+          "difference": 62
+        }
+      },
+      "correction_seconds": 0.0599009171128273
+    }
+  },
+  "preprocessed_baseline": {
+    "recall_coverage": 0.8333333333333334,
+    "recall_amr": 0.5185616412182076,
+    "precision_coverage": 0.5,
+    "precision_amr": 0.6039913943750367
+  },
+  "preprocessing": {
+    "converged": 12,
+    "total": 12,
+    "maximum_torsion_shift_degrees": 1.0001365182023976,
+    "seconds": 0.7938858512789011,
+    "nonconverged": 0
+  }
+}

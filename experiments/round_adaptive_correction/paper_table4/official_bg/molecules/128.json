@@ -1,0 +1,9 @@
+{
+  "smiles": "COCCCN1CC23C=CC(O2)C(C(=O)O)C3C1=O",
+  "seed": 2026,
+  "rotors": 7,
+  "importance_ess": 6.042023223239167,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 160,
+  "elapsed_seconds": 1.9442617818713188
+}

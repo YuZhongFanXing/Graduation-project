@@ -1,0 +1,23 @@
+[
+  {
+    "csv_row": 106,
+    "smiles": "CC1=C(C(=O)Nc2ccccn2)[C@@H](c2cn(C)nc2C)C2=C(CCCC2=O)N1",
+    "status": "ensemble_difference",
+    "generated": 68,
+    "references": 34,
+    "energy_evaluations": 1428,
+    "acceptance": 0.11985294117647059,
+    "baseline": {
+      "recall_coverage": 0.7941176470588235,
+      "recall_amr": 0.5790078675375577,
+      "precision_coverage": 0.5882352941176471,
+      "precision_amr": 0.7409525660693846
+    },
+    "corrected": {
+      "recall_coverage": 0.7352941176470589,
+      "recall_amr": 0.6118399012527784,
+      "precision_coverage": 0.38235294117647056,
+      "precision_amr": 0.8038514067323937
+    }
+  }
+]

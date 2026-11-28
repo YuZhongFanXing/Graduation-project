@@ -1,0 +1,5 @@
+{
+  "row": 914,
+  "smiles": "O=C(Nc1ccccc1N1CCCCC1)c1ccc(F)cc1",
+  "reason": "Reference convergence thresholds failed at 2^22 per scramble"
+}

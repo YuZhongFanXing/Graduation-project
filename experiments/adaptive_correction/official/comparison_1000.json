@@ -1,0 +1,50 @@
+{
+  "requested": 1000,
+  "evaluated": 931,
+  "model_failures": 1,
+  "additional_alignment_failures": 0,
+  "no_eligible_reference": 68,
+  "threshold_angstrom": 0.75,
+  "metrics": {
+    "recall_coverage_pct_mean": {
+      "observed": 72.25800939858354,
+      "paper": 72.7,
+      "difference": -0.44199060141646385
+    },
+    "recall_coverage_pct_median": {
+      "observed": 80.06410256410257,
+      "paper": 80.0,
+      "difference": 0.0641025641025692
+    },
+    "recall_amr_angstrom_mean": {
+      "observed": 0.5833920641034159,
+      "paper": 0.582,
+      "difference": 0.0013920641034159686
+    },
+    "recall_amr_angstrom_median": {
+      "observed": 0.5653515329542326,
+      "paper": 0.565,
+      "difference": 0.0003515329542326251
+    },
+    "precision_coverage_pct_mean": {
+      "observed": 55.263531963854234,
+      "paper": 55.2,
+      "difference": 0.06353196385423132
+    },
+    "precision_coverage_pct_median": {
+      "observed": 57.692307692307686,
+      "paper": 56.9,
+      "difference": 0.7923076923076877
+    },
+    "precision_amr_angstrom_mean": {
+      "observed": 0.7797618048326549,
+      "paper": 0.778,
+      "difference": 0.0017618048326548674
+    },
+    "precision_amr_angstrom_median": {
+      "observed": 0.7338461985049944,
+      "paper": 0.729,
+      "difference": 0.004846198504994459
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "csv_row": 43,
+  "smiles": "CC(=O)c1cccc(NC(=S)NCc2ccco2)c1",
+  "methods": {
+    "fixed": {
+      "energy": {
+        "initial_mean": 34.640555815111775,
+        "final_mean": 22.28687363995281,
+        "mean_change": -12.353682175158967,
+        "median_change": -3.7579744597062295,
+        "fraction_decreased": 0.7583333333333333,
+        "baseline_modes_retained": 0.35185185185185186,
+        "initial_diversity": {
+          "occupied_joint_modes": 108,
+          "effective_joint_modes": 99.99999999999999,
+          "joint_entropy": 4.648862306670058
+        },
+        "final_diversity": {
+          "occupied_joint_modes": 104,
+          "effective_joint_modes": 93.50649350649351,
+          "joint_entropy": 4.598292093434688
+        }
+      },
+      "log_volume": {
+        "initial_mean": 16.73783138152438,
+        "final_mean": 16.767416631640945,
+        "mean_change": 0.029585250116562944,
+        "median_change": 0.0,
+        "fraction_decreased": 0.4,
+        "baseline_modes_retained": 0.35185185185185186,
+        "initial_diversity": {
+          "occupied_joint_modes": 108,
+          "effective_joint_modes": 99.99999999999999,
+          "joint_entropy": 4.648862306670058
+        },
+        "final_diversity": {
+          "occupied_joint_modes": 104,
+          "effective_joint_modes": 93.50649350649351,
+          "joint_entropy": 4.598292093434688
+        }
+      },
+      "log_target_mean_change": 20.58347768580703,
+      "mean_torsion_displacement_radians": 1.4078719104487478,
+      "unchanged_joint_mode_fraction": 0.2833333333333333,
+      "recall_coverage_change_pp": -3.3333333333333326,
+      "precision_coverage_change_pp": -8.333333333333337,
+      "recall_amr_change_angstrom": 0.12540747407910524,
+      "precision_amr_change_angstrom": 0.09513398305890997,
+      "target_evaluations": 2520
+    },
+    "difference": {
+      "energy": {
+        "initial_mean": 34.640555815111775,
+        "final_mean": 21.795247458303326,
+        "mean_change": -12.845308356808452,
+        "median_change": -5.344184121216836,
+        "fraction_decreased": 0.8,
+        "baseline_modes_retained": 0.28703703703703703,
+        "initial_diversity": {
+          "occupied_joint_modes": 108,
+          "effective_joint_modes": 99.99999999999999,
+          "joint_entropy": 4.648862306670058
+        },
+        "final_diversity": {
+          "occupied_joint_modes": 109,
+          "effective_joint_modes": 101.40845070422532,
+          "joint_entropy": 4.660414759679389
+        }
+      },
+      "log_volume": {
+        "initial_mean": 16.73783138152438,
+        "final_mean": 16.735049251228812,
+        "mean_change": -0.00278213029556665,
+        "median_change": 0.0,
+        "fraction_decreased": 0.43333333333333335,
+        "baseline_modes_retained": 0.28703703703703703,
+        "initial_diversity": {
+          "occupied_joint_modes": 108,
+          "effective_joint_modes": 99.99999999999999,
+          "joint_entropy": 4.648862306670058
+        },
+        "final_diversity": {
+          "occupied_joint_modes": 109,
+          "effective_joint_modes": 101.40845070422532,
+          "joint_entropy": 4.660414759679389
+        }
+      },
+      "log_target_mean_change": 21.36907142119175,
+      "mean_torsion_displacement_radians": 2.797940880903013,
+      "unchanged_joint_mode_fraction": 0.20833333333333334,
+      "recall_coverage_change_pp": -13.33333333333333,
+      "precision_coverage_change_pp": -20.0,
+      "recall_amr_change_angstrom": 0.19641420642191965,
+      "precision_amr_change_angstrom": 0.14984378460333736,
+      "target_evaluations": 2520
+    },
+    "atlas_p50_s30_b2": {
+      "energy": {
+        "initial_mean": 34.640555815111775,
+        "final_mean": 22.03789667282337,
+        "mean_change": -12.60265914228841,
+        "median_change": -4.0326903103708975,
+        "fraction_decreased": 0.6583333333333333,
+        "baseline_modes_retained": 0.4074074074074074,
+        "initial_diversity": {
+          "occupied_joint_modes": 108,
+          "effective_joint_modes": 99.99999999999999,
+          "joint_entropy": 4.648862306670058
+        },
+        "final_diversity": {
+          "occupied_joint_modes": 100,
+          "effective_joint_modes": 80.89887640449436,
+          "joint_entropy": 4.520256572982619
+        }
+      },
+      "log_volume": {
+        "initial_mean": 16.73783138152438,
+        "final_mean": 16.804269902773072,
+        "mean_change": 0.06643852124869153,
+        "median_change": 0.0,
+        "fraction_decreased": 0.325,
+        "baseline_modes_retained": 0.4074074074074074,
+        "initial_diversity": {
+          "occupied_joint_modes": 108,
+          "effective_joint_modes": 99.99999999999999,
+          "joint_entropy": 4.648862306670058
+        },
+        "final_diversity": {
+          "occupied_joint_modes": 100,
+          "effective_joint_modes": 80.89887640449436,
+          "joint_entropy": 4.520256572982619
+        }
+      },
+      "log_target_mean_change": 21.03457553024001,
+      "mean_torsion_displacement_radians": 2.805689604644627,
+      "unchanged_joint_mode_fraction": 0.3333333333333333,
+      "recall_coverage_change_pp": -9.999999999999998,
+      "precision_coverage_change_pp": -16.666666666666668,
+      "recall_amr_change_angstrom": 0.14985832134969246,
+      "precision_amr_change_angstrom": 0.14338397712761342,
+      "target_evaluations": 2520
+    }
+  }
+}

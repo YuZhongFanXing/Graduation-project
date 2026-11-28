@@ -1,0 +1,545 @@
+{
+  "selection_seed": 2040,
+  "max_power_per_scramble": 22,
+  "prior_smiles": [
+    "C1CCN(c2nc(N3CCCCC3)nc(N3CCNCC3)n2)CC1",
+    "CC(=O)N1CCN(C(=O)c2ccc3c(c2)S(=O)(=O)c2ccccc2C3=O)CC1",
+    "CC(C)(C)n1cn[nH]c1=S",
+    "CC1(C)CC(=O)N(c2ccc(C#N)cc2)C(=O)C1",
+    "CCCNc1nc2ccccc2c(=O)[nH]1",
+    "CCN1CCN(c2ncnc3c2cnn3-c2ccccc2)CC1",
+    "CCSC1=C(C#N)C(=O)n2c1cc1c2CCCC1",
+    "CC[C@]1(C)Cc2ccccc2-c2[nH]c(=S)[nH]c(=O)c21",
+    "CN1CCN(S(=O)(=O)c2cnc(Cl)c(Br)c2)CC1",
+    "CN1N=C2c3ccccc3CCC[C@@H]2[C@H]1c1ccc(F)cc1",
+    "COc1cc(N2CCCC2)ccc1[N+](=O)[O-]",
+    "COc1ccc(-c2cnc3n2CCCCC3)cc1",
+    "COc1ccc(-n2c(=O)c3c4c(sc3n3c(C)nnc23)CCCC4)cc1",
+    "COc1ccc(C2=CSC3=NNC4(CCCCC4)NN23)cc1",
+    "COc1ccc(P2(=O)Nc3ccccc3N2)cc1",
+    "COc1ccc2[nH]c3c(c2c1)[C@@H]1CCN2C(=O)CCC[C@H](C3)[C@H]12",
+    "COc1ccc2c(c1)S(=O)(=O)c1ccccc1N2",
+    "COc1cccc2c1O[C@]1(C)C[C@H]2NC(=O)N1",
+    "CSc1nc2c(ccc3ccccc32)o1",
+    "C[C@@H]1Cc2ccccc2N1Cc1nc2cc(Cl)ccc2c(=O)[nH]1",
+    "C[C@@]1(C)CC(=O)C2=C(C1)N=C1SCCC(=O)N1[C@H]2c1ccccc1",
+    "C[C@H]1CCCCN1C(=O)c1cc(-c2ccc3c(c2)OCO3)on1",
+    "C[C@]1(C)CC(=O)c2c(nc3[nH]c(=O)[nH]c(=O)c3c2-c2ccc(Br)cc2)C1",
+    "C[C@]1(C)CSC(Nc2ccc(F)c(Cl)c2)=N1",
+    "C[n+]1cccc(C(=O)[O-])c1",
+    "Cc1ccc2[nH]c(=S)n(-c3cccnc3)c(=O)c2c1",
+    "Cc1nn2cc(-c3cccc(Cl)c3)cnc2c1Cl",
+    "Cn1c(=O)c2[nH]cnc2n(-c2ccccc2)c1=O",
+    "NC(=O)C1CCC1",
+    "NC(=O)N1c2ccccc2CC(=O)c2ccccc21"
+  ],
+  "strata": [
+    {
+      "dimension": 2,
+      "target": 6,
+      "accepted": 6,
+      "candidates": [
+        {
+          "row": 989,
+          "smiles": "S=C1NC(c2ccccc2)=NCN1c1ccccc1",
+          "status": "selected",
+          "molecule": "d2-row0989"
+        },
+        {
+          "row": 997,
+          "smiles": "c1ccc([C@H]2C[C@@H]3C[C@@H](c4ccco4)N2O3)cc1",
+          "status": "selected",
+          "molecule": "d2-row0997"
+        },
+        {
+          "row": 977,
+          "smiles": "O=c1c2ccccc2c2ccccc2c(=O)n1Cc1cccnc1",
+          "status": "selected",
+          "molecule": "d2-row0977"
+        },
+        {
+          "row": 812,
+          "smiles": "Nc1ccc2nn(-c3ccc(Cl)cc3)nc2c1",
+          "status": "selected",
+          "molecule": "d2-row0812"
+        },
+        {
+          "row": 955,
+          "smiles": "O=C1c2ccccc2C(=O)N1Cc1ccco1",
+          "status": "selected",
+          "molecule": "d2-row0955"
+        },
+        {
+          "row": 815,
+          "smiles": "Nc1nc(-c2ccc3ccccc3c2)cs1",
+          "status": "selected",
+          "molecule": "d2-row0815"
+        },
+        {
+          "row": 966,
+          "smiles": "O=S(=O)(c1ccc2[nH]c3c(c2c1)CCCC3)N1CCCCC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 959,
+          "smiles": "O=Cc1ccc(N2CCCCC2)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 968,
+          "smiles": "O=S1(=O)N[C@@H](CC2=CCCCC2)[C@H]2CCCC[C@H]2O1",
+          "status": "quota_filled"
+        }
+      ]
+    },
+    {
+      "dimension": 3,
+      "target": 12,
+      "accepted": 12,
+      "candidates": [
+        {
+          "row": 759,
+          "smiles": "Cn1c(=O)cc(N)n(-c2ccccc2)c1=O",
+          "status": "selected",
+          "molecule": "d3-row0759"
+        },
+        {
+          "row": 685,
+          "smiles": "Cc1ccc2oc(=O)cc(CN3CCOCC3)c2c1",
+          "status": "selected",
+          "molecule": "d3-row0685"
+        },
+        {
+          "row": 801,
+          "smiles": "NC(=S)Nc1ccc2cn[nH]c2c1",
+          "status": "selected",
+          "molecule": "d3-row0801"
+        },
+        {
+          "row": 569,
+          "smiles": "CSc1nc2c(c(=O)[nH]1)C(c1ccc(Br)cc1)CC(=O)N2",
+          "status": "selected",
+          "molecule": "d3-row0569"
+        },
+        {
+          "row": 609,
+          "smiles": "Cc1cc(N2CCOCC2)n2ncc(-c3ccc(Cl)cc3)c2n1",
+          "status": "selected",
+          "molecule": "d3-row0609"
+        },
+        {
+          "row": 960,
+          "smiles": "O=S(=O)(Cc1nc2ccccc2s1)c1ccccc1",
+          "status": "selected",
+          "molecule": "d3-row0960"
+        },
+        {
+          "row": 608,
+          "smiles": "Cc1cc(N2CCCCC2)nc2c(C)cccc12",
+          "status": "selected",
+          "molecule": "d3-row0608"
+        },
+        {
+          "row": 965,
+          "smiles": "O=S(=O)(c1ccc(F)cc1)N1CCN(c2ccccn2)CC1",
+          "status": "selected",
+          "molecule": "d3-row0965"
+        },
+        {
+          "row": 732,
+          "smiles": "Cc1nn(-c2ccccc2)c2[nH]c(C(F)(F)F)cc(=O)c12",
+          "status": "selected",
+          "molecule": "d3-row0732"
+        },
+        {
+          "row": 592,
+          "smiles": "Cc1c(C#N)c2ccccc2n1C",
+          "status": "selected",
+          "molecule": "d3-row0592"
+        },
+        {
+          "row": 824,
+          "smiles": "O=C([C@@H]1CCCN(c2ncnc3c2nc2n3CCCCC2)C1)N1CCCCC1",
+          "status": "selected",
+          "molecule": "d3-row0824"
+        },
+        {
+          "row": 952,
+          "smiles": "O=C1N(Cc2ccc(F)cc2)CCN1c1ccc(F)cc1",
+          "status": "selected",
+          "molecule": "d3-row0952"
+        },
+        {
+          "row": 778,
+          "smiles": "Cn1nc(-c2ccccn2)nc2c(=O)n(C)c(=O)nc1-2",
+          "status": "quota_filled"
+        },
+        {
+          "row": 700,
+          "smiles": "Cc1ccccc1-c1nnc(-c2ccccc2)o1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 903,
+          "smiles": "O=C(Nc1ccc(F)cc1)c1ccccc1F",
+          "status": "quota_filled"
+        },
+        {
+          "row": 800,
+          "smiles": "NC(=S)Nc1ccc(F)c(F)c1F",
+          "status": "quota_filled"
+        },
+        {
+          "row": 963,
+          "smiles": "O=S(=O)(Nc1ccccc1F)c1ccc2nsnc2c1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 956,
+          "smiles": "O=C1c2ccccc2C(=O)N1OS(=O)(=O)c1ccccc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 811,
+          "smiles": "Nc1ccc2nc(-c3ccc(N)c(Cl)c3)[nH]c2c1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 756,
+          "smiles": "Cn1c(=O)c(-c2ccccc2[N+](=O)[O-])c(Cl)c2ccccc21",
+          "status": "quota_filled"
+        },
+        {
+          "row": 809,
+          "smiles": "Nc1c(C(=O)c2ccc(F)cc2)oc2ccccc12",
+          "status": "quota_filled"
+        },
+        {
+          "row": 911,
+          "smiles": "O=C(Nc1cccc2ncccc12)c1ccco1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 623,
+          "smiles": "Cc1ccc(-c2nnc3n2N=C(c2ccccc2Br)CS3)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 803,
+          "smiles": "NC1=C([N+](=O)[O-])[C@@H](c2ccc(F)cc2)C2=C(CCCC2=O)O1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 863,
+          "smiles": "O=C(Cn1cc2c(n1)CCCC2)N1CCc2ccccc21",
+          "status": "quota_filled"
+        },
+        {
+          "row": 957,
+          "smiles": "O=C1c2ccccc2[C@](O)(c2ncc[nH]2)N1C1CCCCC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 869,
+          "smiles": "O=C(N[C@H]1CCCc2ccccc21)c1cccc(Br)c1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 813,
+          "smiles": "Nc1cccc(-n2nncc2-c2ccc(Cl)cc2)c1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 816,
+          "smiles": "Nc1nc(-c2ccccc2)c(-c2ccccc2)s1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 974,
+          "smiles": "O=c1[nH]cnc2c1ncn2Cc1ccc([N+](=O)[O-])cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 868,
+          "smiles": "O=C(NC1CC1)c1ccc2c(Cl)c3c(nc2c1)CCCC3",
+          "status": "quota_filled"
+        },
+        {
+          "row": 810,
+          "smiles": "Nc1cc(=O)[nH]c(=O)n1CC1CC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 964,
+          "smiles": "O=S(=O)(Nc1cccnc1Cl)c1ccc2c(c1)OCCO2",
+          "status": "quota_filled"
+        }
+      ]
+    },
+    {
+      "dimension": 4,
+      "target": 12,
+      "accepted": 12,
+      "candidates": [
+        {
+          "row": 817,
+          "smiles": "Nc1nc(-c2ccco2)nn1C(=O)c1ccccc1",
+          "status": "selected",
+          "molecule": "d4-row0817"
+        },
+        {
+          "row": 763,
+          "smiles": "Cn1c(CN2CCN(c3cccc(Cl)c3)CC2)nc2ccccc21",
+          "status": "selected",
+          "molecule": "d4-row0763"
+        },
+        {
+          "row": 907,
+          "smiles": "O=C(Nc1cccc(-c2cc3ccccc3oc2=O)c1)c1ccc(Br)o1",
+          "status": "selected",
+          "molecule": "d4-row0907"
+        },
+        {
+          "row": 978,
+          "smiles": "O=c1c2cn[nH]c2nc(SCc2cc(=O)n3cc(Br)ccc3n2)n1-c1ccc(Br)cc1",
+          "status": "selected",
+          "molecule": "d4-row0978"
+        },
+        {
+          "row": 617,
+          "smiles": "Cc1cc2c(c(=O)o1)[C@@H]([C@@H]1C=CCCC1)C(C#N)=C(N)O2",
+          "status": "selected",
+          "molecule": "d4-row0617"
+        },
+        {
+          "row": 943,
+          "smiles": "O=C(Oc1ccc(-c2ccccc2)cc1)N1CCCCC1",
+          "status": "selected",
+          "molecule": "d4-row0943"
+        },
+        {
+          "row": 914,
+          "smiles": "O=C(Nc1ccccc1N1CCCCC1)c1ccc(F)cc1",
+          "status": "excluded",
+          "reason": "Reference convergence thresholds failed at 2^22 per scramble"
+        },
+        {
+          "row": 793,
+          "smiles": "N#Cc1sc2nc(-c3ccccc3)cc(C(F)(F)F)c2c1N",
+          "status": "selected",
+          "molecule": "d4-row0793"
+        },
+        {
+          "row": 708,
+          "smiles": "Cc1cccn2c(=O)c3cc(C(=O)N4CCOCC4)n(C)c3nc12",
+          "status": "selected",
+          "molecule": "d4-row0708"
+        },
+        {
+          "row": 770,
+          "smiles": "Cn1c2c(c(=O)n(C)c1=O)CN(Cc1ccco1)CN2",
+          "status": "selected",
+          "molecule": "d4-row0770"
+        },
+        {
+          "row": 931,
+          "smiles": "O=C(O)[C@@H](O)c1ccccc1",
+          "status": "selected",
+          "molecule": "d4-row0931"
+        },
+        {
+          "row": 660,
+          "smiles": "Cc1ccc(NC(=S)c2nc3ccccc3[nH]2)cc1",
+          "status": "selected",
+          "molecule": "d4-row0660"
+        },
+        {
+          "row": 703,
+          "smiles": "Cc1ccccc1NC(=O)[C@H]1COc2ccccc2O1",
+          "status": "selected",
+          "molecule": "d4-row0703"
+        },
+        {
+          "row": 949,
+          "smiles": "O=C1C(NS(=O)(=O)c2ccc(Br)cc2)=C(N2CCCCC2)C(=O)c2ccccc21",
+          "status": "quota_filled"
+        },
+        {
+          "row": 900,
+          "smiles": "O=C(Nc1ccc(Cl)cn1)C1CCN(c2ncnc3c2nc2n3CCCCC2)CC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 899,
+          "smiles": "O=C(Nc1ccc(-c2ccc3nncn3n2)cc1)C1CCCC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 962,
+          "smiles": "O=S(=O)(Nc1ccc(N2CCCCC2)cc1)c1ccccc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 612,
+          "smiles": "Cc1cc(NC(=O)c2cc3ncc(Br)cn3n2)no1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 704,
+          "smiles": "Cc1ccccc1NC(=O)n1ncc2cc(Cl)ccc21",
+          "status": "quota_filled"
+        },
+        {
+          "row": 832,
+          "smiles": "O=C(CN1C(=O)CCC1=O)c1ccc(-c2ccccc2)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 598,
+          "smiles": "Cc1cc(C(=O)Nc2c(F)cc(F)cc2Br)cs1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 882,
+          "smiles": "O=C(NCc1ccccc1Cl)c1ccc2c(c1)SC1=NS(=O)(=O)CCN12",
+          "status": "quota_filled"
+        },
+        {
+          "row": 917,
+          "smiles": "O=C(Nc1nnc(-c2ccccc2)o1)c1cc(Cl)sc1Cl",
+          "status": "quota_filled"
+        },
+        {
+          "row": 942,
+          "smiles": "O=C(OCc1ccc(Cl)c(Cl)c1)c1ccc[nH]1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 695,
+          "smiles": "Cc1cccc(Nc2nc3ccccc3s2)c1C",
+          "status": "quota_filled"
+        },
+        {
+          "row": 715,
+          "smiles": "Cc1ccnc(NC(=O)c2ccc3c(c2)S(=O)(=O)c2ccccc2C3=O)c1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 773,
+          "smiles": "Cn1ccc(NC(=O)CCl)n1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 725,
+          "smiles": "Cc1nc2c(=O)n(C)c(=O)[nH]c2n1Cc1ccccc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 979,
+          "smiles": "O=c1oc2ccccc2c(CNc2ccccc2)c1[N+](=O)[O-]",
+          "status": "quota_filled"
+        },
+        {
+          "row": 791,
+          "smiles": "N#Cc1ccc(OCc2nnc3n2CCCCC3)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 699,
+          "smiles": "Cc1cccc2c1cnn2C(=O)Nc1ccc(Br)cc1F",
+          "status": "quota_filled"
+        },
+        {
+          "row": 916,
+          "smiles": "O=C(Nc1ncccn1)c1ccc([N+](=O)[O-])cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 944,
+          "smiles": "O=C(c1cc(=O)[nH]c2ccccc12)N1CCN(S(=O)(=O)c2ccc3ccccc3c2)CC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 705,
+          "smiles": "Cc1ccccc1NC1=NC(=S)N(c2ccccc2)C12CCCCC2",
+          "status": "quota_filled"
+        },
+        {
+          "row": 933,
+          "smiles": "O=C(O)c1cc2ccccc2cc1Nc1ccccc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 901,
+          "smiles": "O=C(Nc1ccc(F)c([N+](=O)[O-])c1)N1C[C@@H]2C[C@H](C1)Cn1c2cccc1=O",
+          "status": "quota_filled"
+        },
+        {
+          "row": 912,
+          "smiles": "O=C(Nc1ccccc1)N1CCN2C(=O)c3ccccc3[C@@]12c1ccccc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 640,
+          "smiles": "Cc1ccc(CC2SC(N)=NC2=O)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 877,
+          "smiles": "O=C(NCc1ccc2c(c1)OCO2)c1ccccc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 995,
+          "smiles": "c1ccc(-c2nc(NC3CC3)nc(-n3ccnc3)n2)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 639,
+          "smiles": "Cc1ccc(C)n1-c1ccccc1N1CCCCC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 967,
+          "smiles": "O=S1(=O)C[C@@H](O)[C@@H](NCc2ccco2)C1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 908,
+          "smiles": "O=C(Nc1cccc(C(F)(F)F)c1)c1cc2c(s1)-c1ccccc1OC2",
+          "status": "quota_filled"
+        },
+        {
+          "row": 742,
+          "smiles": "Cc1noc(C)c1Cc1c(Cl)cccc1Cl",
+          "status": "quota_filled"
+        },
+        {
+          "row": 913,
+          "smiles": "O=C(Nc1ccccc1)Nc1csc2ccccc12",
+          "status": "quota_filled"
+        },
+        {
+          "row": 681,
+          "smiles": "Cc1ccc2c(c1)c1c(n2C)[C@H](C(N)=O)CCC1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 780,
+          "smiles": "Fc1ccc(Cn2cc(C(=S)N3CCOCC3)c3ccccc32)cc1",
+          "status": "quota_filled"
+        },
+        {
+          "row": 986,
+          "smiles": "Oc1ccc(CN2CCN(c3ccccc3)CC2)c2cccnc12",
+          "status": "quota_filled"
+        },
+        {
+          "row": 688,
+          "smiles": "Cc1cccc(C(=O)n2c(=S)nc3cc(C)ccn32)c1",
+          "status": "quota_filled"
+        }
+      ]
+    }
+  ]
+}

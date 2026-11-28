@@ -1,0 +1,11 @@
+{
+  "csv_row": 673,
+  "references": 1,
+  "finite_energies": 1,
+  "median_energy": 53.30201415144887,
+  "mean_energy": 53.30201415144887,
+  "q10_q90_energy": [
+    53.30201415144887,
+    53.30201415144887
+  ]
+}

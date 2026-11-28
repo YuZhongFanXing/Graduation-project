@@ -1,0 +1,44 @@
+[
+  {
+    "csv_row": 561,
+    "smiles": "C[P@@](=O)(Nc1ccc(SC(F)(F)F)cc1)Oc1ccccc1",
+    "status": "ensemble_difference",
+    "generated": 136,
+    "references": 68,
+    "energy_evaluations": 2856,
+    "acceptance": 0.09191176470588236,
+    "baseline": {
+      "recall_coverage": 0.9558823529411765,
+      "recall_amr": 0.4255313033599146,
+      "precision_coverage": 0.8382352941176471,
+      "precision_amr": 0.5321812289714728
+    },
+    "corrected": {
+      "recall_coverage": 0.8382352941176471,
+      "recall_amr": 0.5619940362382874,
+      "precision_coverage": 0.6029411764705882,
+      "precision_amr": 0.6984820565100961
+    }
+  },
+  {
+    "csv_row": 570,
+    "smiles": "CSc1nc2c(ccc3ccccc32)o1",
+    "status": "ensemble_difference",
+    "generated": 6,
+    "references": 3,
+    "energy_evaluations": 126,
+    "acceptance": 0.48333333333333334,
+    "baseline": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.13333159012712026,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.13628918483704686
+    },
+    "corrected": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.1070594391705348,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.1863104354024654
+    }
+  }
+]

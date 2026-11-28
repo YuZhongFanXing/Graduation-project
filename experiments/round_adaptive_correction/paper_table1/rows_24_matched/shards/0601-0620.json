@@ -1,0 +1,7 @@
+[
+  {
+    "csv_row": 616,
+    "smiles": "Cc1cc(OCC[NH+]2CCOCC2)nc2ccccc12",
+    "status": "no_eligible_reference"
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "stages": {
+    "initial": {
+      "median_energy_kcal_mol": 110.43802712248186,
+      "median_nearest_reference_rmsd_angstrom": 0.7290496058701732
+    },
+    "sampled": {
+      "median_energy_kcal_mol": 98.39276971445636,
+      "median_nearest_reference_rmsd_angstrom": 0.8056004053115347
+    },
+    "torsion_optimized": {
+      "median_energy_kcal_mol": 77.94727139120369,
+      "median_nearest_reference_rmsd_angstrom": 0.7376959917748119
+    },
+    "torsion_fixed_relaxed": {
+      "median_energy_kcal_mol": 39.05924124070889,
+      "median_nearest_reference_rmsd_angstrom": 0.6567070875608815
+    },
+    "fully_relaxed": {
+      "median_energy_kcal_mol": 37.5670107579566,
+      "median_nearest_reference_rmsd_angstrom": 0.6019580880843585
+    }
+  },
+  "paired_changes": {
+    "initial_to_sampled": {
+      "median_energy_change_kcal_mol": -8.33911274194465,
+      "median_nearest_reference_rmsd_change_angstrom": 0.0,
+      "fraction_energy_decreased": 0.87,
+      "fraction_rmsd_improved": 0.43
+    },
+    "sampled_to_torsion_optimized": {
+      "median_energy_change_kcal_mol": -10.497770508672879,
+      "median_nearest_reference_rmsd_change_angstrom": -0.05314350183078875,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.6
+    },
+    "torsion_optimized_to_torsion_fixed_relaxed": {
+      "median_energy_change_kcal_mol": -38.966064041952194,
+      "median_nearest_reference_rmsd_change_angstrom": -0.04681525135632794,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.68
+    },
+    "torsion_fixed_relaxed_to_fully_relaxed": {
+      "median_energy_change_kcal_mol": -1.0836639344251005,
+      "median_nearest_reference_rmsd_change_angstrom": -0.012964933172598808,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.56
+    }
+  },
+  "torsion_optimization_converged": 96,
+  "torsion_fixed_relaxation_converged": 84,
+  "full_relaxation_converged": 100,
+  "fully_converged_subset": {
+    "molecules": 80,
+    "paired_changes": {
+      "initial_to_sampled": {
+        "energy_kcal_mol": {
+          "median_change": -7.478135379038818,
+          "exploratory_bootstrap_ci95": [
+            -12.060727446337395,
+            -4.775485893712247
+          ],
+          "fraction_improved": 0.875
+        },
+        "nearest_reference_rmsd_angstrom": {
+          "median_change": 0.0,
+          "exploratory_bootstrap_ci95": [
+            -0.0061954461260877725,
+            0.05614987223649015
+          ],
+          "fraction_improved": 0.45
+        }
+      },
+      "sampled_to_torsion_optimized": {
+        "energy_kcal_mol": {
+          "median_change": -9.790373732365552,
+          "exploratory_bootstrap_ci95": [
+            -12.804837585691418,
+            -7.702879395926033
+          ],
+          "fraction_improved": 1.0
+        },
+        "nearest_reference_rmsd_angstrom": {
+          "median_change": -0.04756964377703238,
+          "exploratory_bootstrap_ci95": [
+            -0.09938661887091338,
+            0.0025760681645105032
+          ],
+          "fraction_improved": 0.6
+        }
+      },
+      "torsion_optimized_to_torsion_fixed_relaxed": {
+        "energy_kcal_mol": {
+          "median_change": -38.02594564969543,
+          "exploratory_bootstrap_ci95": [
+            -41.19733860717134,
+            -33.75074099487918
+          ],
+          "fraction_improved": 1.0
+        },
+        "nearest_reference_rmsd_angstrom": {
+          "median_change": -0.0345151048983284,
+          "exploratory_bootstrap_ci95": [
+            -0.05383572604799686,
+            -0.010820491143461064
+          ],
+          "fraction_improved": 0.65
+        }
+      },
+      "torsion_fixed_relaxed_to_fully_relaxed": {
+        "energy_kcal_mol": {
+          "median_change": -0.9608620665310532,
+          "exploratory_bootstrap_ci95": [
+            -1.3905879503916339,
+            -0.5654003569341981
+          ],
+          "fraction_improved": 1.0
+        },
+        "nearest_reference_rmsd_angstrom": {
+          "median_change": -0.012117296399049762,
+          "exploratory_bootstrap_ci95": [
+            -0.03915501114123429,
+            0.005285683000495589
+          ],
+          "fraction_improved": 0.55
+        }
+      }
+    },
+    "maximum_torsion_constraint_deviation_degrees": 1.000516050054698,
+    "reference_mean_energy_gap": {
+      "initial": {
+        "median_gap_kcal_mol": 51.32806074677663,
+        "fraction_above_reference_mean": 1.0
+      },
+      "sampled": {
+        "median_gap_kcal_mol": 39.38758202824242,
+        "fraction_above_reference_mean": 1.0
+      },
+      "torsion_optimized": {
+        "median_gap_kcal_mol": 24.404468082675752,
+        "fraction_above_reference_mean": 1.0
+      },
+      "torsion_fixed_relaxed": {
+        "median_gap_kcal_mol": -11.568197941486964,
+        "fraction_above_reference_mean": 0.0625
+      },
+      "fully_relaxed": {
+        "median_gap_kcal_mol": -12.819755660497819,
+        "fraction_above_reference_mean": 0.0
+      }
+    }
+  }
+}

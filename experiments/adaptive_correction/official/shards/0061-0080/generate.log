@@ -1,0 +1,42 @@
+Starting generate with generation batch size 16
+CC(C)C(C)NC(=O)COc1ccc(S(=O)(=O)N2CCOCC2)cc1Cl
+0 rotable_bonds=11 n_confs=334 C[C@H](C)[C@H](C)NC(=O)COc1ccc(S(=O)(=O)N2CCOCC2)cc1Cl
+CC(C)CC(=O)NC(Sc1ccc(Cl)cc1)C(Cl)(Cl)Cl
+1 rotable_bonds=9 n_confs=100 C[C@@H](C)CC(=O)N[C@H](Sc1ccc(Cl)cc1)C(Cl)(Cl)Cl
+CC(C)CCNC(=O)CCSCCC(=O)NCCC(C)C
+2 rotable_bonds=18 n_confs=2192 CC(C)CCNC(=O)CCSCCC(=O)NCC[C@@H](C)C
+CC(C)CCc1c(O)nc(SCC(C)C)[nH]c1=O
+3 rotable_bonds=11 n_confs=324 CC(C)CSc1nc(O)c(CC[C@@H](C)C)c(=O)[nH]1
+CC(C)CN(CC(C)C)S(=O)(=O)N1CCC(C(=O)N2CCc3ccccc3C2)CC1
+4 rotable_bonds=12 n_confs=1502 CC(C)CN(C[C@@H](C)C)S(=O)(=O)N1CCC(C(=O)N2CCc3ccccc3C2)CC1
+CC(C)CSC1=NSC2=NC(=O)/C(=C\c3coc4ccccc4c3=O)C(=N)N12
+5 rotable_bonds=8 n_confs=18 CC(C)CSC1=NSC2=NC(=O)/C(=C\c3coc4ccccc4c3=O)C(=N)N12
+CC(C)Cc1nnc(NC(=O)CCNC(=O)c2ccco2)s1
+6 rotable_bonds=11 n_confs=258 C[C@@H](C)Cc1nnc(NC(=O)CCNC(=O)c2ccco2)s1
+CC(C)N1C(=O)C(O)(C2COC(C)(C)CC2=O)c2ccccc21
+7 rotable_bonds=7 n_confs=52 C[C@H](C)N1C(=O)[C@@](O)([C@@H]2COC(C)(C)CC2=O)c2ccccc21
+CC(C)N1C(=O)CC2(CC[NH+](CCOC(=O)C(O)(c3ccccc3)c3ccccc3)CC2)C1=O
+8 rotable_bonds=11 n_confs=260 C[C@H](C)N1C(=O)C[C@]2(CC[N@H+](CCOC(=O)C(O)(c3ccccc3)c3ccccc3)CC2)C1=O
+CC(C)N1C(=O)CCC1C(=O)NCc1ccc(F)cc1Cl
+9 rotable_bonds=7 n_confs=120 C[C@H](C)N1C(=O)CC[C@@H]1C(=O)NCc1ccc(F)cc1Cl
+CC(C)NC(=O)C(=O)NNC(=O)CCc1ccccc1
+10 rotable_bonds=11 n_confs=60 C[C@@H](C)NC(=O)C(=O)NNC(=O)CCc1ccccc1
+CC(C)NC(=O)c1ccc2c(c1)N(CC(=O)N1CCCC1)C(=O)C(C)(C)O2
+11 rotable_bonds=10 n_confs=176 C[C@@H](C)NC(=O)c1ccc2c(c1)N(CC(=O)N1CCCC1)C(=O)C(C)(C)O2
+CC(C)NC(=O)c1cccc(Cn2cc(Cl)cn2)c1
+12 rotable_bonds=7 n_confs=158 C[C@H](C)NC(=O)c1cccc(Cn2cc(Cl)cn2)c1
+CC(C)NC[C@@H](C(=O)N1CCN(c2ncnc3c2[C@H](C)C[C@@H]3O)CC1)c1ccc(Cl)cc1
+13 rotable_bonds=11 n_confs=1060 C[C@H](C)NC[C@@H](C(=O)N1CCN(c2ncnc3c2[C@H](C)C[C@@H]3O)CC1)c1ccc(Cl)cc1
+CC(C)OC(=O)C(C#N)c1nc2ccccc2nc1N1CCN(Cc2ccc3c(c2)OCO3)CC1
+14 rotable_bonds=10 n_confs=418 C[C@H](C)OC(=O)[C@H](C#N)c1nc2ccccc2nc1N1CCN(Cc2ccc3c(c2)OCO3)CC1
+CC(C)Oc1cccc(C(=O)C2CCCN(C(=O)c3ccccn3)C2)c1
+15 rotable_bonds=8 n_confs=162 C[C@@H](C)Oc1cccc(C(=O)[C@H]2CCCN(C(=O)c3ccccn3)C2)c1
+CC(C)Sc1nnc(NC(=O)c2ccco2)s1
+16 rotable_bonds=7 n_confs=18 C[C@@H](C)Sc1nnc(NC(=O)c2ccco2)s1
+CC(C)[C@@H](CN1CC[C@@](C)(c2cccc(O)c2)[C@@H](C)C1)NC(=O)[C@H]1Cc2ccc(O)cc2CN1
+17 rotable_bonds=13 n_confs=106 C[C@H](C)[C@@H](CN1CC[C@@](C)(c2cccc(O)c2)[C@@H](C)C1)NC(=O)[C@H]1Cc2ccc(O)cc2CN1
+CC(C)[C@H](NC(=O)N1C[C@@H]2C[C@H](C1)Cn1c2cccc1=O)C(=O)Nc1ccccc1F
+18 rotable_bonds=9 n_confs=90 C[C@H](C)[C@H](NC(=O)N1C[C@@H]2C[C@H](C1)Cn1c2cccc1=O)C(=O)Nc1ccccc1F
+CC(C)c1ccc(NC(=O)CCN2C(=O)[C@@H]3Cc4ccccc4CN3C2=O)cc1
+19 rotable_bonds=8 n_confs=262 C[C@H](C)c1ccc(NC(=O)CCN2C(=O)[C@@H]3Cc4ccccc4CN3C2=O)cc1
+Generated conformers for 20 molecules

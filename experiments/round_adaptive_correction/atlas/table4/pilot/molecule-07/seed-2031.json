@@ -1,0 +1,201 @@
+{
+  "seed": 2031,
+  "methods": [
+    "fixed",
+    "difference",
+    "atlas_p25_s30_b0",
+    "atlas_p25_s30_b2",
+    "atlas_p25_s60_b0",
+    "atlas_p25_s60_b2",
+    "atlas_p50_s30_b0",
+    "atlas_p50_s30_b2",
+    "atlas_p50_s60_b0",
+    "atlas_p50_s60_b2"
+  ],
+  "scores": {
+    "uncorrected": {
+      "js": 0.5839359340419887,
+      "state_mae": 0.1550842423279971
+    },
+    "fixed": {
+      "js": 0.4029251372379628,
+      "state_mae": 0.0839527524081675,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 59,
+          "difference": 0
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 640,
+          "difference": 0
+        }
+      },
+      "correction_seconds": 0.05354161933064461
+    },
+    "difference": {
+      "js": 0.3300159235910719,
+      "state_mae": 0.09124053288763634,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 24,
+          "difference": 40
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 314,
+          "difference": 326
+        }
+      },
+      "correction_seconds": 0.05302751623094082
+    },
+    "atlas_p25_s30_b0": {
+      "js": 0.29343232352875753,
+      "state_mae": 0.05889692627830607,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 18,
+          "gaussian": 12,
+          "difference": 44
+        },
+        "attempted": {
+          "global": 155,
+          "gaussian": 210,
+          "difference": 275
+        }
+      },
+      "correction_seconds": 0.07858876883983612
+    },
+    "atlas_p25_s30_b2": {
+      "js": 0.292858379651902,
+      "state_mae": 0.05383660354882835,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 15,
+          "gaussian": 11,
+          "difference": 46
+        },
+        "attempted": {
+          "global": 155,
+          "gaussian": 210,
+          "difference": 275
+        }
+      },
+      "correction_seconds": 0.07831079512834549
+    },
+    "atlas_p25_s60_b0": {
+      "js": 0.32011837386874187,
+      "state_mae": 0.08707232483186733,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 5,
+          "gaussian": 22,
+          "difference": 43
+        },
+        "attempted": {
+          "global": 167,
+          "gaussian": 224,
+          "difference": 249
+        }
+      },
+      "correction_seconds": 0.07892519235610962
+    },
+    "atlas_p25_s60_b2": {
+      "js": 0.3541868080688613,
+      "state_mae": 0.10734253577730142,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 7,
+          "gaussian": 21,
+          "difference": 41
+        },
+        "attempted": {
+          "global": 167,
+          "gaussian": 224,
+          "difference": 249
+        }
+      },
+      "correction_seconds": 0.07858436554670334
+    },
+    "atlas_p50_s30_b0": {
+      "js": 0.3778907576404419,
+      "state_mae": 0.08499420900571879,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 21,
+          "gaussian": 13,
+          "difference": 28
+        },
+        "attempted": {
+          "global": 337,
+          "gaussian": 141,
+          "difference": 162
+        }
+      },
+      "correction_seconds": 0.08061021752655506
+    },
+    "atlas_p50_s30_b2": {
+      "js": 0.382788547358873,
+      "state_mae": 0.09380629858672455,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 18,
+          "gaussian": 15,
+          "difference": 20
+        },
+        "attempted": {
+          "global": 337,
+          "gaussian": 141,
+          "difference": 162
+        }
+      },
+      "correction_seconds": 0.0809247400611639
+    },
+    "atlas_p50_s60_b0": {
+      "js": 0.3882888431797646,
+      "state_mae": 0.053272793796046485,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 12,
+          "gaussian": 16,
+          "difference": 34
+        },
+        "attempted": {
+          "global": 337,
+          "gaussian": 131,
+          "difference": 172
+        }
+      },
+      "correction_seconds": 0.08052667044103146
+    },
+    "atlas_p50_s60_b2": {
+      "js": 0.3921380989768123,
+      "state_mae": 0.0747080769483918,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 8,
+          "gaussian": 18,
+          "difference": 33
+        },
+        "attempted": {
+          "global": 337,
+          "gaussian": 131,
+          "difference": 172
+        }
+      },
+      "correction_seconds": 0.08081600442528725
+    }
+  }
+}

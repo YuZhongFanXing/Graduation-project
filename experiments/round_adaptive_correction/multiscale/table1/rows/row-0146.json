@@ -1,0 +1,35 @@
+{
+  "csv_row": 146,
+  "smiles": "CCCCC(=O)N[C@@H](NC(=O)CCCC)c1ccc(OCC(C)C)c(OC)c1",
+  "generated": 4994,
+  "baseline": {
+    "recall_coverage": 0.4048858630356428,
+    "recall_amr": 0.7829452411343645,
+    "precision_coverage": 0.1339607529034842,
+    "precision_amr": 0.9667049240074309
+  },
+  "methods": {
+    "difference": {
+      "metrics": {
+        "recall_coverage": 0.3576291549859832,
+        "recall_amr": 0.7871463065201604,
+        "precision_coverage": 0.10452543051661994,
+        "precision_amr": 0.9862246449134765
+      },
+      "target_evaluations": 104874,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 5574,
+          "difference": 1957
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 49793,
+          "difference": 50087
+        }
+      },
+      "correction_seconds": 16.961093313992023
+    }
+  }
+}

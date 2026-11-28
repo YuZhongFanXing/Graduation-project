@@ -1,0 +1,6 @@
+NVIDIA H200 2.7.1+cu128
+C#CCNC(=O)C1=C[C@@H](c2ccc(Br)cc2)C[C@@H](OCc2ccc(CO)cc2)O1
+[HAMI-core ERROR (pid:2507 thread=137810560126016 allocator.c:53)]: Device 0 OOM 23532274688 / 20971520000
+[HAMI-core ERROR (pid:2507 thread=137810560126016 allocator.c:53)]: Device 0 OOM 23777641472 / 20971520000
+0 rotable_bonds=11 n_confs=138 C#CCNC(=O)C1=C[C@@H](c2ccc(Br)cc2)C[C@@H](OCc2ccc(CO)cc2)O1
+C#CCOCCOCCOCCNc1nc(N2CCN(C(=O)[C@H](CCC(=O)O)n3cc(C(N)CO)nn3)CC2)nc(N2CCN(C(=O)[C@H](CCC(=O)O)n3cc(C([NH3+])CO)nn3)CC2)n1

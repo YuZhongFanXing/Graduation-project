@@ -1,0 +1,9 @@
+{
+  "smiles": "CC1(C)CSC(Nc2ccc(F)c(Cl)c2)=N1",
+  "seed": 2035,
+  "rotors": 4,
+  "importance_ess": 1.211817947810239,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 100,
+  "elapsed_seconds": 1.4122365601360798
+}

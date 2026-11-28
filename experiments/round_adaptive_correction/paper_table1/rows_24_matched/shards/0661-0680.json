@@ -1,0 +1,23 @@
+[
+  {
+    "csv_row": 663,
+    "smiles": "Cc1ccc(O)c(CNc2nc3ccccc3n2C(C)C)c1",
+    "status": "ensemble_difference",
+    "generated": 18,
+    "references": 9,
+    "energy_evaluations": 378,
+    "acceptance": 0.07777777777777778,
+    "baseline": {
+      "recall_coverage": 0.6666666666666666,
+      "recall_amr": 0.5462940329628313,
+      "precision_coverage": 0.16666666666666666,
+      "precision_amr": 1.1764590405080313
+    },
+    "corrected": {
+      "recall_coverage": 0.3333333333333333,
+      "recall_amr": 0.8014017578013618,
+      "precision_coverage": 0.2222222222222222,
+      "precision_amr": 1.0078930048497468
+    }
+  }
+]

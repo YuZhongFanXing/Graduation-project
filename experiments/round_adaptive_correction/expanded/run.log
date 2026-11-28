@@ -1,0 +1,255 @@
+d2-row0584 C[n+]1cccc(C(=O)[O-])c1
+2^16: between=[0.00014 0.     ], refinement=[inf inf]
+2^17: between=[8.e-05 0.e+00], refinement=[0.0001 0.    ]
+Prepared 1 dimension-2 references, exclusions: []
+d2-row0584 seed 2026 | diffusion 9.87s
+Smoke check passed for d2-row0584, seed 2026
+d2-row0676 Cc1ccc2[nH]c(=S)n(-c3cccnc3)c(=O)c2c1
+2^16: between=[3.3e-04 1.0e-05], refinement=[inf inf]
+2^17: between=[0.00012 0.     ], refinement=[8.e-05 0.e+00]
+d2-row0739 Cc1nn2cc(-c3cccc(Cl)c3)cnc2c1Cl
+2^16: between=[2.3e-04 2.0e-05], refinement=[inf inf]
+2^17: between=[9.e-05 3.e-05], refinement=[0.00011 0.     ]
+d2-row0757 Cn1c(=O)c2[nH]cnc2n(-c2ccccc2)c1=O
+2^16: between=[6.6e-04 3.0e-05], refinement=[inf inf]
+2^17: between=[0.00028 0.     ], refinement=[3.8e-04 1.0e-05]
+d2-row0794 NC(=O)C1CCC1
+2^16: between=[0.00257 0.00015], refinement=[inf inf]
+2^17: between=[0.00155 0.00018], refinement=[1.1e-03 9.0e-05]
+d2-row0796 NC(=O)N1c2ccccc2CC(=O)c2ccccc21
+2^16: between=[0.00438 0.00012], refinement=[inf inf]
+2^17: between=[2.4e-03 4.0e-05], refinement=[8.e-04 4.e-05]
+Prepared 6 dimension-2 references, exclusions: []
+d3-row0140 CC[C@]1(C)Cc2ccccc2-c2[nH]c(=S)[nH]c(=O)c21
+2^16: between=[0.00639 0.00268], refinement=[inf inf]
+2^17: between=[0.00385 0.00075], refinement=[0.00366 0.00162]
+d3-row0335 CN1CCN(S(=O)(=O)c2cnc(Cl)c(Br)c2)CC1
+2^16: between=[0.05281 0.00773], refinement=[inf inf]
+2^17: between=[0.01879 0.00347], refinement=[0.01603 0.00168]
+d3-row0442 COc1ccc(-c2cnc3n2CCCCC3)cc1
+2^16: between=[0.01465 0.00445], refinement=[inf inf]
+2^17: between=[0.01073 0.00192], refinement=[0.00591 0.0012 ]
+d3-row0468 COc1ccc(C2=CSC3=NNC4(CCCCC4)NN23)cc1
+2^16: between=[0.01287 0.00664], refinement=[inf inf]
+2^17: between=[0.01043 0.00295], refinement=[0.00435 0.00152]
+d3-row0518 COc1ccc(P2(=O)Nc3ccccc3N2)cc1
+2^16: between=[0.01497 0.00106], refinement=[inf inf]
+2^17: between=[0.00883 0.00048], refinement=[0.00568 0.00044]
+d3-row0547 COc1cccc2c1O[C@]1(C)C[C@H]2NC(=O)N1
+2^16: between=[0.01224 0.00338], refinement=[inf inf]
+2^17: between=[0.00711 0.00384], refinement=[0.00608 0.00249]
+Prepared 6 dimension-3 references, exclusions: []
+d4-row0111 C[C@H]1CCCCN1C(=O)c1cc(-c2ccc3c(c2)OCO3)on1
+2^16: between=[0.19901 0.06274], refinement=[inf inf]
+2^17: between=[0.18556 0.05283], refinement=[0.06343 0.00384]
+2^18: between=[0.11725 0.02067], refinement=[0.04819 0.01732]
+2^19: between=[0.05467 0.00969], refinement=[0.0348 0.0081]
+2^20: between=[0.03631 0.00423], refinement=[0.02279 0.00296]
+2^21: between=[0.02254 0.00285], refinement=[0.01109 0.00121]
+d4-row0169 CCCNc1nc2ccccc2c(=O)[nH]1
+2^16: between=[0.07978 0.01876], refinement=[inf inf]
+2^17: between=[0.05806 0.01782], refinement=[0.03454 0.0065 ]
+2^18: between=[0.0286  0.00577], refinement=[0.02101 0.01087]
+2^19: between=[0.02204 0.00328], refinement=[0.0112  0.00129]
+d4-row0204 CCN1CCN(c2ncnc3c2cnn3-c2ccccc2)CC1
+2^16: between=[0.22295 0.07252], refinement=[inf inf]
+2^17: between=[0.13586 0.03128], refinement=[0.06863 0.01077]
+2^18: between=[0.06797 0.01449], refinement=[0.05317 0.0184 ]
+2^19: between=[0.06566 0.00862], refinement=[0.02457 0.00441]
+2^20: between=[0.05071 0.0061 ], refinement=[0.01347 0.00238]
+2^21: between=[0.01495 0.00264], refinement=[0.02727 0.00201]
+d4-row0275 CCSC1=C(C#N)C(=O)n2c1cc1c2CCCC1
+2^16: between=[0.0279  0.00521], refinement=[inf inf]
+2^17: between=[0.02234 0.00276], refinement=[0.00527 0.00121]
+d4-row0413 COc1cc(N2CCCC2)ccc1[N+](=O)[O-]
+2^16: between=[0.09647 0.02246], refinement=[inf inf]
+2^17: between=[0.10543 0.01454], refinement=[0.02421 0.00837]
+2^18: between=[0.03889 0.00861], refinement=[0.03964 0.00655]
+2^19: between=[0.03674 0.00761], refinement=[0.01193 0.00283]
+2^20: between=[0.01417 0.00297], refinement=[0.0077  0.00133]
+d4-row0446 COc1ccc(-n2c(=O)c3c4c(sc3n3c(C)nnc23)CCCC4)cc1
+2^16: between=[0.0961  0.06847], refinement=[inf inf]
+2^17: between=[0.07154 0.01742], refinement=[0.02409 0.00759]
+2^18: between=[0.03958 0.0075 ], refinement=[0.027   0.01396]
+2^19: between=[0.03985 0.00485], refinement=[0.00819 0.00293]
+2^20: between=[0.02369 0.00263], refinement=[0.00717 0.00261]
+Prepared 6 dimension-4 references, exclusions: []
+d2-row0584 seed 2027 | diffusion 10.70s
+d2-row0584 seed 2028 | diffusion 7.20s
+d2-row0584 seed 2029 | diffusion 7.37s
+d2-row0584 seed 2030 | diffusion 7.07s
+d2-row0584 seed 2031 | diffusion 7.13s
+d2-row0584 seed 2032 | diffusion 7.22s
+d2-row0584 seed 2033 | diffusion 7.21s
+d2-row0584 seed 2034 | diffusion 6.89s
+d2-row0584 seed 2035 | diffusion 6.92s
+d2-row0676 seed 2026 | diffusion 7.11s
+d2-row0676 seed 2027 | diffusion 6.97s
+d2-row0676 seed 2028 | diffusion 7.01s
+d2-row0676 seed 2029 | diffusion 6.63s
+d2-row0676 seed 2030 | diffusion 6.20s
+d2-row0676 seed 2031 | diffusion 6.05s
+d2-row0676 seed 2032 | diffusion 7.03s
+d2-row0676 seed 2033 | diffusion 7.05s
+d2-row0676 seed 2034 | diffusion 7.56s
+d2-row0676 seed 2035 | diffusion 7.39s
+d2-row0739 seed 2026 | diffusion 7.39s
+d2-row0739 seed 2027 | diffusion 6.67s
+d2-row0739 seed 2028 | diffusion 6.53s
+d2-row0739 seed 2029 | diffusion 6.69s
+d2-row0739 seed 2030 | diffusion 6.49s
+d2-row0739 seed 2031 | diffusion 6.32s
+d2-row0739 seed 2032 | diffusion 6.58s
+d2-row0739 seed 2033 | diffusion 6.17s
+d2-row0739 seed 2034 | diffusion 6.49s
+d2-row0739 seed 2035 | diffusion 5.54s
+d2-row0757 seed 2026 | diffusion 6.03s
+d2-row0757 seed 2027 | diffusion 6.64s
+d2-row0757 seed 2028 | diffusion 6.78s
+d2-row0757 seed 2029 | diffusion 7.05s
+d2-row0757 seed 2030 | diffusion 6.67s
+d2-row0757 seed 2031 | diffusion 6.79s
+d2-row0757 seed 2032 | diffusion 6.86s
+d2-row0757 seed 2033 | diffusion 7.03s
+d2-row0757 seed 2034 | diffusion 6.64s
+d2-row0757 seed 2035 | diffusion 6.30s
+d2-row0794 seed 2026 | diffusion 5.47s
+d2-row0794 seed 2027 | diffusion 5.79s
+d2-row0794 seed 2028 | diffusion 5.96s
+d2-row0794 seed 2029 | diffusion 5.93s
+d2-row0794 seed 2030 | diffusion 6.66s
+d2-row0794 seed 2031 | diffusion 6.89s
+d2-row0794 seed 2032 | diffusion 6.76s
+d2-row0794 seed 2033 | diffusion 6.82s
+d2-row0794 seed 2034 | diffusion 6.86s
+d2-row0794 seed 2035 | diffusion 6.66s
+d2-row0796 seed 2026 | diffusion 7.30s
+d2-row0796 seed 2027 | diffusion 7.07s
+d2-row0796 seed 2028 | diffusion 6.60s
+d2-row0796 seed 2029 | diffusion 6.64s
+d2-row0796 seed 2030 | diffusion 6.94s
+d2-row0796 seed 2031 | diffusion 6.71s
+d2-row0796 seed 2032 | diffusion 8.12s
+d2-row0796 seed 2033 | diffusion 6.96s
+d2-row0796 seed 2034 | diffusion 7.54s
+d2-row0796 seed 2035 | diffusion 6.99s
+d3-row0140 seed 2026 | diffusion 7.71s
+d3-row0140 seed 2027 | diffusion 8.88s
+d3-row0140 seed 2028 | diffusion 6.71s
+d3-row0140 seed 2029 | diffusion 7.27s
+d3-row0140 seed 2030 | diffusion 5.97s
+d3-row0140 seed 2031 | diffusion 6.91s
+d3-row0140 seed 2032 | diffusion 7.07s
+d3-row0140 seed 2033 | diffusion 7.87s
+d3-row0140 seed 2034 | diffusion 7.51s
+d3-row0140 seed 2035 | diffusion 8.51s
+d3-row0335 seed 2026 | diffusion 7.64s
+d3-row0335 seed 2027 | diffusion 7.86s
+d3-row0335 seed 2028 | diffusion 7.84s
+d3-row0335 seed 2029 | diffusion 7.91s
+d3-row0335 seed 2030 | diffusion 7.60s
+d3-row0335 seed 2031 | diffusion 6.83s
+d3-row0335 seed 2032 | diffusion 6.20s
+d3-row0335 seed 2033 | diffusion 7.65s
+d3-row0335 seed 2034 | diffusion 7.25s
+d3-row0335 seed 2035 | diffusion 7.94s
+d3-row0442 seed 2026 | diffusion 8.04s
+d3-row0442 seed 2027 | diffusion 7.73s
+d3-row0442 seed 2028 | diffusion 8.17s
+d3-row0442 seed 2029 | diffusion 8.21s
+d3-row0442 seed 2030 | diffusion 8.06s
+d3-row0442 seed 2031 | diffusion 8.07s
+d3-row0442 seed 2032 | diffusion 6.79s
+d3-row0442 seed 2033 | diffusion 7.31s
+d3-row0442 seed 2034 | diffusion 7.49s
+d3-row0442 seed 2035 | diffusion 6.80s
+d3-row0468 seed 2026 | diffusion 8.75s
+d3-row0468 seed 2027 | diffusion 8.89s
+d3-row0468 seed 2028 | diffusion 9.01s
+d3-row0468 seed 2029 | diffusion 8.84s
+d3-row0468 seed 2030 | diffusion 8.98s
+d3-row0468 seed 2031 | diffusion 8.97s
+d3-row0468 seed 2032 | diffusion 8.96s
+d3-row0468 seed 2033 | diffusion 8.17s
+d3-row0468 seed 2034 | diffusion 7.56s
+d3-row0468 seed 2035 | diffusion 8.62s
+d3-row0518 seed 2026 | diffusion 7.56s
+d3-row0518 seed 2027 | diffusion 7.41s
+d3-row0518 seed 2028 | diffusion 7.51s
+d3-row0518 seed 2029 | diffusion 7.87s
+d3-row0518 seed 2030 | diffusion 7.82s
+d3-row0518 seed 2031 | diffusion 7.96s
+d3-row0518 seed 2032 | diffusion 7.48s
+d3-row0518 seed 2033 | diffusion 7.03s
+d3-row0518 seed 2034 | diffusion 7.08s
+d3-row0518 seed 2035 | diffusion 7.09s
+d3-row0547 seed 2026 | diffusion 7.97s
+d3-row0547 seed 2027 | diffusion 7.21s
+d3-row0547 seed 2028 | diffusion 7.02s
+d3-row0547 seed 2029 | diffusion 7.99s
+d3-row0547 seed 2030 | diffusion 8.64s
+d3-row0547 seed 2031 | diffusion 8.84s
+d3-row0547 seed 2032 | diffusion 8.26s
+d3-row0547 seed 2033 | diffusion 8.73s
+d3-row0547 seed 2034 | diffusion 8.23s
+d3-row0547 seed 2035 | diffusion 8.29s
+d4-row0111 seed 2026 | diffusion 8.99s
+d4-row0111 seed 2027 | diffusion 8.36s
+d4-row0111 seed 2028 | diffusion 9.52s
+d4-row0111 seed 2029 | diffusion 9.03s
+d4-row0111 seed 2030 | diffusion 8.87s
+d4-row0111 seed 2031 | diffusion 8.82s
+d4-row0111 seed 2032 | diffusion 7.85s
+d4-row0111 seed 2033 | diffusion 8.96s
+d4-row0111 seed 2034 | diffusion 9.61s
+d4-row0111 seed 2035 | diffusion 9.25s
+d4-row0169 seed 2026 | diffusion 6.99s
+d4-row0169 seed 2027 | diffusion 7.08s
+d4-row0169 seed 2028 | diffusion 7.23s
+d4-row0169 seed 2029 | diffusion 8.31s
+d4-row0169 seed 2030 | diffusion 8.24s
+d4-row0169 seed 2031 | diffusion 7.71s
+d4-row0169 seed 2032 | diffusion 7.86s
+d4-row0169 seed 2033 | diffusion 7.77s
+d4-row0169 seed 2034 | diffusion 7.66s
+d4-row0169 seed 2035 | diffusion 7.95s
+d4-row0204 seed 2026 | diffusion 9.09s
+d4-row0204 seed 2027 | diffusion 8.68s
+d4-row0204 seed 2028 | diffusion 8.73s
+d4-row0204 seed 2029 | diffusion 8.60s
+d4-row0204 seed 2030 | diffusion 7.76s
+d4-row0204 seed 2031 | diffusion 7.16s
+d4-row0204 seed 2032 | diffusion 8.63s
+d4-row0204 seed 2033 | diffusion 8.72s
+d4-row0204 seed 2034 | diffusion 9.94s
+d4-row0204 seed 2035 | diffusion 9.45s
+d4-row0275 seed 2026 | diffusion 8.36s
+d4-row0275 seed 2027 | diffusion 8.65s
+d4-row0275 seed 2028 | diffusion 8.23s
+d4-row0275 seed 2029 | diffusion 7.75s
+d4-row0275 seed 2030 | diffusion 7.78s
+d4-row0275 seed 2031 | diffusion 7.80s
+d4-row0275 seed 2032 | diffusion 8.06s
+d4-row0275 seed 2033 | diffusion 8.27s
+d4-row0275 seed 2034 | diffusion 8.21s
+d4-row0275 seed 2035 | diffusion 6.91s
+d4-row0413 seed 2026 | diffusion 6.93s
+d4-row0413 seed 2027 | diffusion 6.83s
+d4-row0413 seed 2028 | diffusion 8.17s
+d4-row0413 seed 2029 | diffusion 7.91s
+d4-row0413 seed 2030 | diffusion 8.02s
+d4-row0413 seed 2031 | diffusion 7.35s
+d4-row0413 seed 2032 | diffusion 7.37s
+d4-row0413 seed 2033 | diffusion 7.77s
+d4-row0413 seed 2034 | diffusion 7.68s
+d4-row0413 seed 2035 | diffusion 8.06s
+d4-row0446 seed 2026 | diffusion 8.56s
+d4-row0446 seed 2027 | diffusion 8.60s
+d4-row0446 seed 2028 | diffusion 8.98s
+d4-row0446 seed 2029 | diffusion 8.80s
+d4-row0446 seed 2030 | diffusion 8.74s
+d4-row0446 seed 2031 | diffusion 8.62s
+d4-row0446 seed 2032 | diffusion 8.72s
+d4-row0446 seed 2033 | diffusion 8.86s
+d4-row0446 seed 2034 | diffusion 8.79s
+d4-row0446 seed 2035 | diffusion 8.50s

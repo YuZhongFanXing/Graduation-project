@@ -1,0 +1,165 @@
+{
+  "rows": [
+    {
+      "smiles": "O=S(=O)(NC1CCCCC1N1CCN(c2ccc(F)cc2)CC1)c1ccc(Cl)cc1",
+      "corrected_smiles": "O=S(=O)(N[C@H]1CCCC[C@H]1N1CCN(c2ccc(F)cc2)CC1)c1ccc(Cl)cc1",
+      "recall_coverage": 0.532608695652174,
+      "recall_amr": 0.7321465237701079,
+      "precision_coverage": 0.1358695652173913,
+      "precision_amr": 1.1271915275232944
+    },
+    {
+      "smiles": "O=S(=O)(Nc1ccc(N2CCCCC2)cc1)c1ccccc1",
+      "corrected_smiles": "O=S(=O)(Nc1ccc(N2CCCCC2)cc1)c1ccccc1",
+      "recall_coverage": 0.9038461538461539,
+      "recall_amr": 0.504360250399529,
+      "precision_coverage": 0.9326923076923077,
+      "precision_amr": 0.5046670851868549
+    },
+    {
+      "smiles": "O=S(=O)(Nc1ccccc1F)c1ccc2nsnc2c1",
+      "corrected_smiles": "O=S(=O)(Nc1ccccc1F)c1ccc2nsnc2c1",
+      "recall_coverage": 0.7333333333333333,
+      "recall_amr": 0.5956661530810365,
+      "precision_coverage": 0.5666666666666667,
+      "precision_amr": 0.7334832332834036
+    },
+    {
+      "smiles": "O=S(=O)(Nc1cccnc1Cl)c1ccc2c(c1)OCCO2",
+      "corrected_smiles": "O=S(=O)(Nc1cccnc1Cl)c1ccc2c(c1)OCCO2",
+      "recall_coverage": 0.92,
+      "recall_amr": 0.5281870118738784,
+      "precision_coverage": 0.64,
+      "precision_amr": 0.6937740857591592
+    },
+    {
+      "smiles": "O=S(=O)(c1ccc(F)cc1)N1CCN(c2ccccn2)CC1",
+      "corrected_smiles": "O=S(=O)(c1ccc(F)cc1)N1CCN(c2ccccn2)CC1",
+      "recall_coverage": 0.7058823529411765,
+      "recall_amr": 0.6775530258328144,
+      "precision_coverage": 0.7941176470588235,
+      "precision_amr": 0.576857690476141
+    },
+    {
+      "smiles": "O=S(=O)(c1ccc2[nH]c3c(c2c1)CCCC3)N1CCCCC1",
+      "corrected_smiles": "O=S(=O)(c1ccc2[nH]c3c(c2c1)CCCC3)N1CCCCC1",
+      "recall_coverage": 0.9375,
+      "recall_amr": 0.45291431105708757,
+      "precision_coverage": 0.90625,
+      "precision_amr": 0.49688297336229204
+    },
+    {
+      "smiles": "O=S1(=O)CC(O)C(NCc2ccco2)C1",
+      "corrected_smiles": "O=S1(=O)C[C@@H](O)[C@@H](NCc2ccco2)C1",
+      "recall_coverage": 0.9636363636363636,
+      "recall_amr": 0.44771714487912123,
+      "precision_coverage": 0.8,
+      "precision_amr": 0.5523222226573004
+    },
+    {
+      "smiles": "O=S1(=O)NC(CC2=CCCCC2)C2CCCCC2O1",
+      "corrected_smiles": "O=S1(=O)N[C@@H](CC2=CCCCC2)[C@H]2CCCC[C@H]2O1",
+      "recall_coverage": 0.9423076923076923,
+      "recall_amr": 0.461234709538997,
+      "precision_coverage": 0.6057692307692307,
+      "precision_amr": 0.7169700678150572
+    },
+    {
+      "smiles": "O=[N+]([O-])c1cccc(NC(=S)N2CCN(S(=O)(=O)c3ccccc3)CC2)c1",
+      "corrected_smiles": "O=[N+]([O-])c1cccc(NC(=S)N2CCN(S(=O)(=O)c3ccccc3)CC2)c1",
+      "recall_coverage": 0.30275229357798167,
+      "recall_amr": 0.9653903562133823,
+      "precision_coverage": 0.23394495412844038,
+      "precision_amr": 0.9334655787186804
+    },
+    {
+      "smiles": "O=[N+]([O-])c1cccc(/C=C2\\CCC(/C=N/Nc3ccc4ccccc4n3)=C2N2CCOCC2)c1",
+      "corrected_smiles": "O=[N+]([O-])c1cccc(/C=C2\\CCC(/C=N/Nc3ccc4ccccc4n3)=C2N2CCOCC2)c1",
+      "recall_coverage": 0.603448275862069,
+      "recall_amr": 0.6674531330137261,
+      "precision_coverage": 0.33620689655172414,
+      "precision_amr": 1.0358695942940113
+    },
+    {
+      "smiles": "O=[n+]1cc(-c2cc3ccccc3o2)n([O-])c2c1CCCC2",
+      "corrected_smiles": "O=[n+]1cc(-c2cc3ccccc3o2)n([O-])c2c1CCCC2",
+      "recall_coverage": 1.0,
+      "recall_amr": 0.24886786252066817,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.26309147645893294
+    },
+    {
+      "smiles": "O=c1[nH]c2cc3c(cc2cc1CN(Cc1nnnn1C1CCCC1)C1CCCC1)OCCO3",
+      "corrected_smiles": "O=c1[nH]c2cc3c(cc2cc1CN(Cc1nnnn1C1CCCC1)C1CCCC1)OCCO3",
+      "recall_coverage": 0.936046511627907,
+      "recall_amr": 0.5556713573375296,
+      "precision_coverage": 0.39098837209302323,
+      "precision_amr": 0.8861862981611596
+    },
+    {
+      "smiles": "O=c1[nH]c2ccc(S(=O)(=O)NCCO)cc2[nH]1",
+      "corrected_smiles": "O=c1[nH]c2ccc(S(=O)(=O)NCCO)cc2[nH]1",
+      "recall_coverage": 1.0,
+      "recall_amr": 0.2778885040668409,
+      "precision_coverage": 0.9947916666666666,
+      "precision_amr": 0.3115147060264302
+    },
+    {
+      "smiles": "O=c1[nH]cnc2c1ncn2Cc1ccc([N+](=O)[O-])cc1",
+      "corrected_smiles": "O=c1[nH]cnc2c1ncn2Cc1ccc([N+](=O)[O-])cc1",
+      "recall_coverage": 1.0,
+      "recall_amr": 0.20699961528879268,
+      "precision_coverage": 0.85,
+      "precision_amr": 0.4762410928334382
+    },
+    {
+      "smiles": "O=c1c(Cl)c(NCCO)cnn1-c1cccc(Cl)c1",
+      "corrected_smiles": "O=c1c(Cl)c(NCCO)cnn1-c1cccc(Cl)c1",
+      "recall_coverage": 1.0,
+      "recall_amr": 0.2912288663654058,
+      "precision_coverage": 0.9428571428571428,
+      "precision_amr": 0.44064956436750347
+    },
+    {
+      "smiles": "O=c1c2cc(NC(=S)NCc3cccnc3)ccc2nc2n1CCCCC2",
+      "corrected_smiles": "O=c1c2cc(NC(=S)NCc3cccnc3)ccc2nc2n1CCCCC2",
+      "recall_coverage": 0.5769230769230769,
+      "recall_amr": 0.7120704705728568,
+      "precision_coverage": 0.46153846153846156,
+      "precision_amr": 0.8029396059485194
+    },
+    {
+      "smiles": "O=c1c2ccccc2c2ccccc2c(=O)n1Cc1cccnc1",
+      "corrected_smiles": "O=c1c2ccccc2c2ccccc2c(=O)n1Cc1cccnc1",
+      "recall_coverage": 1.0,
+      "recall_amr": 0.4991438117358846,
+      "precision_coverage": 0.8125,
+      "precision_amr": 0.637674477151585
+    },
+    {
+      "smiles": "O=c1c2cn[nH]c2nc(SCc2cc(=O)n3cc(Br)ccc3n2)n1-c1ccc(Br)cc1",
+      "corrected_smiles": "O=c1c2cn[nH]c2nc(SCc2cc(=O)n3cc(Br)ccc3n2)n1-c1ccc(Br)cc1",
+      "recall_coverage": 0.7948717948717948,
+      "recall_amr": 0.560837182741496,
+      "precision_coverage": 0.7307692307692307,
+      "precision_amr": 0.6878586490735427
+    },
+    {
+      "smiles": "O=c1oc2ccccc2c(CNc2ccccc2)c1[N+](=O)[O-]",
+      "corrected_smiles": "O=c1oc2ccccc2c(CNc2ccccc2)c1[N+](=O)[O-]",
+      "recall_coverage": 1.0,
+      "recall_amr": 0.5076685780259248,
+      "precision_coverage": 0.8571428571428571,
+      "precision_amr": 0.6044156657993822
+    },
+    {
+      "smiles": "OC(CNCCCCNCC(O)C(F)(F)F)C(F)(F)F",
+      "corrected_smiles": "O[C@@H](CNCCCCNC[C@@H](O)C(F)(F)F)C(F)(F)F",
+      "recall_coverage": 0.5407925407925408,
+      "recall_amr": 0.7509285947555183,
+      "precision_coverage": 0.3344988344988345,
+      "precision_amr": 0.8144592425877273
+    }
+  ],
+  "model_failures": 0
+}

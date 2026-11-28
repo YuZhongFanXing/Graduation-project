@@ -1,0 +1,7 @@
+{
+  "selected": null,
+  "pilot_eligible": [],
+  "rule": "minimum Table 4 JS among configurations satisfying four Table 1 point-estimate guards",
+  "pilot_table1_rows": 100,
+  "pilot_table4_molecules": 11
+}

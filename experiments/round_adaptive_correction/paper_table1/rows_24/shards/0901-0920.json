@@ -1,0 +1,44 @@
+[
+  {
+    "csv_row": 906,
+    "smiles": "O=C(Nc1ccc(S(=O)(=O)Nc2nccs2)cc1)C(c1ccccc1)c1ccccc1",
+    "status": "undefined_torsion_coordinates",
+    "generated": 110,
+    "references": 55,
+    "energy_evaluations": 0,
+    "acceptance": null,
+    "baseline": {
+      "recall_coverage": 0.6,
+      "recall_amr": 0.6930934855544898,
+      "precision_coverage": 0.3090909090909091,
+      "precision_amr": 0.9618293250462447
+    },
+    "corrected": {
+      "recall_coverage": 0.6,
+      "recall_amr": 0.6930934855544898,
+      "precision_coverage": 0.3090909090909091,
+      "precision_amr": 0.9618293250462447
+    }
+  },
+  {
+    "csv_row": 917,
+    "smiles": "O=C(Nc1nnc(-c2ccccc2)o1)c1cc(Cl)sc1Cl",
+    "status": "undefined_torsion_coordinates",
+    "generated": 20,
+    "references": 10,
+    "energy_evaluations": 0,
+    "acceptance": null,
+    "baseline": {
+      "recall_coverage": 0.9,
+      "recall_amr": 0.3954514561389465,
+      "precision_coverage": 0.95,
+      "precision_amr": 0.2942004312010017
+    },
+    "corrected": {
+      "recall_coverage": 0.9,
+      "recall_amr": 0.3954514561389465,
+      "precision_coverage": 0.95,
+      "precision_amr": 0.2942004312010017
+    }
+  }
+]

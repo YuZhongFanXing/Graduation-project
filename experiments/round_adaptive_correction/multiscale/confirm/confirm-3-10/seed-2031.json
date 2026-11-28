@@ -1,0 +1,81 @@
+{
+  "seed": 2031,
+  "scores": {
+    "uncorrected": {
+      "js": 0.6666344086112147,
+      "state_mae": 0.288929780426634
+    },
+    "difference": {
+      "js": 0.5537093094299385,
+      "state_mae": 0.181894319499612,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 38,
+          "difference": 39
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 294,
+          "difference": 346
+        }
+      },
+      "correction_seconds": 0.04594360291957855
+    },
+    "atlas_p50_s30_b2": {
+      "js": 0.44774805924045297,
+      "state_mae": 0.11320878650516383,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 37,
+          "gaussian": 26,
+          "difference": 14
+        },
+        "attempted": {
+          "global": 326,
+          "gaussian": 147,
+          "difference": 167
+        }
+      },
+      "correction_seconds": 0.07231970317661762
+    },
+    "atlas_p50_s15_b2": {
+      "js": 0.45812570283430815,
+      "state_mae": 0.13357754544737477,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 34,
+          "gaussian": 21,
+          "difference": 23
+        },
+        "attempted": {
+          "global": 336,
+          "gaussian": 139,
+          "difference": 165
+        }
+      },
+      "correction_seconds": 0.07644522935152054
+    },
+    "multiscale_p50_n75": {
+      "js": 0.4408669514801263,
+      "state_mae": 0.07772765283294532,
+      "target_evaluations": 672,
+      "moves": {
+        "accepted": {
+          "global": 35,
+          "gaussian": 27,
+          "difference": 27
+        },
+        "attempted": {
+          "global": 311,
+          "gaussian": 148,
+          "difference": 181
+        }
+      },
+      "correction_seconds": 0.07510255463421345
+    }
+  }
+}

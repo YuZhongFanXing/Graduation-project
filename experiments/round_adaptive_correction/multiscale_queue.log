@@ -1,0 +1,519 @@
+2026-11-23T09:13:48Z starting confirm-reference
+2^16: between=[0.0086  0.00086], refinement=[inf inf]
+2^17: between=[0.00422 0.00034], refinement=[4.48e-03 1.00e-05]
+confirm confirm-3-01: reference converged=True
+2^16: between=[0.04669 0.0198 ], refinement=[inf inf]
+2^17: between=[0.02269 0.01021], refinement=[0.01418 0.00687]
+2^18: between=[0.0121  0.00599], refinement=[0.00928 0.0028 ]
+confirm confirm-3-02: reference converged=True
+2^16: between=[0.01899 0.00899], refinement=[inf inf]
+2^17: between=[0.01221 0.0031 ], refinement=[0.00471 0.00135]
+confirm confirm-3-03: reference converged=True
+2^16: between=[0.00183 0.00025], refinement=[inf inf]
+2^17: between=[0.00052 0.00011], refinement=[0.00056 0.00011]
+confirm confirm-3-04: reference converged=True
+2^16: between=[0.03892 0.00996], refinement=[inf inf]
+2^17: between=[0.01638 0.00215], refinement=[0.00574 0.00054]
+confirm confirm-3-05: reference converged=True
+2^16: between=[0.01315 0.00148], refinement=[inf inf]
+2^17: between=[0.00393 0.00028], refinement=[0.00434 0.00049]
+confirm confirm-3-06: reference converged=True
+2^16: between=[0.00843 0.00364], refinement=[inf inf]
+2^17: between=[0.00519 0.00062], refinement=[0.00286 0.00118]
+confirm confirm-3-07: reference converged=True
+2^16: between=[0.0055  0.00091], refinement=[inf inf]
+2^17: between=[0.00156 0.00013], refinement=[0.00147 0.00021]
+confirm confirm-3-08: reference converged=True
+2^16: between=[0.03799 0.01686], refinement=[inf inf]
+2^17: between=[0.02201 0.0038 ], refinement=[0.01739 0.00763]
+confirm confirm-3-09: reference converged=True
+2^16: between=[0.08845 0.05298], refinement=[inf inf]
+2^17: between=[0.06271 0.02796], refinement=[0.03274 0.01039]
+2^18: between=[0.05614 0.00734], refinement=[0.01547 0.0092 ]
+2^19: between=[0.03022 0.00814], refinement=[0.02047 0.00418]
+2^20: between=[0.01694 0.002  ], refinement=[0.00302 0.00108]
+confirm confirm-3-10: reference converged=True
+2^16: between=[0.00905 0.0027 ], refinement=[inf inf]
+2^17: between=[0.00495 0.00085], refinement=[0.00321 0.00103]
+confirm confirm-3-11: reference converged=True
+2^16: between=[0.01818 0.00569], refinement=[inf inf]
+2^17: between=[0.00835 0.00271], refinement=[0.00933 0.00192]
+confirm confirm-3-12: reference converged=True
+2^16: between=[0.0195 0.0061], refinement=[inf inf]
+2^17: between=[0.00971 0.00172], refinement=[0.00866 0.00288]
+confirm confirm-3-13: reference converged=True
+2^16: between=[0.00804 0.00253], refinement=[inf inf]
+2^17: between=[0.00243 0.00104], refinement=[0.00273 0.00119]
+confirm confirm-3-14: reference converged=True
+2^16: between=[0.14438 0.02434], refinement=[inf inf]
+2^17: between=[0.07727 0.00873], refinement=[0.03675 0.0018 ]
+2^18: between=[0.02915 0.00232], refinement=[0.01794 0.00068]
+confirm confirm-3-15: reference converged=True
+2^16: between=[0.01461 0.00387], refinement=[inf inf]
+2^17: between=[0.00949 0.00193], refinement=[0.0049  0.00014]
+confirm confirm-3-16: reference converged=True
+2^16: between=[0.01247 0.00283], refinement=[inf inf]
+2^17: between=[0.00533 0.00165], refinement=[0.00427 0.00131]
+confirm confirm-3-17: reference converged=True
+2^16: between=[0.04401 0.00966], refinement=[inf inf]
+2^17: between=[0.03135 0.00696], refinement=[0.01618 0.00709]
+2^18: between=[0.02006 0.00236], refinement=[0.00903 0.00121]
+confirm confirm-3-18: reference converged=True
+2^16: between=[0.07993 0.06805], refinement=[inf inf]
+2^17: between=[0.0565  0.05079], refinement=[0.03776 0.01685]
+2^18: between=[0.02516 0.01626], refinement=[0.01751 0.00769]
+2^19: between=[0.02187 0.00586], refinement=[0.01105 0.00533]
+confirm confirm-3-19: reference converged=True
+2^16: between=[0.05191 0.01169], refinement=[inf inf]
+2^17: between=[0.02635 0.00478], refinement=[0.02012 0.00103]
+confirm confirm-3-20: reference converged=True
+2^16: between=[0.00306 0.00017], refinement=[inf inf]
+2^17: between=[5.2e-04 9.0e-05], refinement=[1.13e-03 6.00e-05]
+confirm confirm-3-21: reference converged=True
+2^16: between=[3.36e-03 8.00e-05], refinement=[inf inf]
+2^17: between=[2.11e-03 8.00e-05], refinement=[1.54e-03 3.00e-05]
+confirm confirm-3-22: reference converged=True
+2^16: between=[0.03286 0.00515], refinement=[inf inf]
+2^17: between=[0.01897 0.00464], refinement=[0.01657 0.00307]
+confirm confirm-3-23: reference converged=True
+2^16: between=[0.00308 0.00029], refinement=[inf inf]
+2^17: between=[0.00171 0.00011], refinement=[1.2e-03 5.0e-05]
+confirm confirm-3-24: reference converged=True
+2^16: between=[0.01564 0.00416], refinement=[inf inf]
+2^17: between=[0.01085 0.00091], refinement=[0.00353 0.00034]
+confirm confirm-3-25: reference converged=True
+2^16: between=[0.01341 0.00508], refinement=[inf inf]
+2^17: between=[0.01016 0.0023 ], refinement=[0.00639 0.00209]
+confirm confirm-3-26: reference converged=True
+2^16: between=[0.01022 0.00404], refinement=[inf inf]
+2^17: between=[0.00804 0.00156], refinement=[0.00362 0.00089]
+confirm confirm-3-27: reference converged=True
+2^16: between=[0.0183  0.00387], refinement=[inf inf]
+2^17: between=[0.01053 0.00171], refinement=[0.01062 0.00283]
+confirm confirm-3-28: reference converged=True
+2^16: between=[0.02331 0.00323], refinement=[inf inf]
+2^17: between=[0.00767 0.00141], refinement=[0.0112  0.00186]
+confirm confirm-3-29: reference converged=True
+2^16: between=[0.1074  0.01499], refinement=[inf inf]
+2^17: between=[0.05401 0.00489], refinement=[0.01723 0.00931]
+2^18: between=[0.01309 0.00275], refinement=[0.0188  0.00185]
+confirm confirm-3-30: reference converged=True
+2^16: between=[0.06999 0.01925], refinement=[inf inf]
+2^17: between=[0.04318 0.009  ], refinement=[0.02917 0.00808]
+2^18: between=[0.03323 0.0081 ], refinement=[0.02062 0.00321]
+2^19: between=[0.0192  0.00457], refinement=[0.01447 0.00559]
+confirm confirm-4-01: reference converged=True
+2^16: between=[0.02891 0.0057 ], refinement=[inf inf]
+2^17: between=[0.01709 0.00266], refinement=[0.01453 0.00357]
+confirm confirm-4-02: reference converged=True
+2^16: between=[0.29801 0.13923], refinement=[inf inf]
+2^17: between=[0.21741 0.07661], refinement=[0.11619 0.01276]
+2^18: between=[0.17736 0.02289], refinement=[0.05707 0.01834]
+2^19: between=[0.16808 0.01804], refinement=[0.03821 0.00261]
+2^20: between=[0.13413 0.00672], refinement=[0.02561 0.00325]
+2^21: between=[0.0205  0.00463], refinement=[0.04256 0.00108]
+2^22: between=[0.01344 0.00191], refinement=[0.00528 0.00054]
+confirm confirm-4-03: reference converged=True
+2^16: between=[0.01608 0.00423], refinement=[inf inf]
+2^17: between=[0.00746 0.0018 ], refinement=[0.00706 0.00139]
+confirm confirm-4-04: reference converged=True
+2^16: between=[0.4954  0.40577], refinement=[inf inf]
+2^17: between=[0.26412 0.16248], refinement=[0.12778 0.0869 ]
+2^18: between=[0.16043 0.11436], refinement=[0.1063  0.08027]
+2^19: between=[0.10634 0.04967], refinement=[0.11118 0.04645]
+2^20: between=[0.06799 0.03219], refinement=[0.03055 0.01256]
+2^21: between=[0.04287 0.01796], refinement=[0.03304 0.01853]
+2^22: between=[0.02995 0.01054], refinement=[0.02243 0.00467]
+confirm confirm-4-05: reference converged=False
+2^16: between=[0.28629 0.12362], refinement=[inf inf]
+2^17: between=[0.264   0.05429], refinement=[0.05306 0.0105 ]
+2^18: between=[0.12081 0.04763], refinement=[0.08727 0.02801]
+2^19: between=[0.11428 0.04868], refinement=[0.04746 0.01035]
+2^20: between=[0.07535 0.04907], refinement=[0.01661 0.00566]
+2^21: between=[0.01809 0.00707], refinement=[0.01744 0.01456]
+2^22: between=[0.01141 0.00526], refinement=[0.00472 0.00092]
+confirm confirm-4-06: reference converged=True
+2^16: between=[0.66984 0.49084], refinement=[inf inf]
+2^17: between=[0.61745 0.31629], refinement=[0.42535 0.23113]
+2^18: between=[0.38943 0.20988], refinement=[0.15226 0.0385 ]
+2^19: between=[0.32602 0.07369], refinement=[0.09634 0.04948]
+2^20: between=[0.15375 0.03334], refinement=[0.08907 0.03341]
+2^21: between=[0.10989 0.02424], refinement=[0.07149 0.02469]
+2^22: between=[0.09698 0.01523], refinement=[0.03915 0.02276]
+confirm confirm-4-07: reference converged=False
+2^16: between=[0.07352 0.00134], refinement=[inf inf]
+2^17: between=[0.05688 0.00062], refinement=[0.02472 0.00028]
+2^18: between=[0.03024 0.00047], refinement=[0.01795 0.00044]
+2^19: between=[0.01755 0.00016], refinement=[0.00918 0.00012]
+confirm confirm-4-08: reference converged=True
+2^16: between=[0.14552 0.06684], refinement=[inf inf]
+2^17: between=[0.10929 0.02899], refinement=[0.04751 0.02065]
+2^18: between=[0.10187 0.01976], refinement=[0.04668 0.03694]
+2^19: between=[0.04536 0.01474], refinement=[0.02789 0.01541]
+2^20: between=[0.03738 0.01129], refinement=[0.02217 0.00281]
+2^21: between=[0.02629 0.0051 ], refinement=[0.01254 0.00354]
+confirm confirm-4-09: reference converged=True
+2^16: between=[0.49089 0.39665], refinement=[inf inf]
+2^17: between=[0.29676 0.2462 ], refinement=[0.23694 0.17735]
+2^18: between=[0.31958 0.18409], refinement=[0.07566 0.03884]
+2^19: between=[0.20727 0.15698], refinement=[0.07093 0.05213]
+2^20: between=[0.15773 0.06296], refinement=[0.08673 0.04471]
+2^21: between=[0.08835 0.02493], refinement=[0.04734 0.0156 ]
+2^22: between=[0.04903 0.01579], refinement=[0.01852 0.00672]
+confirm confirm-4-10: reference converged=False
+2^16: between=[0.11618 0.03017], refinement=[inf inf]
+2^17: between=[0.07231 0.00964], refinement=[0.03679 0.01222]
+2^18: between=[0.04027 0.00837], refinement=[0.03351 0.00779]
+2^19: between=[0.02844 0.0044 ], refinement=[0.02011 0.00118]
+confirm confirm-4-11: reference converged=True
+2^16: between=[0.60013 0.16246], refinement=[inf inf]
+2^17: between=[0.40045 0.10428], refinement=[0.16459 0.09043]
+2^18: between=[0.27952 0.11712], refinement=[0.07851 0.06073]
+2^19: between=[0.21252 0.12807], refinement=[0.05908 0.02868]
+2^20: between=[0.10827 0.02508], refinement=[0.08055 0.05481]
+2^21: between=[0.11513 0.01552], refinement=[0.04039 0.01621]
+2^22: between=[0.06817 0.01137], refinement=[0.0281  0.00683]
+confirm confirm-4-12: reference converged=False
+2^16: between=[0.23305 0.10294], refinement=[inf inf]
+2^17: between=[0.25753 0.04189], refinement=[0.1085 0.0644]
+2^18: between=[0.10063 0.04064], refinement=[0.07477 0.0015 ]
+2^19: between=[0.08928 0.01965], refinement=[0.03365 0.0147 ]
+2^20: between=[0.08387 0.04642], refinement=[0.01147 0.00137]
+2^21: between=[0.02619 0.00522], refinement=[0.03383 0.0039 ]
+2^22: between=[0.0203 0.004 ], refinement=[0.00519 0.00177]
+confirm confirm-4-13: reference converged=True
+2^16: between=[0.00247 0.00037], refinement=[inf inf]
+2^17: between=[0.00181 0.00019], refinement=[7.2e-04 9.0e-05]
+confirm confirm-4-14: reference converged=True
+2^16: between=[0.2428 0.0543], refinement=[inf inf]
+2^17: between=[0.13594 0.03878], refinement=[0.08435 0.02841]
+2^18: between=[0.09038 0.01749], refinement=[0.05494 0.0196 ]
+2^19: between=[0.07626 0.01223], refinement=[0.02862 0.00536]
+2^20: between=[0.03268 0.006  ], refinement=[0.03564 0.00221]
+2^21: between=[0.0212  0.00439], refinement=[0.00864 0.00124]
+confirm confirm-4-15: reference converged=True
+2^16: between=[0.0178  0.00462], refinement=[inf inf]
+2^17: between=[0.0127  0.00235], refinement=[0.00713 0.00081]
+confirm confirm-4-16: reference converged=True
+2^16: between=[0.63326 0.42358], refinement=[inf inf]
+2^17: between=[0.41437 0.38441], refinement=[0.29963 0.19311]
+2^18: between=[0.3926  0.40122], refinement=[0.13918 0.0729 ]
+2^19: between=[0.19716 0.0618 ], refinement=[0.0669  0.02937]
+2^20: between=[0.18519 0.10072], refinement=[0.06413 0.0404 ]
+2^21: between=[0.08212 0.05686], refinement=[0.08168 0.01051]
+2^22: between=[0.06674 0.05116], refinement=[0.05227 0.01623]
+confirm confirm-4-17: reference converged=False
+2^16: between=[0.08887 0.02361], refinement=[inf inf]
+2^17: between=[0.02962 0.00857], refinement=[0.02052 0.00936]
+confirm confirm-4-18: reference converged=True
+2^16: between=[0.20035 0.10892], refinement=[inf inf]
+2^17: between=[0.10208 0.07806], refinement=[0.06948 0.05969]
+2^18: between=[0.06092 0.0233 ], refinement=[0.05388 0.01234]
+2^19: between=[0.05526 0.02028], refinement=[0.01981 0.00734]
+2^20: between=[0.04301 0.02292], refinement=[0.01366 0.00745]
+2^21: between=[0.01473 0.00707], refinement=[0.01005 0.00227]
+confirm confirm-4-19: reference converged=True
+2^16: between=[0.26026 0.11168], refinement=[inf inf]
+2^17: between=[0.24401 0.05272], refinement=[0.07102 0.01989]
+2^18: between=[0.05773 0.02618], refinement=[0.06801 0.02464]
+2^19: between=[0.04041 0.01722], refinement=[0.01948 0.01094]
+2^20: between=[0.03116 0.0151 ], refinement=[0.01105 0.00993]
+2^21: between=[0.01492 0.00419], refinement=[0.01591 0.00375]
+confirm confirm-4-20: reference converged=True
+2^16: between=[0.05907 0.02661], refinement=[inf inf]
+2^17: between=[0.02786 0.01724], refinement=[0.01941 0.01135]
+2^18: between=[0.02186 0.0175 ], refinement=[0.01635 0.00592]
+2^19: between=[0.01414 0.01165], refinement=[0.00769 0.00609]
+2^20: between=[0.00765 0.00427], refinement=[0.00309 0.00149]
+confirm confirm-4-21: reference converged=True
+2^16: between=[0.0874  0.06394], refinement=[inf inf]
+2^17: between=[0.03662 0.03818], refinement=[0.06485 0.06306]
+2^18: between=[0.03745 0.02949], refinement=[0.00926 0.00887]
+2^19: between=[0.01905 0.02069], refinement=[0.0138  0.00515]
+2^20: between=[0.00623 0.00388], refinement=[0.00513 0.00294]
+confirm confirm-4-22: reference converged=True
+2^16: between=[0.13082 0.06637], refinement=[inf inf]
+2^17: between=[0.07922 0.03166], refinement=[0.04365 0.00987]
+2^18: between=[0.04194 0.02441], refinement=[0.03299 0.00501]
+2^19: between=[0.03355 0.01364], refinement=[0.02023 0.00365]
+2^20: between=[0.02087 0.00871], refinement=[0.01298 0.00582]
+confirm confirm-4-23: reference converged=True
+2^16: between=[0.08699 0.05189], refinement=[inf inf]
+2^17: between=[0.02827 0.00758], refinement=[0.03515 0.01632]
+2^18: between=[0.01792 0.00471], refinement=[0.00687 0.00203]
+confirm confirm-4-24: reference converged=True
+2^16: between=[0.1187  0.02522], refinement=[inf inf]
+2^17: between=[0.07178 0.02805], refinement=[0.04368 0.01665]
+2^18: between=[0.04504 0.0119 ], refinement=[0.02374 0.01234]
+2^19: between=[0.02014 0.00536], refinement=[0.01324 0.00607]
+confirm confirm-4-25: reference converged=True
+2^16: between=[0.01826 0.00207], refinement=[inf inf]
+2^17: between=[0.01743 0.0006 ], refinement=[0.00512 0.00198]
+confirm confirm-4-26: reference converged=True
+2^16: between=[0.21267 0.20228], refinement=[inf inf]
+2^17: between=[0.14651 0.11801], refinement=[0.05272 0.03985]
+2^18: between=[0.08554 0.0233 ], refinement=[0.03381 0.01007]
+2^19: between=[0.03991 0.01027], refinement=[0.02774 0.01041]
+2^20: between=[0.04607 0.00529], refinement=[0.01485 0.00668]
+2^21: between=[0.0118  0.00398], refinement=[0.01347 0.00162]
+confirm confirm-4-27: reference converged=True
+2^16: between=[0.2847  0.04692], refinement=[inf inf]
+2^17: between=[0.2723  0.03378], refinement=[0.05057 0.01118]
+2^18: between=[0.12064 0.01884], refinement=[0.07226 0.00702]
+2^19: between=[0.10939 0.00833], refinement=[0.03323 0.00573]
+2^20: between=[0.03021 0.00358], refinement=[0.03767 0.00328]
+2^21: between=[0.02294 0.00148], refinement=[0.01342 0.00128]
+confirm confirm-4-28: reference converged=True
+2^16: between=[0.05962 0.01689], refinement=[inf inf]
+2^17: between=[0.02855 0.01158], refinement=[0.01448 0.0017 ]
+2^18: between=[0.01861 0.00782], refinement=[0.01349 0.00709]
+confirm confirm-4-29: reference converged=True
+2^16: between=[0.08162 0.02699], refinement=[inf inf]
+2^17: between=[0.02296 0.00862], refinement=[0.02297 0.00454]
+confirm confirm-4-30: reference converged=True
+2^16: between=[0.72093 0.70935], refinement=[inf inf]
+2^17: between=[0.58217 0.57565], refinement=[0.25036 0.17441]
+2^18: between=[0.40182 0.16462], refinement=[0.18941 0.12951]
+2^19: between=[0.3231  0.12046], refinement=[0.12074 0.0662 ]
+2^20: between=[0.17222 0.09307], refinement=[0.09822 0.04621]
+2^21: between=[0.1189  0.06167], refinement=[0.09711 0.01805]
+2^22: between=[0.08268 0.0639 ], refinement=[0.0551  0.01247]
+confirm confirm-4-31: reference converged=False
+2^16: between=[0.51277 0.10603], refinement=[inf inf]
+2^17: between=[0.40583 0.06238], refinement=[0.19957 0.08484]
+2^18: between=[0.20308 0.05331], refinement=[0.18144 0.02212]
+2^19: between=[0.18409 0.02691], refinement=[0.07098 0.01232]
+2^20: between=[0.12838 0.01212], refinement=[0.04394 0.00536]
+2^21: between=[0.04129 0.00727], refinement=[0.03695 0.00307]
+2^22: between=[0.0342  0.00763], refinement=[0.0161  0.00261]
+confirm confirm-4-32: reference converged=False
+2^16: between=[0.34359 0.13016], refinement=[inf inf]
+2^17: between=[0.29828 0.10648], refinement=[0.17882 0.04436]
+2^18: between=[0.14645 0.07279], refinement=[0.13254 0.01355]
+2^19: between=[0.10304 0.02073], refinement=[0.0474  0.00698]
+2^20: between=[0.09526 0.03988], refinement=[0.02749 0.00352]
+2^21: between=[0.04893 0.0132 ], refinement=[0.02358 0.00439]
+2^22: between=[0.02141 0.00392], refinement=[0.02363 0.00566]
+confirm confirm-4-33: reference converged=True
+2^16: between=[0.08295 0.02144], refinement=[inf inf]
+2^17: between=[0.04287 0.00369], refinement=[0.03925 0.00254]
+2^18: between=[0.03917 0.00115], refinement=[0.02634 0.00233]
+2^19: between=[0.02841 0.00143], refinement=[0.0095  0.00081]
+confirm confirm-4-34: reference converged=True
+2^16: between=[0.13273 0.05186], refinement=[inf inf]
+2^17: between=[0.12146 0.04414], refinement=[0.02219 0.00575]
+2^18: between=[0.0281  0.01177], refinement=[0.04792 0.02245]
+2^19: between=[0.01646 0.00459], refinement=[0.00629 0.00309]
+confirm confirm-4-35: reference converged=True
+2^16: between=[0.31694 0.11257], refinement=[inf inf]
+2^17: between=[0.21838 0.08428], refinement=[0.20314 0.09285]
+2^18: between=[0.12409 0.06295], refinement=[0.08326 0.00479]
+2^19: between=[0.07946 0.03372], refinement=[0.05254 0.01762]
+2^20: between=[0.06457 0.02134], refinement=[0.03946 0.02413]
+2^21: between=[0.03756 0.01009], refinement=[0.03528 0.00908]
+2^22: between=[0.01886 0.00525], refinement=[0.01453 0.00348]
+confirm confirm-4-36: reference converged=True
+2^16: between=[0.14732 0.06304], refinement=[inf inf]
+2^17: between=[0.10965 0.02957], refinement=[0.06396 0.02113]
+2^18: between=[0.09422 0.02124], refinement=[0.0316  0.01299]
+2^19: between=[0.03691 0.01183], refinement=[0.03316 0.00486]
+2^20: between=[0.01997 0.00756], refinement=[0.01008 0.00238]
+confirm confirm-4-37: reference converged=True
+2026-11-23T12:54:21Z finished confirm-reference
+2026-11-23T12:54:21Z starting confirm-initialize
+confirm confirm-3-01: initialized
+confirm confirm-3-02: initialized
+confirm confirm-3-03: initialized
+confirm confirm-3-04: initialized
+confirm confirm-3-05: initialized
+confirm confirm-3-06: initialized
+confirm confirm-3-07: initialized
+confirm confirm-3-08: initialized
+confirm confirm-3-09: initialized
+confirm confirm-3-10: initialized
+confirm confirm-3-11: initialized
+confirm confirm-3-12: initialized
+confirm confirm-3-13: initialized
+confirm confirm-3-14: initialized
+confirm confirm-3-15: initialized
+confirm confirm-3-16: initialized
+confirm confirm-3-17: initialized
+confirm confirm-3-18: initialized
+confirm confirm-3-19: initialized
+confirm confirm-3-20: initialized
+confirm confirm-3-21: initialized
+confirm confirm-3-22: initialized
+confirm confirm-3-23: initialized
+confirm confirm-3-24: initialized
+confirm confirm-3-25: initialized
+confirm confirm-3-26: initialized
+confirm confirm-3-27: initialized
+confirm confirm-3-28: initialized
+confirm confirm-3-29: initialized
+confirm confirm-3-30: initialized
+confirm confirm-4-01: initialized
+confirm confirm-4-02: initialized
+confirm confirm-4-03: initialized
+confirm confirm-4-04: initialized
+confirm confirm-4-06: initialized
+confirm confirm-4-08: initialized
+confirm confirm-4-09: initialized
+confirm confirm-4-11: initialized
+confirm confirm-4-13: initialized
+confirm confirm-4-14: initialized
+confirm confirm-4-15: initialized
+confirm confirm-4-16: initialized
+confirm confirm-4-18: initialized
+confirm confirm-4-19: initialized
+confirm confirm-4-20: initialized
+confirm confirm-4-21: initialized
+confirm confirm-4-22: initialized
+confirm confirm-4-23: initialized
+confirm confirm-4-24: initialized
+confirm confirm-4-25: initialized
+confirm confirm-4-26: initialized
+confirm confirm-4-27: initialized
+confirm confirm-4-28: initialized
+confirm confirm-4-29: initialized
+confirm confirm-4-30: initialized
+confirm confirm-4-33: initialized
+confirm confirm-4-34: initialized
+confirm confirm-4-35: initialized
+confirm confirm-4-36: initialized
+confirm confirm-4-37: initialized
+2026-11-23T12:59:16Z finished confirm-initialize
+2026-11-23T12:59:16Z starting confirm
+confirm confirm-3-01: evaluated
+confirm confirm-3-02: evaluated
+confirm confirm-3-03: evaluated
+confirm confirm-3-04: evaluated
+confirm confirm-3-05: evaluated
+confirm confirm-3-06: evaluated
+confirm confirm-3-07: evaluated
+confirm confirm-3-08: evaluated
+confirm confirm-3-09: evaluated
+confirm confirm-3-10: evaluated
+confirm confirm-3-11: evaluated
+confirm confirm-3-12: evaluated
+confirm confirm-3-13: evaluated
+confirm confirm-3-14: evaluated
+confirm confirm-3-15: evaluated
+confirm confirm-3-16: evaluated
+confirm confirm-3-17: evaluated
+confirm confirm-3-18: evaluated
+confirm confirm-3-19: evaluated
+confirm confirm-3-20: evaluated
+confirm confirm-3-21: evaluated
+confirm confirm-3-22: evaluated
+confirm confirm-3-23: evaluated
+confirm confirm-3-24: evaluated
+confirm confirm-3-25: evaluated
+confirm confirm-3-26: evaluated
+confirm confirm-3-27: evaluated
+confirm confirm-3-28: evaluated
+confirm confirm-3-29: evaluated
+confirm confirm-3-30: evaluated
+confirm confirm-4-01: evaluated
+confirm confirm-4-02: evaluated
+confirm confirm-4-03: evaluated
+confirm confirm-4-04: evaluated
+confirm confirm-4-06: evaluated
+confirm confirm-4-08: evaluated
+confirm confirm-4-09: evaluated
+confirm confirm-4-11: evaluated
+confirm confirm-4-13: evaluated
+confirm confirm-4-14: evaluated
+confirm confirm-4-15: evaluated
+confirm confirm-4-16: evaluated
+confirm confirm-4-18: evaluated
+confirm confirm-4-19: evaluated
+confirm confirm-4-20: evaluated
+confirm confirm-4-21: evaluated
+confirm confirm-4-22: evaluated
+confirm confirm-4-23: evaluated
+confirm confirm-4-24: evaluated
+confirm confirm-4-25: evaluated
+confirm confirm-4-26: evaluated
+confirm confirm-4-27: evaluated
+confirm confirm-4-28: evaluated
+confirm confirm-4-29: evaluated
+confirm confirm-4-30: evaluated
+confirm confirm-4-33: evaluated
+confirm confirm-4-34: evaluated
+confirm confirm-4-35: evaluated
+confirm confirm-4-36: evaluated
+confirm confirm-4-37: evaluated
+{
+  "molecules": 60,
+  "means": {
+    "difference": {
+      "js": 0.40381800746897006,
+      "state_mae": 0.10490094094558451
+    },
+    "atlas_p50_s30_b2": {
+      "js": 0.38645624307126947,
+      "state_mae": 0.09856534695487072
+    },
+    "atlas_p50_s15_b2": {
+      "js": 0.3788169988798719,
+      "state_mae": 0.0960280546287808
+    },
+    "multiscale_p50_n75": {
+      "js": 0.37124348605949287,
+      "state_mae": 0.09214243637629899
+    }
+  }
+}
+2026-11-23T13:02:26Z finished confirm
+2026-11-23T13:02:26Z starting report
+{
+  "selected": "multiscale_p50_n75",
+  "temperature_kelvin": 300,
+  "molecules": 60,
+  "seeds_per_molecule": 10,
+  "target_evaluations_per_method_seed": 672,
+  "bootstrap_unit": "molecule, 30 each in 3- and 4-rotor strata",
+  "familywise_one_sided_alpha": 0.01,
+  "means": {
+    "difference": {
+      "js": 0.40381800746897006,
+      "state_mae": 0.10490094094558451
+    },
+    "atlas_p50_s30_b2": {
+      "js": 0.38645624307126947,
+      "state_mae": 0.09856534695487072
+    },
+    "atlas_p50_s15_b2": {
+      "js": 0.3788169988798719,
+      "state_mae": 0.0960280546287808
+    },
+    "multiscale_p50_n75": {
+      "js": 0.37124348605949287,
+      "state_mae": 0.09214243637629899
+    }
+  },
+  "comparisons": {
+    "atlas_p50_s30_b2": {
+      "stratified_mean_js_difference": -0.01521275701177658,
+      "one_sided_bonferroni_upper": -0.007739565187506956,
+      "bootstrap_ci95": [
+        -0.02135015812007259,
+        -0.00931528816905471
+      ],
+      "molecules_improved": 45,
+      "passed": true
+    },
+    "atlas_p50_s15_b2": {
+      "stratified_mean_js_difference": -0.007573512820379053,
+      "one_sided_bonferroni_upper": 0.0006948441800570204,
+      "bootstrap_ci95": [
+        -0.014194184729944525,
+        -0.0011720095450582022
+      ],
+      "molecules_improved": 33,
+      "passed": false
+    }
+  },
+  "all_passed": false
+}
+2026-11-23T13:02:32Z finished report

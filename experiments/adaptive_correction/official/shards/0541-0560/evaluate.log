@@ -1,0 +1,104 @@
+Starting evaluate with generation batch size 16
+0it [00:00, ?it/s]3it [00:00, 23.70it/s]10it [00:00, 39.68it/s]18it [00:00, 53.40it/s]20it [00:00, 53.03it/s]
+  0%|          | 0/2292 [00:00<?, ?it/s]  0%|          | 1/2292 [00:00<05:28,  6.98it/s]  0%|          | 6/2292 [00:00<02:00, 19.03it/s]  1%|          | 14/2292 [00:00<01:00, 37.67it/s]  1%|          | 19/2292 [00:00<00:56, 40.07it/s]  1%|          | 25/2292 [00:00<00:51, 44.33it/s]  1%|▏         | 34/2292 [00:00<00:40, 55.77it/s]  2%|▏         | 41/2292 [00:00<00:41, 53.64it/s]  3%|▎         | 58/2292 [00:01<00:26, 84.46it/s]  3%|▎         | 68/2292 [00:01<00:25, 86.20it/s]  4%|▍         | 91/2292 [00:01<00:17, 125.30it/s]  5%|▍         | 107/2292 [00:01<00:16, 135.00it/s]  5%|▌         | 126/2292 [00:01<00:14, 150.73it/s]  6%|▋         | 146/2292 [00:01<00:13, 164.52it/s]  7%|▋         | 168/2292 [00:01<00:11, 179.34it/s]  8%|▊         | 187/2292 [00:01<00:11, 180.02it/s]  9%|▉         | 206/2292 [00:01<00:12, 172.94it/s] 10%|▉         | 226/2292 [00:01<00:11, 177.48it/s] 11%|█         | 251/2292 [00:02<00:10, 197.03it/s] 12%|█▏        | 273/2292 [00:02<00:09, 202.66it/s] 13%|█▎        | 297/2292 [00:02<00:09, 212.06it/s] 14%|█▍        | 319/2292 [00:02<00:09, 206.51it/s] 15%|█▌        | 345/2292 [00:02<00:08, 221.75it/s] 16%|█▌        | 368/2292 [00:02<00:08, 221.54it/s] 17%|█▋        | 392/2292 [00:02<00:08, 217.76it/s] 18%|█▊        | 415/2292 [00:02<00:08, 216.07it/s] 19%|█▉        | 441/2292 [00:02<00:08, 222.03it/s] 21%|██        | 470/2292 [00:03<00:07, 241.14it/s] 22%|██▏       | 500/2292 [00:03<00:06, 256.86it/s] 23%|██▎       | 526/2292 [00:03<00:06, 254.60it/s] 24%|██▍       | 553/2292 [00:03<00:06, 256.05it/s] 25%|██▌       | 579/2292 [00:03<00:07, 240.77it/s] 26%|██▋       | 607/2292 [00:03<00:06, 248.42it/s] 28%|██▊       | 633/2292 [00:03<00:06, 244.38it/s] 29%|██▊       | 658/2292 [00:03<00:07, 220.83it/s] 30%|██▉       | 682/2292 [00:03<00:07, 225.74it/s] 31%|███       | 705/2292 [00:04<00:07, 215.66it/s] 32%|███▏      | 727/2292 [00:04<00:07, 204.96it/s] 33%|███▎      | 748/2292 [00:04<00:07, 204.42it/s] 34%|███▎      | 769/2292 [00:04<00:07, 201.69it/s] 35%|███▍      | 800/2292 [00:04<00:06, 222.06it/s] 36%|███▌      | 825/2292 [00:04<00:06, 218.15it/s] 37%|███▋      | 851/2292 [00:04<00:06, 228.29it/s] 38%|███▊      | 877/2292 [00:04<00:05, 236.64it/s] 39%|███▉      | 901/2292 [00:04<00:05, 236.25it/s] 40%|████      | 925/2292 [00:05<00:06, 223.04it/s] 41%|████▏     | 949/2292 [00:05<00:05, 224.11it/s] 42%|████▏     | 972/2292 [00:05<00:05, 224.43it/s] 43%|████▎     | 995/2292 [00:05<00:06, 215.70it/s] 44%|████▍     | 1019/2292 [00:05<00:05, 220.34it/s] 46%|████▌     | 1046/2292 [00:05<00:05, 234.21it/s] 47%|████▋     | 1070/2292 [00:05<00:05, 234.83it/s] 48%|████▊     | 1094/2292 [00:05<00:05, 235.66it/s] 49%|████▉     | 1120/2292 [00:05<00:04, 240.65it/s] 50%|█████     | 1146/2292 [00:05<00:04, 238.91it/s] 51%|█████     | 1174/2292 [00:06<00:04, 245.49it/s] 52%|█████▏    | 1199/2292 [00:06<00:04, 243.01it/s] 53%|█████▎    | 1224/2292 [00:06<00:04, 230.81it/s] 55%|█████▍    | 1253/2292 [00:06<00:04, 247.17it/s] 56%|█████▌    | 1278/2292 [00:06<00:04, 226.56it/s] 57%|█████▋    | 1302/2292 [00:06<00:04, 219.61it/s] 58%|█████▊    | 1325/2292 [00:06<00:04, 218.26it/s] 59%|█████▉    | 1351/2292 [00:06<00:04, 229.07it/s] 60%|█████▉    | 1375/2292 [00:06<00:04, 225.38it/s] 61%|██████    | 1402/2292 [00:07<00:03, 231.46it/s] 62%|██████▏   | 1426/2292 [00:07<00:03, 232.52it/s] 63%|██████▎   | 1450/2292 [00:07<00:03, 222.82it/s] 64%|██████▍   | 1473/2292 [00:07<00:03, 218.14it/s] 66%|██████▌   | 1505/2292 [00:07<00:03, 245.29it/s] 67%|██████▋   | 1530/2292 [00:07<00:03, 240.50it/s] 68%|██████▊   | 1558/2292 [00:07<00:02, 248.64it/s] 69%|██████▉   | 1584/2292 [00:07<00:02, 250.82it/s] 70%|███████   | 1610/2292 [00:07<00:02, 238.43it/s] 71%|███████▏  | 1635/2292 [00:08<00:02, 240.90it/s] 72%|███████▏  | 1661/2292 [00:08<00:02, 245.50it/s] 74%|███████▎  | 1687/2292 [00:08<00:02, 242.34it/s] 75%|███████▍  | 1712/2292 [00:08<00:02, 236.99it/s] 76%|███████▌  | 1736/2292 [00:08<00:02, 232.84it/s] 77%|███████▋  | 1764/2292 [00:08<00:02, 241.49it/s] 78%|███████▊  | 1789/2292 [00:08<00:02, 232.83it/s] 79%|███████▉  | 1817/2292 [00:08<00:01, 244.39it/s] 80%|████████  | 1842/2292 [00:08<00:01, 232.99it/s] 81%|████████▏ | 1866/2292 [00:09<00:01, 234.31it/s] 82%|████████▏ | 1890/2292 [00:09<00:01, 235.02it/s] 84%|████████▎ | 1914/2292 [00:09<00:01, 235.49it/s] 85%|████████▍ | 1940/2292 [00:09<00:01, 237.97it/s] 86%|████████▌ | 1964/2292 [00:09<00:01, 234.88it/s] 87%|████████▋ | 1988/2292 [00:09<00:01, 215.49it/s] 88%|████████▊ | 2013/2292 [00:09<00:01, 221.23it/s] 89%|████████▉ | 2040/2292 [00:09<00:01, 231.27it/s] 90%|█████████ | 2064/2292 [00:09<00:01, 220.58it/s] 91%|█████████ | 2091/2292 [00:10<00:00, 233.61it/s] 92%|█████████▏| 2115/2292 [00:10<00:00, 225.81it/s] 93%|█████████▎| 2139/2292 [00:10<00:00, 225.41it/s] 94%|█████████▍| 2163/2292 [00:10<00:00, 225.19it/s] 96%|█████████▌| 2192/2292 [00:10<00:00, 243.43it/s] 97%|█████████▋| 2223/2292 [00:10<00:00, 258.99it/s] 98%|█████████▊| 2250/2292 [00:10<00:00, 259.83it/s] 99%|█████████▉| 2277/2292 [00:10<00:00, 235.30it/s]100%|██████████| 2292/2292 [00:10<00:00, 211.04it/s]
+threshold 0.0
+Recall Coverage: Mean = 0.00, Median = 0.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 0.00, Median = 0.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.125
+Recall Coverage: Mean = 2.50, Median = 0.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 3.75, Median = 0.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.25
+Recall Coverage: Mean = 15.99, Median = 1.17
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 12.67, Median = 0.58
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.375
+Recall Coverage: Mean = 23.23, Median = 10.80
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 17.67, Median = 5.11
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.5
+Recall Coverage: Mean = 35.83, Median = 34.61
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 27.56, Median = 20.50
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.625
+Recall Coverage: Mean = 51.15, Median = 50.51
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 36.75, Median = 32.50
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.75
+Recall Coverage: Mean = 61.98, Median = 64.42
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 48.07, Median = 51.63
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 0.875
+Recall Coverage: Mean = 72.28, Median = 71.24
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 59.21, Median = 70.53
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.0
+Recall Coverage: Mean = 82.28, Median = 81.26
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 68.61, Median = 73.54
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.125
+Recall Coverage: Mean = 88.85, Median = 93.07
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 76.72, Median = 83.48
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.25
+Recall Coverage: Mean = 92.84, Median = 99.33
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 83.70, Median = 97.35
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.375
+Recall Coverage: Mean = 96.53, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 88.30, Median = 99.57
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.5
+Recall Coverage: Mean = 97.74, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 91.46, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.625
+Recall Coverage: Mean = 99.51, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 93.91, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.75
+Recall Coverage: Mean = 99.83, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 96.26, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 1.875
+Recall Coverage: Mean = 99.97, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 97.99, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 2.0
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 99.32, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 2.125
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 99.92, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 2.25
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 100.00, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+threshold 2.375
+Recall Coverage: Mean = 100.00, Median = 100.00
+Recall AMR: Mean = 0.6624, Median = 0.6549
+Precision Coverage: Mean = 100.00, Median = 100.00
+Precision AMR: Mean = 0.8131, Median = 0.7488
+20 conformer sets compared 0 model failures 0 additional failures

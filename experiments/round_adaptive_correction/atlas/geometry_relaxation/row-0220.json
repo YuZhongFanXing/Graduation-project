@@ -1,0 +1,47 @@
+{
+  "csv_row": 220,
+  "smiles": "CCOC(=O)CC(=O)NC1(Cc2ccc(O)cc2)CCCCC1",
+  "chain": 99,
+  "generated": 202,
+  "references": 101,
+  "selection": "median initial MMFF energy chain; three torsion-optimization starts",
+  "scores": {
+    "initial": {
+      "energy_kcal_mol": 74.24818229557839,
+      "nearest_reference_rmsd_angstrom": 0.8640109784910449
+    },
+    "sampled": {
+      "energy_kcal_mol": 74.24818229557836,
+      "nearest_reference_rmsd_angstrom": 0.864010978491042
+    },
+    "torsion_optimized": {
+      "energy_kcal_mol": 49.34924727160735,
+      "nearest_reference_rmsd_angstrom": 0.8063893679567908
+    },
+    "torsion_fixed_relaxed": {
+      "energy_kcal_mol": 4.583696762210847,
+      "nearest_reference_rmsd_angstrom": 0.7908153488053388
+    },
+    "fully_relaxed": {
+      "energy_kcal_mol": 1.4944316740337524,
+      "nearest_reference_rmsd_angstrom": 0.9059677753326113
+    }
+  },
+  "torsion_optimization": {
+    "start_count": 3,
+    "successful_starts": 3,
+    "best_converged": true,
+    "best_energy": 49.349247271607176,
+    "function_evaluations": 1089
+  },
+  "torsion_fixed_relaxation": {
+    "converged": false,
+    "status": 1,
+    "maximum_torsion_change_degrees": 1.0011242289072741
+  },
+  "full_relaxation": {
+    "converged": true,
+    "status": 0,
+    "maximum_torsion_change_degrees": 53.03550077544656
+  }
+}

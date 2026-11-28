@@ -1,0 +1,6 @@
+{
+  "selected": null,
+  "pilot_eligible": [],
+  "required_js_below": 0.3793853267162405,
+  "rule": "minimum pilot JS among configs beating both difference and prior atlas"
+}

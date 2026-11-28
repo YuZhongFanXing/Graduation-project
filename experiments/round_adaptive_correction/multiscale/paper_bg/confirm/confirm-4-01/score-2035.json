@@ -1,0 +1,20 @@
+{
+  "id": "confirm-4-01",
+  "seed": 2035,
+  "dimension": 4,
+  "bg": {
+    "js": 0.3554104581181834,
+    "state_mae": 0.0697486666518467,
+    "importance_ess": 10.202583362599965,
+    "max_local_geometry_error_angstrom": 4.588648217618285e-06,
+    "energy_calls": 32,
+    "network_forwards_per_batch": 100,
+    "elapsed_seconds": 1.2880859151482582
+  },
+  "multiscale": {
+    "js": 0.2444025170347531,
+    "state_mae": 0.08760577372352378,
+    "target_evaluations": 672,
+    "correction_seconds": 0.06692114844918251
+  }
+}

@@ -1,0 +1,87 @@
+Sun Nov 22 07:35:01 UTC 2026
+Sun Nov 22 08:02:34 UTC 2026
+0101-0120: 1/24
+0121-0140: 2/24
+0221-0240: 3/24
+0321-0340: 4/24
+0421-0440: 5/24
+0501-0520: 7/24
+0521-0540: 8/24
+0561-0580: 10/24
+0581-0600: 11/24
+0601-0620: 12/24
+0621-0640: 13/24
+0661-0680: 14/24
+0741-0760: 15/24
+0781-0800: 17/24
+0801-0820: 18/24
+0861-0880: 19/24
+0881-0900: 20/24
+0901-0920: 22/24
+0961-0980: 24/24
+{
+  "rows_processed": 24,
+  "status_counts": {
+    "ensemble_difference": 23,
+    "no_eligible_reference": 1
+  },
+  "energy_evaluations": 54894,
+  "proposals_per_chain": 20,
+  "coverage_threshold_angstrom": 0.75,
+  "metrics": {
+    "recall_coverage": {
+      "paired_molecules": 23,
+      "baseline_mean": 70.50090948780475,
+      "corrected_mean": 57.06415704350425,
+      "baseline_median": 72.72727272727273,
+      "corrected_median": 56.52173913043478,
+      "mean_difference": -13.436752444300483,
+      "ci95": [
+        -21.434402662277513,
+        -5.73262294805515
+      ]
+    },
+    "recall_amr": {
+      "paired_molecules": 23,
+      "baseline_mean": 0.5666185856740392,
+      "corrected_mean": 0.6902668854184203,
+      "baseline_median": 0.5790078675375577,
+      "corrected_median": 0.6836611610087048,
+      "mean_difference": 0.12364829974438102,
+      "ci95": [
+        0.06966213247958476,
+        0.18080749883983233
+      ]
+    },
+    "precision_coverage": {
+      "paired_molecules": 23,
+      "baseline_mean": 53.92179672517765,
+      "corrected_mean": 45.8239066587364,
+      "baseline_median": 56.52173913043478,
+      "corrected_median": 37.5,
+      "mean_difference": -8.097890066441247,
+      "ci95": [
+        -13.949493919793932,
+        -2.3351037449563723
+      ]
+    },
+    "precision_amr": {
+      "paired_molecules": 23,
+      "baseline_mean": 0.7772437213071336,
+      "corrected_mean": 0.8691032481372707,
+      "baseline_median": 0.8315942015697974,
+      "corrected_median": 0.966820450705854,
+      "mean_difference": 0.0918595268301372,
+      "ci95": [
+        0.021300090705869405,
+        0.1679136791338173
+      ]
+    }
+  }
+}
+Positive control passed
+Traceback (most recent call last):
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table1/run.py", line 13, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+0001-0020: 20/1000

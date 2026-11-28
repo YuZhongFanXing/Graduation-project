@@ -1,0 +1,499 @@
+2026-11-23T03:08:30Z starting lock
+{'eligible': 931, 'pilot': 100, 'confirm': 831}
+Traceback (most recent call last):
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table4.py", line 15, in <module>
+    from paper_table4 import compare as previous
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 23, in <module>
+    from reference import integrate
+ModuleNotFoundError: No module named 'reference'
+2026-11-23T03:08:56Z starting lock
+{'eligible': 931, 'pilot': 100, 'confirm': 831}
+{'pilot': 12, 'confirm': 60}
+2026-11-23T03:09:25Z finished lock
+2026-11-23T03:09:39Z starting smoke
+pilot molecule-01: reference converged=False
+pilot molecule-02: reference converged=True
+pilot molecule-03: reference converged=True
+pilot molecule-04: reference converged=True
+pilot molecule-05: reference converged=True
+pilot molecule-06: reference converged=True
+pilot molecule-07: reference converged=True
+pilot molecule-08: reference converged=True
+pilot molecule-09: reference converged=True
+pilot molecule-10: reference converged=True
+pilot molecule-11: reference converged=True
+pilot molecule-12: reference converged=True
+pilot: 1/1 rows
+2026-11-23T03:10:14Z finished smoke
+2026-11-23T03:12:19Z starting lock
+{'eligible': 931, 'pilot': 100, 'confirm': 831}
+{'pilot': 12, 'confirm': 60, 'candidates': 109}
+2026-11-23T03:12:49Z finished lock
+2026-11-23T03:14:06Z starting pilot-table4
+pilot molecule-02: evaluated
+pilot molecule-03: evaluated
+pilot molecule-04: evaluated
+pilot molecule-05: evaluated
+pilot molecule-06: evaluated
+pilot molecule-07: evaluated
+pilot molecule-08: evaluated
+pilot molecule-09: evaluated
+pilot molecule-10: evaluated
+pilot molecule-11: evaluated
+pilot molecule-12: evaluated
+2026-11-23T03:15:38Z finished pilot-table4
+2026-11-23T03:16:04Z starting pilot-table1
+pilot: 1/100 rows
+pilot: 2/100 rows
+pilot: 4/100 rows
+pilot: 6/100 rows
+pilot: 8/100 rows
+Traceback (most recent call last):
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table1.py", line 192, in <module>
+    main()
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table1.py", line 188, in main
+    run_panel(args.stage)
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table1.py", line 142, in run_panel
+    record = evaluate_one(index, raw, corrected, predictions, references, prior, methods)
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table1.py", line 102, in evaluate_one
+    outputs[method] = {"metrics": legacy.evaluate(target.to_molecules(endpoints), references),
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table1.py", line 64, in to_molecules
+    positions = self.coordinates(angles, np.arange(len(angles)))
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/atlas_table1.py", line 54, in coordinates
+    return legacy.rotate(self.original[indices], increments, self.edges, self.masks)
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table1/run.py", line 71, in rotate
+    projection = (relative * axis).sum(axis=2, keepdims=True) * axis
+  File "/home/jovyan/bishe/.envs/td-debug/lib/python3.10/site-packages/numpy/core/_methods.py", line 49, in _sum
+    return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+KeyboardInterrupt
+2026-11-23T03:50:42Z starting lock
+{'eligible': 931, 'pilot': 100, 'confirm': 831}
+{'pilot': 12, 'confirm': 60, 'candidates': 109}
+2026-11-23T03:50:50Z finished lock
+2026-11-23T03:50:50Z starting pilot-reference
+pilot molecule-01: reference converged=False
+pilot molecule-02: reference converged=True
+pilot molecule-03: reference converged=True
+pilot molecule-04: reference converged=True
+pilot molecule-05: reference converged=True
+pilot molecule-06: reference converged=True
+pilot molecule-07: reference converged=True
+pilot molecule-08: reference converged=True
+pilot molecule-09: reference converged=True
+pilot molecule-10: reference converged=True
+pilot molecule-11: reference converged=True
+pilot molecule-12: reference converged=True
+2026-11-23T03:51:01Z finished pilot-reference
+2026-11-23T03:51:01Z starting pilot-initialize
+2026-11-23T03:51:04Z finished pilot-initialize
+2026-11-23T03:51:04Z starting pilot-table4
+pilot molecule-02: evaluated
+pilot molecule-03: evaluated
+pilot molecule-04: evaluated
+pilot molecule-05: evaluated
+pilot molecule-06: evaluated
+pilot molecule-07: evaluated
+pilot molecule-08: evaluated
+pilot molecule-09: evaluated
+pilot molecule-10: evaluated
+pilot molecule-11: evaluated
+pilot molecule-12: evaluated
+2026-11-23T03:51:19Z finished pilot-table4
+2026-11-23T03:51:19Z starting pilot-table1
+pilot: 1/100 rows
+pilot: 2/100 rows
+pilot: 4/100 rows
+pilot: 6/100 rows
+pilot: 8/100 rows
+pilot: 10/100 rows
+pilot: 12/100 rows
+pilot: 13/100 rows
+pilot: 18/100 rows
+pilot: 20/100 rows
+pilot: 22/100 rows
+pilot: 26/100 rows
+pilot: 29/100 rows
+pilot: 30/100 rows
+pilot: 32/100 rows
+pilot: 34/100 rows
+pilot: 37/100 rows
+pilot: 39/100 rows
+pilot: 42/100 rows
+pilot: 44/100 rows
+pilot: 47/100 rows
+pilot: 48/100 rows
+pilot: 51/100 rows
+pilot: 57/100 rows
+pilot: 60/100 rows
+pilot: 62/100 rows
+pilot: 63/100 rows
+pilot: 67/100 rows
+pilot: 69/100 rows
+pilot: 70/100 rows
+pilot: 71/100 rows
+pilot: 72/100 rows
+pilot: 76/100 rows
+pilot: 77/100 rows
+pilot: 79/100 rows
+pilot: 82/100 rows
+pilot: 84/100 rows
+pilot: 88/100 rows
+pilot: 91/100 rows
+pilot: 94/100 rows
+pilot: 96/100 rows
+pilot: 98/100 rows
+pilot: 100/100 rows
+2026-11-23T04:30:09Z finished pilot-table1
+2026-11-23T04:30:09Z starting select
+{
+  "selected": null,
+  "pilot_eligible": [],
+  "rule": "minimum Table 4 JS among configurations satisfying four Table 1 point-estimate guards",
+  "pilot_table1_rows": 100,
+  "pilot_table4_molecules": 11
+}
+No pilot configuration passed the prespecified safeguards
+2026-11-23T04:58:29Z starting diagnose
+diagnostic: 1/100 rows
+diagnostic: 2/100 rows
+diagnostic: 4/100 rows
+diagnostic: 6/100 rows
+diagnostic: 8/100 rows
+diagnostic: 10/100 rows
+diagnostic: 12/100 rows
+diagnostic: 13/100 rows
+diagnostic: 18/100 rows
+diagnostic: 20/100 rows
+diagnostic: 22/100 rows
+diagnostic: 26/100 rows
+diagnostic: 29/100 rows
+diagnostic: 30/100 rows
+diagnostic: 32/100 rows
+diagnostic: 34/100 rows
+diagnostic: 37/100 rows
+diagnostic: 39/100 rows
+diagnostic: 42/100 rows
+diagnostic: 44/100 rows
+diagnostic: 47/100 rows
+diagnostic: 48/100 rows
+diagnostic: 51/100 rows
+diagnostic: 57/100 rows
+diagnostic: 60/100 rows
+diagnostic: 62/100 rows
+diagnostic: 63/100 rows
+diagnostic: 67/100 rows
+diagnostic: 69/100 rows
+diagnostic: 70/100 rows
+diagnostic: 71/100 rows
+diagnostic: 72/100 rows
+diagnostic: 76/100 rows
+diagnostic: 77/100 rows
+diagnostic: 79/100 rows
+diagnostic: 82/100 rows
+diagnostic: 84/100 rows
+diagnostic: 88/100 rows
+diagnostic: 91/100 rows
+diagnostic: 94/100 rows
+diagnostic: 96/100 rows
+diagnostic: 98/100 rows
+diagnostic: 100/100 rows
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "methods": {
+    "fixed": {
+      "mean_energy_change_kcal_mol": -3699.972016359411,
+      "mean_log_volume_change": 0.0633063818262611,
+      "mean_target_log_density_change": 6156.027638395857,
+      "mean_baseline_joint_modes_lost_fraction": 0.6655057057019276,
+      "mean_effective_joint_modes_change": 0.9029451415801705,
+      "mean_unchanged_joint_mode_fraction": 0.24082950428969557,
+      "energy_change_vs_recall_change_spearman": 0.07923449870522675,
+      "mode_loss_vs_recall_loss_spearman": 0.1420443350939268,
+      "mode_loss_vs_precision_loss_spearman": 0.20710694333593452
+    },
+    "difference": {
+      "mean_energy_change_kcal_mol": -3700.703462631725,
+      "mean_log_volume_change": 0.06127028466744834,
+      "mean_target_log_density_change": 6157.2425728982735,
+      "mean_baseline_joint_modes_lost_fraction": 0.6914694587535424,
+      "mean_effective_joint_modes_change": 2.375625672655752,
+      "mean_unchanged_joint_mode_fraction": 0.21213639450266647,
+      "energy_change_vs_recall_change_spearman": 0.12598257729584894,
+      "mode_loss_vs_recall_loss_spearman": 0.05316082326787524,
+      "mode_loss_vs_precision_loss_spearman": 0.12935634139612728
+    },
+    "atlas_p50_s30_b2": {
+      "mean_energy_change_kcal_mol": -3701.178157110493,
+      "mean_log_volume_change": 0.05413352206625408,
+      "mean_target_log_density_change": 6158.025226508941,
+      "mean_baseline_joint_modes_lost_fraction": 0.6612658680472774,
+      "mean_effective_joint_modes_change": -15.336138476468564,
+      "mean_unchanged_joint_mode_fraction": 0.2319736190341334,
+      "energy_change_vs_recall_change_spearman": 0.1330710044495121,
+      "mode_loss_vs_recall_loss_spearman": 0.11628377675711615,
+      "mode_loss_vs_precision_loss_spearman": 0.17336909401071451
+    }
+  }
+}
+2026-11-23T05:01:07Z finished diagnose
+2026-11-23T05:03:49Z starting diagnose-reference
+reference energy: 10/100 rows
+reference energy: 20/100 rows
+reference energy: 30/100 rows
+reference energy: 40/100 rows
+reference energy: 50/100 rows
+reference energy: 60/100 rows
+reference energy: 70/100 rows
+reference energy: 80/100 rows
+reference energy: 90/100 rows
+reference energy: 100/100 rows
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "methods": {
+    "fixed": {
+      "mean_energy_change_kcal_mol": -3699.972016359411,
+      "mean_log_volume_change": 0.0633063818262611,
+      "mean_target_log_density_change": 6156.027638395857,
+      "mean_baseline_joint_modes_lost_fraction": 0.6655057057019276,
+      "mean_effective_joint_modes_change": 0.9029451415801705,
+      "mean_unchanged_joint_mode_fraction": 0.24082950428969557,
+      "energy_change_vs_recall_change_spearman": 0.07923449870522675,
+      "mode_loss_vs_recall_loss_spearman": 0.1420443350939268,
+      "mode_loss_vs_precision_loss_spearman": 0.20710694333593452
+    },
+    "difference": {
+      "mean_energy_change_kcal_mol": -3700.703462631725,
+      "mean_log_volume_change": 0.06127028466744834,
+      "mean_target_log_density_change": 6157.2425728982735,
+      "mean_baseline_joint_modes_lost_fraction": 0.6914694587535424,
+      "mean_effective_joint_modes_change": 2.375625672655752,
+      "mean_unchanged_joint_mode_fraction": 0.21213639450266647,
+      "energy_change_vs_recall_change_spearman": 0.12598257729584894,
+      "mode_loss_vs_recall_loss_spearman": 0.05316082326787524,
+      "mode_loss_vs_precision_loss_spearman": 0.12935634139612728
+    },
+    "atlas_p50_s30_b2": {
+      "mean_energy_change_kcal_mol": -3701.178157110493,
+      "mean_log_volume_change": 0.05413352206625408,
+      "mean_target_log_density_change": 6158.025226508941,
+      "mean_baseline_joint_modes_lost_fraction": 0.6612658680472774,
+      "mean_effective_joint_modes_change": -15.336138476468564,
+      "mean_unchanged_joint_mode_fraction": 0.2319736190341334,
+      "energy_change_vs_recall_change_spearman": 0.1330710044495121,
+      "mode_loss_vs_recall_loss_spearman": 0.11628377675711615,
+      "mode_loss_vs_precision_loss_spearman": 0.17336909401071451
+    }
+  },
+  "reference_energy": {
+    "molecules": 100,
+    "median_final_minus_reference_median_kcal_mol": 41.19821453432738,
+    "fraction_final_mean_above_reference_median": 1.0,
+    "q10_q90_final_minus_reference_median": [
+      18.73822597968483,
+      73.26093483544199
+    ]
+  }
+}
+2026-11-23T05:04:10Z finished diagnose-reference
+2026-11-23T05:25:31Z starting geometry-relaxation
+geometry relaxation: 1/100 rows
+geometry relaxation: 2/100 rows
+geometry relaxation: 4/100 rows
+geometry relaxation: 6/100 rows
+geometry relaxation: 8/100 rows
+geometry relaxation: 10/100 rows
+geometry relaxation: 12/100 rows
+geometry relaxation: 13/100 rows
+geometry relaxation: 18/100 rows
+geometry relaxation: 20/100 rows
+geometry relaxation: 22/100 rows
+geometry relaxation: 26/100 rows
+geometry relaxation: 29/100 rows
+geometry relaxation: 30/100 rows
+geometry relaxation: 32/100 rows
+geometry relaxation: 34/100 rows
+geometry relaxation: 37/100 rows
+geometry relaxation: 39/100 rows
+geometry relaxation: 42/100 rows
+geometry relaxation: 44/100 rows
+geometry relaxation: 47/100 rows
+geometry relaxation: 48/100 rows
+geometry relaxation: 51/100 rows
+geometry relaxation: 57/100 rows
+geometry relaxation: 60/100 rows
+geometry relaxation: 62/100 rows
+geometry relaxation: 63/100 rows
+geometry relaxation: 67/100 rows
+geometry relaxation: 69/100 rows
+geometry relaxation: 70/100 rows
+geometry relaxation: 71/100 rows
+geometry relaxation: 72/100 rows
+geometry relaxation: 76/100 rows
+geometry relaxation: 77/100 rows
+geometry relaxation: 79/100 rows
+geometry relaxation: 82/100 rows
+geometry relaxation: 84/100 rows
+geometry relaxation: 88/100 rows
+geometry relaxation: 91/100 rows
+geometry relaxation: 94/100 rows
+geometry relaxation: 96/100 rows
+geometry relaxation: 98/100 rows
+geometry relaxation: 100/100 rows
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "stages": {
+    "initial": {
+      "median_energy_kcal_mol": 110.43802712248186,
+      "median_nearest_reference_rmsd_angstrom": 0.7290496058701732
+    },
+    "sampled": {
+      "median_energy_kcal_mol": 98.39276971445636,
+      "median_nearest_reference_rmsd_angstrom": 0.8056004053115347
+    },
+    "torsion_optimized": {
+      "median_energy_kcal_mol": 77.94727139120369,
+      "median_nearest_reference_rmsd_angstrom": 0.7376959917748119
+    },
+    "torsion_fixed_relaxed": {
+      "median_energy_kcal_mol": 40.048985952313316,
+      "median_nearest_reference_rmsd_angstrom": 0.657000294975483
+    },
+    "fully_relaxed": {
+      "median_energy_kcal_mol": 37.567005412057625,
+      "median_nearest_reference_rmsd_angstrom": 0.6019879393955005
+    }
+  },
+  "paired_changes": {
+    "initial_to_sampled": {
+      "median_energy_change_kcal_mol": -8.33911274194465,
+      "median_nearest_reference_rmsd_change_angstrom": 0.0,
+      "fraction_energy_decreased": 0.87,
+      "fraction_rmsd_improved": 0.43
+    },
+    "sampled_to_torsion_optimized": {
+      "median_energy_change_kcal_mol": -10.497770508672879,
+      "median_nearest_reference_rmsd_change_angstrom": -0.05314350183078875,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.6
+    },
+    "torsion_optimized_to_torsion_fixed_relaxed": {
+      "median_energy_change_kcal_mol": -37.91248739348734,
+      "median_nearest_reference_rmsd_change_angstrom": -0.037440980264435555,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.65
+    },
+    "torsion_fixed_relaxed_to_fully_relaxed": {
+      "median_energy_change_kcal_mol": -1.2948657238471526,
+      "median_nearest_reference_rmsd_change_angstrom": -0.011545840202494495,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.54
+    }
+  },
+  "torsion_optimization_converged": 96,
+  "torsion_fixed_relaxation_converged": 24,
+  "full_relaxation_converged": 100
+}
+2026-11-23T05:27:53Z finished geometry-relaxation
+2026-11-23T05:29:46Z starting geometry-relaxation
+geometry relaxation: 1/100 rows
+geometry relaxation: 2/100 rows
+geometry relaxation: 4/100 rows
+geometry relaxation: 6/100 rows
+geometry relaxation: 8/100 rows
+geometry relaxation: 10/100 rows
+geometry relaxation: 12/100 rows
+geometry relaxation: 13/100 rows
+geometry relaxation: 18/100 rows
+geometry relaxation: 20/100 rows
+geometry relaxation: 22/100 rows
+geometry relaxation: 26/100 rows
+geometry relaxation: 29/100 rows
+geometry relaxation: 30/100 rows
+geometry relaxation: 32/100 rows
+geometry relaxation: 34/100 rows
+geometry relaxation: 37/100 rows
+geometry relaxation: 39/100 rows
+geometry relaxation: 42/100 rows
+geometry relaxation: 44/100 rows
+geometry relaxation: 47/100 rows
+geometry relaxation: 48/100 rows
+geometry relaxation: 51/100 rows
+geometry relaxation: 57/100 rows
+geometry relaxation: 60/100 rows
+geometry relaxation: 62/100 rows
+geometry relaxation: 63/100 rows
+geometry relaxation: 67/100 rows
+geometry relaxation: 69/100 rows
+geometry relaxation: 70/100 rows
+geometry relaxation: 71/100 rows
+geometry relaxation: 72/100 rows
+geometry relaxation: 76/100 rows
+geometry relaxation: 77/100 rows
+geometry relaxation: 79/100 rows
+geometry relaxation: 82/100 rows
+geometry relaxation: 84/100 rows
+geometry relaxation: 88/100 rows
+geometry relaxation: 91/100 rows
+geometry relaxation: 94/100 rows
+geometry relaxation: 96/100 rows
+geometry relaxation: 98/100 rows
+geometry relaxation: 100/100 rows
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "stages": {
+    "initial": {
+      "median_energy_kcal_mol": 110.43802712248186,
+      "median_nearest_reference_rmsd_angstrom": 0.7290496058701732
+    },
+    "sampled": {
+      "median_energy_kcal_mol": 98.39276971445636,
+      "median_nearest_reference_rmsd_angstrom": 0.8056004053115347
+    },
+    "torsion_optimized": {
+      "median_energy_kcal_mol": 77.94727139120369,
+      "median_nearest_reference_rmsd_angstrom": 0.7376959917748119
+    },
+    "torsion_fixed_relaxed": {
+      "median_energy_kcal_mol": 39.05924124070889,
+      "median_nearest_reference_rmsd_angstrom": 0.6567070875608815
+    },
+    "fully_relaxed": {
+      "median_energy_kcal_mol": 37.5670107579566,
+      "median_nearest_reference_rmsd_angstrom": 0.6019580880843585
+    }
+  },
+  "paired_changes": {
+    "initial_to_sampled": {
+      "median_energy_change_kcal_mol": -8.33911274194465,
+      "median_nearest_reference_rmsd_change_angstrom": 0.0,
+      "fraction_energy_decreased": 0.87,
+      "fraction_rmsd_improved": 0.43
+    },
+    "sampled_to_torsion_optimized": {
+      "median_energy_change_kcal_mol": -10.497770508672879,
+      "median_nearest_reference_rmsd_change_angstrom": -0.05314350183078875,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.6
+    },
+    "torsion_optimized_to_torsion_fixed_relaxed": {
+      "median_energy_change_kcal_mol": -38.966064041952194,
+      "median_nearest_reference_rmsd_change_angstrom": -0.04681525135632794,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.68
+    },
+    "torsion_fixed_relaxed_to_fully_relaxed": {
+      "median_energy_change_kcal_mol": -1.0836639344251005,
+      "median_nearest_reference_rmsd_change_angstrom": -0.012964933172598808,
+      "fraction_energy_decreased": 1.0,
+      "fraction_rmsd_improved": 0.56
+    }
+  },
+  "torsion_optimization_converged": 96,
+  "torsion_fixed_relaxation_converged": 84,
+  "full_relaxation_converged": 100
+}
+2026-11-23T05:32:16Z finished geometry-relaxation

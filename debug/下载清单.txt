@@ -1,0 +1,68 @@
+二面角扩散毕设下载清单
+持久目录 /home/jovyan/bishe
+
+一、调试资源（已下载）
+
+- Torsional Diffusion 官方源码
+  本地目录 /home/jovyan/bishe/torsional-diffusion
+  Git commit 5f713b42d7000307655f272471014c6127ea59be
+  来源 https://github.com/gcorso/torsional-diffusion
+- drugs_default 模型
+  本地目录 /home/jovyan/bishe/assets/models/torsional-diffusion/drugs_default
+  文件 best_model.pt（约 6.1 MiB）、model_parameters.yml 和 SHA256SUMS
+  两个模型文件均已通过 SHA-256 校验。
+  来源 https://drive.google.com/drive/folders/1aW-FRtriTUpsOBy1vF495BsX4zktltg6
+- 小样本输入已在本地准备，无需从外部下载。
+  本地文件 /home/jovyan/bishe/debug/smoke.csv
+
+二、正式实验数据（测试 CSV 已就位，其余按需下载）
+
+- GEOM-DRUGS 测试文件 test_smiles.csv 用于选分子，已保存在
+  /home/jovyan/bishe/torsional-diffusion/data/DRUGS/，同目录也有 test_smiles_corrected.csv。
+  两份 CSV 各有 1000 条记录，已与 GeoMol 仓库对应文件逐字节核对。
+  CSV 来源 https://github.com/PattanaikL/GeoMol/tree/0910538a04d7f3ddc7643c7916cac7d17207b645/data/DRUGS
+- 官方评估参考构象 test_mols.pkl 已从作者发布的 drugs.tar.gz 开头提取，
+  保存在 /home/jovyan/bishe/torsional-diffusion/data/DRUGS/。
+  已核对全部 1000 个 CSV 键，校验记录位于
+  /home/jovyan/bishe/experiments/adaptive_correction/official/test_mols.sha256。
+  固定局部几何的能量校正实验使用 RDKit 自建几何。
+  官方说明 https://github.com/gcorso/torsional-diffusion#running-evaluation
+  作者共享盘 https://drive.google.com/drive/folders/1BBRpaAvvS2hTrH81mAE4WvyLIKMyhwN7
+  test_mols.pkl 是约 25 GB 的 drugs.tar.gz 中第一个文件，可通过 HTTP Range 提取。
+- 完整 GEOM 原始数据和其他模型权重属于扩展实验资源。
+  数据来源 https://github.com/learningmatter-mit/geom#accessing-the-data
+
+三、镜像构建时安装的依赖
+
+- Python 3.10、PyTorch 2.7.1（CUDA 12.8）、PyG、torch-scatter、
+  torch-cluster、e3nn、RDKit、NumPy、SciPy、pandas、spyrmsd、
+  networkx、PyYAML、tqdm 和 matplotlib。
+- 镜像配置 /home/jovyan/bishe/debug/Dockerfile.txt
+  构建并发布后，新 Notebook 选该镜像并挂载同一个 bishe 个人卷。
+  新镜像中的推理验证命令
+  bash /home/jovyan/bishe/debug/smoke.sh
+- .p.npy 和 .score.npy 是程序首次运行时生成的查找表。
+  保留在 bishe 下的源码目录即可复用。
+
+四、CPU 调试环境和丁烷基线（已就位）
+
+- CPU 虚拟环境位于 /home/jovyan/bishe/.envs/td-debug。
+  安装包保存在 /home/jovyan/bishe/.cache/td-wheels，版本记录在
+  /home/jovyan/bishe/debug/requirements-cpu.txt。
+  在兼容的 Linux x86_64、Python 3.10 环境中可使用这些安装包离线重建。
+- 从 /home/jovyan/bishe 运行：
+  TD_PYTHON="$PWD/.envs/td-debug/bin/python" bash debug/smoke.sh
+  OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .envs/td-debug/bin/python debug/butane_baseline.py
+- 冒烟测试日志为 debug/smoke.log，丁烷固定几何、样本和指标位于
+  debug/butane_baseline/。
+
+五、H200 实验环境
+
+- GPU 虚拟环境位于 /home/jovyan/bishe/.envs/td-cuda，使用 PyTorch 2.7.1 和 CUDA 12.8。
+  在同一个 bishe 卷挂载到兼容的 GPU Notebook 后，可用该环境复跑。
+  如需重建，先在卷内创建 Python 3.10 虚拟环境，再从卷内安装包离线安装：
+  python -m pip install --no-index --find-links .cache/td-wheels --find-links .cache/td-cuda-wheels -r debug/requirements-cuda.txt
+- 从 /home/jovyan/bishe 运行：
+  TD_DEVICE=cuda TD_PYTHON="$PWD/.envs/td-cuda/bin/python" TD_SMOKE_OUT="$PWD/debug/smoke_cuda.pkl" bash debug/smoke.sh
+  OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .envs/td-cuda/bin/python debug/butane_baseline.py --device cuda
+- 模型推理在 GPU 上执行。MMFF94s 参考分布和能量校正由 RDKit 在 CPU 上计算。

@@ -1,0 +1,50 @@
+{
+  "selected": "multiscale_p50_n75",
+  "temperature_kelvin": 300,
+  "molecules": 60,
+  "seeds_per_molecule": 10,
+  "target_evaluations_per_method_seed": 672,
+  "bootstrap_unit": "molecule, 30 each in 3- and 4-rotor strata",
+  "familywise_one_sided_alpha": 0.01,
+  "means": {
+    "difference": {
+      "js": 0.40381800746897006,
+      "state_mae": 0.10490094094558451
+    },
+    "atlas_p50_s30_b2": {
+      "js": 0.38645624307126947,
+      "state_mae": 0.09856534695487072
+    },
+    "atlas_p50_s15_b2": {
+      "js": 0.3788169988798719,
+      "state_mae": 0.0960280546287808
+    },
+    "multiscale_p50_n75": {
+      "js": 0.37124348605949287,
+      "state_mae": 0.09214243637629899
+    }
+  },
+  "comparisons": {
+    "atlas_p50_s30_b2": {
+      "stratified_mean_js_difference": -0.01521275701177658,
+      "one_sided_bonferroni_upper": -0.007739565187506956,
+      "bootstrap_ci95": [
+        -0.02135015812007259,
+        -0.00931528816905471
+      ],
+      "molecules_improved": 45,
+      "passed": true
+    },
+    "atlas_p50_s15_b2": {
+      "stratified_mean_js_difference": -0.007573512820379053,
+      "one_sided_bonferroni_upper": 0.0006948441800570204,
+      "bootstrap_ci95": [
+        -0.014194184729944525,
+        -0.0011720095450582022
+      ],
+      "molecules_improved": 33,
+      "passed": false
+    }
+  },
+  "all_passed": false
+}

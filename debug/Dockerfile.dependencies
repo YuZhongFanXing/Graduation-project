@@ -1,0 +1,16 @@
+# 在现有 Dockerfile 的「用户自定义区域 2」插入此段。
+RUN $CONDA_DIR/bin/python -m pip install --no-cache-dir \
+    --index-url https://download.pytorch.org/whl/cu128 \
+    'torch==2.7.1+cu128'
+
+RUN $CONDA_DIR/bin/python -m pip install --no-cache-dir \
+    --index-url https://mirrors.ustc.edu.cn/pypi/simple \
+    'numpy==1.26.4' 'scipy==1.15.3' 'pandas==2.2.3' \
+    'rdkit==2024.9.6' 'e3nn==0.5.8' 'torch-geometric==2.6.1' \
+    spyrmsd networkx PyYAML tqdm matplotlib
+
+RUN $CONDA_DIR/bin/python -m pip install --no-cache-dir --no-index \
+    --find-links https://data.pyg.org/whl/torch-2.7.1+cu128.html \
+    'torch-scatter==2.1.2+pt27cu128' 'torch-cluster==1.6.3+pt27cu128' \
+ && $CONDA_DIR/bin/python -m pip check \
+ && $CONDA_DIR/bin/python -c 'import torch, torch_geometric, torch_scatter, torch_cluster; from e3nn import o3; from rdkit.Chem import AllChem; assert torch.version.cuda == "12.8"'

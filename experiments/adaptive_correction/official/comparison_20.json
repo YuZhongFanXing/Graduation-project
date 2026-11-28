@@ -1,0 +1,18 @@
+{
+  "requested": 20,
+  "evaluated": 17,
+  "model_failures": 1,
+  "additional_alignment_failures": 0,
+  "no_eligible_reference": 2,
+  "threshold_angstrom": 0.75,
+  "metrics": {
+    "recall_coverage_pct_mean": 79.88446071478371,
+    "recall_coverage_pct_median": 92.62439807383628,
+    "recall_amr_angstrom_mean": 0.5345089734114081,
+    "recall_amr_angstrom_median": 0.5038065829313236,
+    "precision_coverage_pct_mean": 66.31553546595518,
+    "precision_coverage_pct_median": 73.29523440526927,
+    "precision_amr_angstrom_mean": 0.6699421240754517,
+    "precision_amr_angstrom_median": 0.5803526639757175
+  }
+}

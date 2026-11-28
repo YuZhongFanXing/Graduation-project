@@ -1,0 +1,101 @@
+{
+  "csv_row": 21,
+  "smiles": "CC(=O)COc1ccc2c(-c3cccc([N+](=O)[O-])c3)cc(=O)oc2c1",
+  "generated": 52,
+  "baseline": {
+    "recall_coverage": 0.9615384615384616,
+    "recall_amr": 0.3284164025643372,
+    "precision_coverage": 0.6538461538461539,
+    "precision_amr": 0.4949091044276533
+  },
+  "methods": {
+    "difference": {
+      "metrics": {
+        "recall_coverage": 0.6538461538461539,
+        "recall_amr": 0.6591637807798436,
+        "precision_coverage": 0.6538461538461539,
+        "precision_amr": 0.6697930469422011
+      },
+      "target_evaluations": 1092,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 89,
+          "difference": 78
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 515,
+          "difference": 525
+        }
+      },
+      "correction_seconds": 0.08117092400789261
+    },
+    "atlas_p50_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.7692307692307693,
+        "recall_amr": 0.5651370860438127,
+        "precision_coverage": 0.6923076923076923,
+        "precision_amr": 0.6256207105629539
+      },
+      "target_evaluations": 1092,
+      "moves": {
+        "accepted": {
+          "global": 31,
+          "gaussian": 48,
+          "difference": 49
+        },
+        "attempted": {
+          "global": 515,
+          "gaussian": 259,
+          "difference": 266
+        }
+      },
+      "correction_seconds": 0.1306256279349327
+    },
+    "atlas_p50_s15_b2": {
+      "metrics": {
+        "recall_coverage": 0.7692307692307693,
+        "recall_amr": 0.5811864496258705,
+        "precision_coverage": 0.6153846153846154,
+        "precision_amr": 0.673587293279006
+      },
+      "target_evaluations": 1092,
+      "moves": {
+        "accepted": {
+          "global": 22,
+          "gaussian": 54,
+          "difference": 40
+        },
+        "attempted": {
+          "global": 529,
+          "gaussian": 262,
+          "difference": 249
+        }
+      },
+      "correction_seconds": 0.11224131286144257
+    },
+    "multiscale_p50_n75": {
+      "metrics": {
+        "recall_coverage": 0.8846153846153846,
+        "recall_amr": 0.5380524408360642,
+        "precision_coverage": 0.7884615384615384,
+        "precision_amr": 0.6008677922141896
+      },
+      "target_evaluations": 1092,
+      "moves": {
+        "accepted": {
+          "global": 44,
+          "gaussian": 51,
+          "difference": 32
+        },
+        "attempted": {
+          "global": 534,
+          "gaussian": 254,
+          "difference": 252
+        }
+      },
+      "correction_seconds": 0.1153266429901123
+    }
+  }
+}

@@ -1,0 +1,87 @@
+molecule-01 3 rotors: integrating
+molecule-02 3 rotors: integrating
+molecule-02 3 rotors: integratingmolecule-01 3 rotors: integrating
+
+2^16: between=[0.00838 0.00108], refinement=[inf inf]
+molecule-03 3 rotors: integrating
+2^17: between=[0.00421 0.00022], refinement=[0.00529 0.0004 ]
+molecule-04 3 rotors: integrating
+2^16: between=[0.01446 0.00261], refinement=[inf inf]
+2^17: between=[0.00362 0.00054], refinement=[0.0041  0.00097]
+molecule-05 3 rotors: integrating
+2^16: between=[0.00686 0.00148], refinement=[inf inf]
+2^16: between=[0.06158 0.00938], refinement=[inf inf]
+2^17: between=[0.00566 0.00035], refinement=[0.00301 0.00015]
+2^17: between=[0.02107 0.00514], refinement=[0.02164 0.00202]
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.10/concurrent/futures/process.py", line 246, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/opt/conda/lib/python3.10/concurrent/futures/process.py", line 205, in _process_chunk
+    return [fn(*args) for args in chunk]
+  File "/opt/conda/lib/python3.10/concurrent/futures/process.py", line 205, in <listcomp>
+    return [fn(*args) for args in chunk]
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 84, in prepare
+    reference = e.integrate(Target(geometry), 22)
+  File "/home/jovyan/bishe/experiments/adaptive_correction/experiment.py", line 164, in integrate
+    between = np.max([gaps(pack(row), current) for row in independent], axis=0)
+  File "/home/jovyan/bishe/experiments/adaptive_correction/experiment.py", line 164, in <listcomp>
+    between = np.max([gaps(pack(row), current) for row in independent], axis=0)
+  File "/home/jovyan/bishe/experiments/adaptive_correction/experiment.py", line 137, in gaps
+    return (float(jensenshannon(left[0], right[0], axis=1, base=2).max()),
+  File "/home/jovyan/bishe/.envs/td-debug/lib/python3.10/site-packages/numpy/core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 218, in <module>
+    main()
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 206, in main
+    for molecule, converged in pool.map(prepare, jobs):
+  File "/opt/conda/lib/python3.10/concurrent/futures/process.py", line 575, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/opt/conda/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/opt/conda/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/opt/conda/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/opt/conda/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+ValueError: zero-size array to reduction operation maximum which has no identity
+molecule-01 3 rotors: integratingmolecule-06 3 rotors: integrating
+
+molecule-01 reference converged: False
+molecule-02 reference converged: True
+molecule-03 reference converged: True
+molecule-04 reference converged: True
+molecule-05 reference converged: True
+molecule-07 4 rotors: integrating
+2^16: between=[0.06885 0.00539], refinement=[inf inf]
+2^16: between=[0.20305 0.0536 ], refinement=[inf inf]
+2^17: between=[0.01557 0.00513], refinement=[0.02301 0.00287]
+molecule-06 reference converged: True
+molecule-08 4 rotors: integrating
+2^17: between=[0.12955 0.04952], refinement=[0.05104 0.03392]
+2^16: between=[0.14686 0.02861], refinement=[inf inf]
+2^17: between=[0.08506 0.01803], refinement=[0.0419  0.01826]
+2^18: between=[0.06491 0.05193], refinement=[0.05632 0.01692]
+2^18: between=[0.04095 0.01796], refinement=[0.03941 0.00282]
+2^19: between=[0.04806 0.01901], refinement=[0.02848 0.01173]
+2^19: between=[0.03009 0.01817], refinement=[0.01914 0.00582]
+molecule-01 reference converged: False
+molecule-02 reference converged: True
+molecule-03 reference converged: True
+molecule-04 reference converged: True
+molecule-05 reference converged: True
+molecule-06 reference converged: True
+molecule-07 4 rotors: integrating
+molecule-08 4 rotors: integrating
+2^16: between=[0.20305 0.0536 ], refinement=[inf inf]
+2^16: between=[0.14686 0.02861], refinement=[inf inf]
+2^17: between=[0.12955 0.04952], refinement=[0.05104 0.03392]
+2^17: between=[0.08506 0.01803], refinement=[0.0419  0.01826]

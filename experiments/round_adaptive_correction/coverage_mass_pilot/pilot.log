@@ -1,0 +1,8 @@
+[HAMI-core Msg(514:124096112751680:libvgpu.c:837)]: Initializing.....
+[HAMI-core Msg(514:124096112751680:libvgpu.c:853)]: Initialized
+ROWS 918 NET_DOWN 624 UP 109 TIED 185
+{"row": 955, "rotors": 2, "N": 4, "lost_indices": [1], "replicates": [{"ess": 369.8, "np": [2.00445], "hits": [1411]}, {"ess": 370.0, "np": [2.05875], "hits": [1413]}, {"ess": 369.0, "np": [2.04585], "hits": [1418]}, {"ess": 370.2, "np": [2.04963], "hits": [1409]}]}
+{"row": 739, "rotors": 2, "N": 8, "lost_indices": [0], "replicates": [{"ess": 1255.4, "np": [3.02167], "hits": [1618]}, {"ess": 1255.5, "np": [3.01456], "hits": [1618]}, {"ess": 1255.6, "np": [3.01144], "hits": [1617]}, {"ess": 1255.6, "np": [3.02139], "hits": [1617]}]}
+{"row": 781, "rotors": 4, "N": 30, "lost_indices": [4, 5, 9, 13], "replicates": [{"ess": 1.0, "np": [0.0, 0.0, 0.0, 0.0959], "hits": [7, 48, 15, 19]}, {"ess": 1.8, "np": [0.0, 0.0, 0.0, 1e-05], "hits": [10, 47, 14, 18]}, {"ess": 2.6, "np": [0.0, 0.00033, 0.0, 0.1245], "hits": [9, 51, 18, 22]}, {"ess": 1.1, "np": [0.0, 0.0, 6e-05, 0.0], "hits": [10, 48, 14, 13]}]}
+{"row": 697, "rotors": 4, "N": 14, "lost_indices": [5], "replicates": [{"ess": 206.0, "np": [0.0193], "hits": [375]}, {"ess": 195.7, "np": [0.02103], "hits": [374]}, {"ess": 202.8, "np": [0.01695], "hits": [377]}, {"ess": 207.3, "np": [0.01945], "hits": [380]}]}
+[HAMI-core Msg(514:124096112751680:multiprocess_memory_limit.c:459)]: Calling exit handler 514

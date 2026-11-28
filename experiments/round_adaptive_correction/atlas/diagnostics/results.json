@@ -1,0 +1,57 @@
+{
+  "pilot_selected": 100,
+  "evaluated": 100,
+  "methods": {
+    "fixed": {
+      "mean_energy_change_kcal_mol": -3699.972016359411,
+      "median_of_per_molecule_median_energy_change_kcal_mol": -10.27177006906231,
+      "mean_log_volume_change": 0.0633063818262611,
+      "median_log_volume_change": 0.0381267397466265,
+      "mean_target_log_density_change": 6156.027638395857,
+      "mean_baseline_joint_modes_lost_fraction": 0.6655057057019276,
+      "median_baseline_joint_modes_retained_fraction": 0.3246038732394366,
+      "mean_effective_joint_modes_change": 0.9029451415801705,
+      "mean_unchanged_joint_mode_fraction": 0.24082950428969557,
+      "energy_change_vs_recall_change_spearman": 0.07923449870522675,
+      "mode_loss_vs_recall_loss_spearman": 0.1420443350939268,
+      "mode_loss_vs_precision_loss_spearman": 0.20710694333593452
+    },
+    "difference": {
+      "mean_energy_change_kcal_mol": -3700.703462631725,
+      "median_of_per_molecule_median_energy_change_kcal_mol": -9.940987455870104,
+      "mean_log_volume_change": 0.06127028466744834,
+      "median_log_volume_change": 0.035845115937113564,
+      "mean_target_log_density_change": 6157.2425728982735,
+      "mean_baseline_joint_modes_lost_fraction": 0.6914694587535424,
+      "median_baseline_joint_modes_retained_fraction": 0.28637566137566134,
+      "mean_effective_joint_modes_change": 2.375625672655752,
+      "mean_unchanged_joint_mode_fraction": 0.21213639450266647,
+      "energy_change_vs_recall_change_spearman": 0.12598257729584894,
+      "mode_loss_vs_recall_loss_spearman": 0.05316082326787524,
+      "mode_loss_vs_precision_loss_spearman": 0.12935634139612728
+    },
+    "atlas_p50_s30_b2": {
+      "mean_energy_change_kcal_mol": -3701.178157110493,
+      "median_of_per_molecule_median_energy_change_kcal_mol": -9.732891308871366,
+      "mean_log_volume_change": 0.05413352206625408,
+      "median_log_volume_change": 0.0399724588239517,
+      "mean_target_log_density_change": 6158.025226508941,
+      "mean_baseline_joint_modes_lost_fraction": 0.6612658680472774,
+      "median_baseline_joint_modes_retained_fraction": 0.3188725075500692,
+      "mean_effective_joint_modes_change": -15.336138476468564,
+      "mean_unchanged_joint_mode_fraction": 0.2319736190341334,
+      "energy_change_vs_recall_change_spearman": 0.1330710044495121,
+      "mode_loss_vs_recall_loss_spearman": 0.11628377675711615,
+      "mode_loss_vs_precision_loss_spearman": 0.17336909401071451
+    }
+  },
+  "reference_energy": {
+    "molecules": 100,
+    "median_of_per_molecule_final_mean_minus_reference_mean_kcal_mol": 40.93699346462499,
+    "fraction_final_mean_above_reference_mean": 1.0,
+    "q10_q90_final_mean_minus_reference_mean": [
+      19.438937605566984,
+      72.4183379493696
+    ]
+  }
+}

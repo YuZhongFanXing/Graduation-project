@@ -1,0 +1,234 @@
+{
+  "csv_row": 43,
+  "smiles": "CC(=O)c1cccc(NC(=S)NCc2ccco2)c1",
+  "generated": 120,
+  "references": 60,
+  "baseline": {
+    "recall_coverage": 0.75,
+    "recall_amr": 0.45646479982161414,
+    "precision_coverage": 0.65,
+    "precision_amr": 0.5923694297804533
+  },
+  "methods": {
+    "fixed": {
+      "metrics": {
+        "recall_coverage": 0.7166666666666667,
+        "recall_amr": 0.5818722739007194,
+        "precision_coverage": 0.5666666666666667,
+        "precision_amr": 0.6875034128393632
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 250,
+          "difference": 0
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 2400,
+          "difference": 0
+        }
+      },
+      "correction_seconds": 0.15471049956977367
+    },
+    "difference": {
+      "metrics": {
+        "recall_coverage": 0.6166666666666667,
+        "recall_amr": 0.6528790062435338,
+        "precision_coverage": 0.45,
+        "precision_amr": 0.7422132143837906
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 164,
+          "difference": 92
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 1175,
+          "difference": 1225
+        }
+      },
+      "correction_seconds": 0.14406460523605347
+    },
+    "atlas_p25_s30_b0": {
+      "metrics": {
+        "recall_coverage": 0.6333333333333333,
+        "recall_amr": 0.631352030599546,
+        "precision_coverage": 0.475,
+        "precision_amr": 0.7465486148010323
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 36,
+          "gaussian": 94,
+          "difference": 62
+        },
+        "attempted": {
+          "global": 590,
+          "gaussian": 882,
+          "difference": 928
+        }
+      },
+      "correction_seconds": 0.1802794374525547
+    },
+    "atlas_p25_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.6166666666666667,
+        "recall_amr": 0.6317406160514581,
+        "precision_coverage": 0.48333333333333334,
+        "precision_amr": 0.7356441329496162
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 38,
+          "gaussian": 96,
+          "difference": 57
+        },
+        "attempted": {
+          "global": 590,
+          "gaussian": 882,
+          "difference": 928
+        }
+      },
+      "correction_seconds": 0.17904186807572842
+    },
+    "atlas_p25_s60_b0": {
+      "metrics": {
+        "recall_coverage": 0.6666666666666666,
+        "recall_amr": 0.6160654970694467,
+        "precision_coverage": 0.4666666666666667,
+        "precision_amr": 0.7406224812720438
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 31,
+          "gaussian": 116,
+          "difference": 72
+        },
+        "attempted": {
+          "global": 588,
+          "gaussian": 877,
+          "difference": 935
+        }
+      },
+      "correction_seconds": 0.17880825512111187
+    },
+    "atlas_p25_s60_b2": {
+      "metrics": {
+        "recall_coverage": 0.7,
+        "recall_amr": 0.614264967528729,
+        "precision_coverage": 0.49166666666666664,
+        "precision_amr": 0.7306071603631461
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 31,
+          "gaussian": 105,
+          "difference": 81
+        },
+        "attempted": {
+          "global": 588,
+          "gaussian": 877,
+          "difference": 935
+        }
+      },
+      "correction_seconds": 0.1832412127405405
+    },
+    "atlas_p50_s30_b0": {
+      "metrics": {
+        "recall_coverage": 0.7,
+        "recall_amr": 0.573482436181053,
+        "precision_coverage": 0.5583333333333333,
+        "precision_amr": 0.6856952816944264
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 65,
+          "gaussian": 63,
+          "difference": 50
+        },
+        "attempted": {
+          "global": 1211,
+          "gaussian": 551,
+          "difference": 638
+        }
+      },
+      "correction_seconds": 0.186591275036335
+    },
+    "atlas_p50_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.65,
+        "recall_amr": 0.6063231211713066,
+        "precision_coverage": 0.48333333333333334,
+        "precision_amr": 0.7357534069080667
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 71,
+          "gaussian": 61,
+          "difference": 53
+        },
+        "attempted": {
+          "global": 1211,
+          "gaussian": 551,
+          "difference": 638
+        }
+      },
+      "correction_seconds": 0.18660563603043556
+    },
+    "atlas_p50_s60_b0": {
+      "metrics": {
+        "recall_coverage": 0.6833333333333333,
+        "recall_amr": 0.6165354255473934,
+        "precision_coverage": 0.55,
+        "precision_amr": 0.7317426098819444
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 56,
+          "gaussian": 77,
+          "difference": 38
+        },
+        "attempted": {
+          "global": 1212,
+          "gaussian": 561,
+          "difference": 627
+        }
+      },
+      "correction_seconds": 0.18708419241011143
+    },
+    "atlas_p50_s60_b2": {
+      "metrics": {
+        "recall_coverage": 0.7166666666666667,
+        "recall_amr": 0.5854308117599615,
+        "precision_coverage": 0.5333333333333333,
+        "precision_amr": 0.7543950345219717
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 57,
+          "gaussian": 70,
+          "difference": 48
+        },
+        "attempted": {
+          "global": 1212,
+          "gaussian": 561,
+          "difference": 627
+        }
+      },
+      "correction_seconds": 0.18677078373730183
+    }
+  }
+}

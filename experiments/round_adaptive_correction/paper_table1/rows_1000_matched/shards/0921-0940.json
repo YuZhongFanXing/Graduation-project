@@ -1,0 +1,422 @@
+[
+  {
+    "csv_row": 921,
+    "smiles": "O=C(O)CCCCCCCCCCP(=O)(c1ccccc1)c1ccccc1",
+    "status": "ensemble_difference",
+    "generated": 250,
+    "references": 125,
+    "energy_evaluations": 5250,
+    "acceptance": 0.0804,
+    "baseline": {
+      "recall_coverage": 0.056,
+      "recall_amr": 0.888660922834199,
+      "precision_coverage": 0.016,
+      "precision_amr": 1.4860423702596965
+    },
+    "corrected": {
+      "recall_coverage": 0.04,
+      "recall_amr": 0.9520021074892615,
+      "precision_coverage": 0.008,
+      "precision_amr": 1.937864618872655
+    }
+  },
+  {
+    "csv_row": 922,
+    "smiles": "O=C(O)CCCCCCCCc1cn(CCc2c[nH]c3ccccc23)nn1",
+    "status": "ensemble_difference",
+    "generated": 144,
+    "references": 72,
+    "energy_evaluations": 3024,
+    "acceptance": 0.1486111111111111,
+    "baseline": {
+      "recall_coverage": 0.027777777777777776,
+      "recall_amr": 1.1279769282912144,
+      "precision_coverage": 0.013888888888888888,
+      "precision_amr": 1.5410620853748744
+    },
+    "corrected": {
+      "recall_coverage": 0.013888888888888888,
+      "recall_amr": 1.3626935688072745,
+      "precision_coverage": 0.006944444444444444,
+      "precision_amr": 2.261993836820164
+    }
+  },
+  {
+    "csv_row": 923,
+    "smiles": "O=C(O)CCS(=O)(=O)Cc1ccccc1Cl",
+    "status": "ensemble_difference",
+    "generated": 246,
+    "references": 123,
+    "energy_evaluations": 5166,
+    "acceptance": 0.06280487804878049,
+    "baseline": {
+      "recall_coverage": 0.943089430894309,
+      "recall_amr": 0.3999173166184323,
+      "precision_coverage": 0.8292682926829268,
+      "precision_amr": 0.5082964566643565
+    },
+    "corrected": {
+      "recall_coverage": 0.9512195121951219,
+      "recall_amr": 0.45983526850618756,
+      "precision_coverage": 0.7926829268292683,
+      "precision_amr": 0.5646500594226096
+    }
+  },
+  {
+    "csv_row": 924,
+    "smiles": "O=C(O)CCSCc1ccccc1F",
+    "status": "ensemble_difference",
+    "generated": 196,
+    "references": 98,
+    "energy_evaluations": 4116,
+    "acceptance": 0.08698979591836735,
+    "baseline": {
+      "recall_coverage": 0.9897959183673469,
+      "recall_amr": 0.3794318878287209,
+      "precision_coverage": 0.9540816326530612,
+      "precision_amr": 0.47834182307579837
+    },
+    "corrected": {
+      "recall_coverage": 0.9591836734693877,
+      "recall_amr": 0.4584484805194968,
+      "precision_coverage": 0.9081632653061225,
+      "precision_amr": 0.5414317172498451
+    }
+  },
+  {
+    "csv_row": 925,
+    "smiles": "O=C(O)CCc1ccc(-c2ccc(Cl)cc2)n1CC(=O)Nc1ccccc1",
+    "status": "ensemble_difference",
+    "generated": 166,
+    "references": 83,
+    "energy_evaluations": 3486,
+    "acceptance": 0.086144578313253,
+    "baseline": {
+      "recall_coverage": 0.6144578313253012,
+      "recall_amr": 0.670704797318121,
+      "precision_coverage": 0.39156626506024095,
+      "precision_amr": 0.8366581171015776
+    },
+    "corrected": {
+      "recall_coverage": 0.6265060240963856,
+      "recall_amr": 0.6829465339232127,
+      "precision_coverage": 0.25301204819277107,
+      "precision_amr": 0.9136460988648868
+    }
+  },
+  {
+    "csv_row": 926,
+    "smiles": "O=C(O)CCc1ccc(-c2ccccc2)o1",
+    "status": "ensemble_difference",
+    "generated": 62,
+    "references": 31,
+    "energy_evaluations": 1302,
+    "acceptance": 0.14596774193548387,
+    "baseline": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.22374309809597281,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.304970916995509
+    },
+    "corrected": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.38129136330323093,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.43445799589561535
+    }
+  },
+  {
+    "csv_row": 927,
+    "smiles": "O=C(O)CCc1ccc(-c2cccs2)n1NC(=O)c1ccc(O)cc1",
+    "status": "ensemble_difference",
+    "generated": 120,
+    "references": 60,
+    "energy_evaluations": 2520,
+    "acceptance": 0.08291666666666667,
+    "baseline": {
+      "recall_coverage": 0.8,
+      "recall_amr": 0.5542523603355006,
+      "precision_coverage": 0.375,
+      "precision_amr": 0.9421480449158236
+    },
+    "corrected": {
+      "recall_coverage": 0.7333333333333333,
+      "recall_amr": 0.6234571835528843,
+      "precision_coverage": 0.21666666666666667,
+      "precision_amr": 1.02261140915942
+    }
+  },
+  {
+    "csv_row": 928,
+    "smiles": "O=C(O)CN1C(=O)COc2ccc(S(=O)(=O)N3CCCCCC3)cc21",
+    "status": "ensemble_difference",
+    "generated": 616,
+    "references": 308,
+    "energy_evaluations": 12936,
+    "acceptance": 0.11753246753246753,
+    "baseline": {
+      "recall_coverage": 0.9967532467532467,
+      "recall_amr": 0.4259607807314837,
+      "precision_coverage": 0.9626623376623377,
+      "precision_amr": 0.5033084241877391
+    },
+    "corrected": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.443566474833318,
+      "precision_coverage": 0.8295454545454546,
+      "precision_amr": 0.5840297352206495
+    }
+  },
+  {
+    "csv_row": 929,
+    "smiles": "O=C(O)CSCC(=O)N1CCN(c2ncnc3scc(-c4ccccc4)c23)CC1",
+    "status": "ensemble_difference",
+    "generated": 130,
+    "references": 65,
+    "energy_evaluations": 2730,
+    "acceptance": 0.14807692307692308,
+    "baseline": {
+      "recall_coverage": 0.24615384615384617,
+      "recall_amr": 0.880731909645682,
+      "precision_coverage": 0.12307692307692308,
+      "precision_amr": 1.0478291053346653
+    },
+    "corrected": {
+      "recall_coverage": 0.06153846153846154,
+      "recall_amr": 0.998601914919257,
+      "precision_coverage": 0.023076923076923078,
+      "precision_amr": 1.125727369488532
+    }
+  },
+  {
+    "csv_row": 930,
+    "smiles": "O=C(O)Cc1ccc(NC(=S)Nc2cccc(Cl)c2Cl)cc1",
+    "status": "ensemble_difference",
+    "generated": 64,
+    "references": 32,
+    "energy_evaluations": 1344,
+    "acceptance": 0.1015625,
+    "baseline": {
+      "recall_coverage": 0.8125,
+      "recall_amr": 0.4608909944234232,
+      "precision_coverage": 0.5625,
+      "precision_amr": 0.6880970102703798
+    },
+    "corrected": {
+      "recall_coverage": 0.4375,
+      "recall_amr": 0.7394271928557542,
+      "precision_coverage": 0.296875,
+      "precision_amr": 0.922493867737186
+    }
+  },
+  {
+    "csv_row": 931,
+    "smiles": "O=C(O)[C@@H](O)c1ccccc1",
+    "status": "ensemble_difference",
+    "generated": 8,
+    "references": 4,
+    "energy_evaluations": 168,
+    "acceptance": 0.08125,
+    "baseline": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.19077275855046977,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.23479176413537955
+    },
+    "corrected": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.2075254421207694,
+      "precision_coverage": 1.0,
+      "precision_amr": 0.31333443048372794
+    }
+  },
+  {
+    "csv_row": 932,
+    "smiles": "O=C(O)/C=C/C(=O)NCc1ccccn1",
+    "status": "ensemble_difference",
+    "generated": 108,
+    "references": 54,
+    "energy_evaluations": 2268,
+    "acceptance": 0.06574074074074074,
+    "baseline": {
+      "recall_coverage": 0.8148148148148148,
+      "recall_amr": 0.44960618672251074,
+      "precision_coverage": 0.8888888888888888,
+      "precision_amr": 0.3796014948342905
+    },
+    "corrected": {
+      "recall_coverage": 0.7037037037037037,
+      "recall_amr": 0.5493516141802016,
+      "precision_coverage": 0.9074074074074074,
+      "precision_amr": 0.44708838566380105
+    }
+  },
+  {
+    "csv_row": 933,
+    "smiles": "O=C(O)c1cc2ccccc2cc1Nc1ccccc1",
+    "status": "ensemble_difference",
+    "generated": 8,
+    "references": 4,
+    "energy_evaluations": 168,
+    "acceptance": 0.1875,
+    "baseline": {
+      "recall_coverage": 1.0,
+      "recall_amr": 0.16174763806196302,
+      "precision_coverage": 0.875,
+      "precision_amr": 0.35680762648370207
+    },
+    "corrected": {
+      "recall_coverage": 0.75,
+      "recall_amr": 0.4661157084923825,
+      "precision_coverage": 0.75,
+      "precision_amr": 0.5257042628487427
+    }
+  },
+  {
+    "csv_row": 934,
+    "smiles": "O=C(O)c1ccc(Cl)c(S(=O)(=O)NCc2cccnc2)c1",
+    "status": "ensemble_difference",
+    "generated": 258,
+    "references": 129,
+    "energy_evaluations": 5418,
+    "acceptance": 0.10775193798449613,
+    "baseline": {
+      "recall_coverage": 0.937984496124031,
+      "recall_amr": 0.3580088331459631,
+      "precision_coverage": 0.9031007751937985,
+      "precision_amr": 0.4074544418862397
+    },
+    "corrected": {
+      "recall_coverage": 0.937984496124031,
+      "recall_amr": 0.44981052725792425,
+      "precision_coverage": 0.5775193798449613,
+      "precision_amr": 0.6744077888127964
+    }
+  },
+  {
+    "csv_row": 935,
+    "smiles": "O=C(O)c1ccc(NC(=O)C2(c3ccccc3)CCCC2)cc1",
+    "status": "ensemble_difference",
+    "generated": 56,
+    "references": 28,
+    "energy_evaluations": 1176,
+    "acceptance": 0.11071428571428571,
+    "baseline": {
+      "recall_coverage": 0.9285714285714286,
+      "recall_amr": 0.44941058876590334,
+      "precision_coverage": 0.875,
+      "precision_amr": 0.5157854663283222
+    },
+    "corrected": {
+      "recall_coverage": 0.7142857142857143,
+      "recall_amr": 0.7203127477332318,
+      "precision_coverage": 0.6785714285714286,
+      "precision_amr": 0.6284992353473516
+    }
+  },
+  {
+    "csv_row": 936,
+    "smiles": "O=C(O)c1cccc(NC(=O)c2cn(-c3ccccc3)nc2-c2cc3ccccc3o2)c1",
+    "status": "ensemble_difference",
+    "generated": 54,
+    "references": 27,
+    "energy_evaluations": 1134,
+    "acceptance": 0.075,
+    "baseline": {
+      "recall_coverage": 0.5555555555555556,
+      "recall_amr": 0.675696065705237,
+      "precision_coverage": 0.6481481481481481,
+      "precision_amr": 0.6368590361249228
+    },
+    "corrected": {
+      "recall_coverage": 0.4074074074074074,
+      "recall_amr": 0.8492109101129178,
+      "precision_coverage": 0.3333333333333333,
+      "precision_amr": 0.9085922411728548
+    }
+  },
+  {
+    "csv_row": 937,
+    "smiles": "O=C(O)c1ccccc1C(=O)c1ccc2c(c1)N(Cc1cccc(F)c1)C(=O)CO2",
+    "status": "ensemble_difference",
+    "generated": 106,
+    "references": 53,
+    "energy_evaluations": 2226,
+    "acceptance": 0.06462264150943396,
+    "baseline": {
+      "recall_coverage": 0.7924528301886793,
+      "recall_amr": 0.553551859005637,
+      "precision_coverage": 0.5754716981132075,
+      "precision_amr": 0.7813933525896287
+    },
+    "corrected": {
+      "recall_coverage": 0.6981132075471698,
+      "recall_amr": 0.6277504959599587,
+      "precision_coverage": 0.41509433962264153,
+      "precision_amr": 0.943416643096207
+    }
+  },
+  {
+    "csv_row": 938,
+    "smiles": "O=C(O)c1cccnc1S[C@H]1CC(=O)N(c2cccc(C(F)(F)F)c2)C1=O",
+    "status": "ensemble_difference",
+    "generated": 62,
+    "references": 31,
+    "energy_evaluations": 1302,
+    "acceptance": 0.17096774193548386,
+    "baseline": {
+      "recall_coverage": 0.6774193548387096,
+      "recall_amr": 0.6879130798918256,
+      "precision_coverage": 0.3870967741935484,
+      "precision_amr": 0.9725815418255755
+    },
+    "corrected": {
+      "recall_coverage": 0.5161290322580645,
+      "recall_amr": 0.7494877236991002,
+      "precision_coverage": 0.20967741935483872,
+      "precision_amr": 1.0113224964891765
+    }
+  },
+  {
+    "csv_row": 939,
+    "smiles": "O=C(O[C@@H](C(=O)Nc1cc(Cl)cc(Cl)c1)c1ccccc1)C1=COCCO1",
+    "status": "ensemble_difference",
+    "generated": 46,
+    "references": 23,
+    "energy_evaluations": 966,
+    "acceptance": 0.08152173913043478,
+    "baseline": {
+      "recall_coverage": 0.6956521739130435,
+      "recall_amr": 0.6812269062493629,
+      "precision_coverage": 0.5869565217391305,
+      "precision_amr": 0.909118336132764
+    },
+    "corrected": {
+      "recall_coverage": 0.5652173913043478,
+      "recall_amr": 0.7727698790362268,
+      "precision_coverage": 0.30434782608695654,
+      "precision_amr": 0.9572278259142463
+    }
+  },
+  {
+    "csv_row": 940,
+    "smiles": "O=C(OCCOCC/N=C1\\NS(=O)(=O)c2ccccc21)c1ccccc1Br",
+    "status": "ensemble_difference",
+    "generated": 180,
+    "references": 90,
+    "energy_evaluations": 3780,
+    "acceptance": 0.17722222222222223,
+    "baseline": {
+      "recall_coverage": 0.5666666666666667,
+      "recall_amr": 0.7256516741019318,
+      "precision_coverage": 0.24444444444444444,
+      "precision_amr": 1.0236257205335784
+    },
+    "corrected": {
+      "recall_coverage": 0.06666666666666667,
+      "recall_amr": 1.1959261017347358,
+      "precision_coverage": 0.016666666666666666,
+      "precision_amr": 2.0797321750263924
+    }
+  }
+]

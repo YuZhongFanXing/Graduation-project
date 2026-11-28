@@ -1,0 +1,9 @@
+{
+  "smiles": "Cn1c(=O)cc(N)n(-c2ccccc2)c1=O",
+  "seed": 2028,
+  "rotors": 3,
+  "importance_ess": 9.18619077474556,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 80,
+  "elapsed_seconds": 2.387622544541955
+}

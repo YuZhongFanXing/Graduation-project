@@ -1,0 +1,30 @@
+HTTP/2 303 
+date: Fri, 20 Nov 2026 08:29:25 GMT
+content-length: 0
+location: https://dvn-cloud-iqss.s3.amazonaws.com/10.7910/DVN/JNGTDF/1773c2f138b-60cdcfc840e7?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27rdkit_folder.tar.gz&response-content-type=application%2Fx-compressed-tar&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261120T082925Z&X-Amz-SignedHeaders=host&X-Amz-Credential=AKIAZT3GWQ6FKBSH5I56%2F20261120%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=14400&X-Amz-Signature=b016ad6ca601f3cf699f385d8ff5e77b321318c9043c98c8447272a8b6bdc21e
+set-cookie: AWSALB=hrPu9twXRcZE9iQUHDQmn37/xVRX3pnPhN2aPvSXmF3nkTIgTtITvYT7BpXa2/j76n43fJRr5hzyJZ4R/zHAGS2bLytTaf7U1Ws/WRlhcN21jyc3+01IDFCCbYC/; Expires=Fri, 27 Nov 2026 08:29:25 GMT; Path=/
+set-cookie: AWSALBCORS=hrPu9twXRcZE9iQUHDQmn37/xVRX3pnPhN2aPvSXmF3nkTIgTtITvYT7BpXa2/j76n43fJRr5hzyJZ4R/zHAGS2bLytTaf7U1Ws/WRlhcN21jyc3+01IDFCCbYC/; Expires=Fri, 27 Nov 2026 08:29:25 GMT; Path=/; SameSite=None; Secure
+server: Apache
+access-control-allow-origin: *
+access-control-allow-methods: GET, POST, OPTIONS, PUT, DELETE
+access-control-allow-headers: Accept, Content-Type, X-Dataverse-key, Range
+access-control-expose-headers: Accept-Ranges, Content-Range, Content-Encoding
+set-cookie: JSESSIONID=8131f1107d125dcdda10d4b1c83a; Path=/; Secure; HttpOnly;SameSite=Lax
+
+HTTP/1.1 206 Partial Content
+x-amz-request-id: RN7JJC7ZCZ4PYBJ8
+x-amz-id-2: qHfqxFxISz2dw29yKEDRBqoW1yuEM4shbmmdLS0+fFMQ7iVZZRwUSH0vYX3F5R0kLBIe+vWuK38=
+Content-Length: 1048576
+Accept-Ranges: bytes
+Content-Range: bytes 0-1048575/50137579520
+Date: Fri, 20 Nov 2026 08:29:30 GMT
+Server: AmazonS3
+Last-Modified: Tue, 17 Feb 2026 11:22:20 GMT
+ETag: "52453fecbac587cd4e5c8af4b2564b1a-748"
+x-amz-meta-file-mtime: 1611622853000
+x-amz-version-id: DKOPwIrxQjHuQcrpRShVR568BOnn4ALh
+Content-Type: application/x-compressed-tar
+Content-Disposition: attachment; filename*=UTF-8''rdkit_folder.tar.gz
+x-amz-server-side-encryption: AES256
+x-amz-replication-status: COMPLETED
+

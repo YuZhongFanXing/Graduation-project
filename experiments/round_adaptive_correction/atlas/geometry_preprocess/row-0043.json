@@ -1,0 +1,93 @@
+{
+  "csv_row": 43,
+  "smiles": "CC(=O)c1cccc(NC(=S)NCc2ccco2)c1",
+  "generated": 120,
+  "references": 60,
+  "raw_baseline": {
+    "recall_coverage": 0.75,
+    "recall_amr": 0.45646479982161414,
+    "precision_coverage": 0.65,
+    "precision_amr": 0.5923694297804533
+  },
+  "methods": {
+    "fixed": {
+      "metrics": {
+        "recall_coverage": 0.75,
+        "recall_amr": 0.4598238362423738,
+        "precision_coverage": 0.6416666666666667,
+        "precision_amr": 0.581127164957877
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 24,
+          "difference": 0
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 2400,
+          "difference": 0
+        }
+      },
+      "correction_seconds": 0.14315638318657875
+    },
+    "difference": {
+      "metrics": {
+        "recall_coverage": 0.7333333333333333,
+        "recall_amr": 0.48365309909716575,
+        "precision_coverage": 0.625,
+        "precision_amr": 0.5914338383230162
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 15,
+          "difference": 8
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 1175,
+          "difference": 1225
+        }
+      },
+      "correction_seconds": 0.1432940512895584
+    },
+    "atlas_p50_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.75,
+        "recall_amr": 0.4602830412103442,
+        "precision_coverage": 0.65,
+        "precision_amr": 0.5714400335371465
+      },
+      "target_evaluations": 2520,
+      "moves": {
+        "accepted": {
+          "global": 1,
+          "gaussian": 6,
+          "difference": 2
+        },
+        "attempted": {
+          "global": 1211,
+          "gaussian": 551,
+          "difference": 638
+        }
+      },
+      "correction_seconds": 0.19500708393752575
+    }
+  },
+  "preprocessed_baseline": {
+    "recall_coverage": 0.75,
+    "recall_amr": 0.4589854053029804,
+    "precision_coverage": 0.6416666666666667,
+    "precision_amr": 0.572179222669421
+  },
+  "preprocessing": {
+    "converged": 117,
+    "total": 120,
+    "maximum_torsion_shift_degrees": 1.000373781105262,
+    "seconds": 11.04858754388988,
+    "nonconverged": 3
+  }
+}

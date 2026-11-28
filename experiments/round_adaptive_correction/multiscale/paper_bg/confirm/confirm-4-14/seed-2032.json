@@ -1,0 +1,9 @@
+{
+  "smiles": "Cc1cccc([NH2+]c2nc(C)nc3c2oc2ccccc23)c1",
+  "seed": 2032,
+  "rotors": 4,
+  "importance_ess": 14.6889621542515,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 100,
+  "elapsed_seconds": 2.02632350102067
+}

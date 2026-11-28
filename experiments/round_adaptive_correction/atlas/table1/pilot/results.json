@@ -1,0 +1,268 @@
+{
+  "stage": "pilot",
+  "selected": 100,
+  "evaluated": 100,
+  "metrics": {
+    "fixed": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 62.981971885530676,
+        "difference": -8.608697510615508,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6774009337363022,
+        "difference": 0.09040765051782465,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 42.291933799517935,
+        "difference": -10.473064728601509,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9228215118139735,
+        "difference": 0.12166892439865604,
+        "paired": 100
+      }
+    },
+    "difference": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 60.30289165717304,
+        "difference": -11.287777738973146,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6942336315149816,
+        "difference": 0.10724034829650425,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 40.9696995859416,
+        "difference": -11.795298942177848,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.952058100309468,
+        "difference": 0.1509055128941507,
+        "paired": 100
+      }
+    },
+    "atlas_p25_s30_b0": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 60.881875148747646,
+        "difference": -10.708794247398536,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6943690183851143,
+        "difference": 0.10737573516663682,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 41.62716440825985,
+        "difference": -11.137834119859605,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9336091933232384,
+        "difference": 0.13245660590792116,
+        "paired": 100
+      }
+    },
+    "atlas_p25_s30_b2": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 61.82180476074809,
+        "difference": -9.768864635398097,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6940600169615179,
+        "difference": 0.10706673374304049,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 41.7058066337022,
+        "difference": -11.059191894417243,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9328018063742062,
+        "difference": 0.13164921895888865,
+        "paired": 100
+      }
+    },
+    "atlas_p25_s60_b0": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 61.923180467734376,
+        "difference": -9.667488928411817,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6925397230794711,
+        "difference": 0.10554643986099385,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 41.78998664524097,
+        "difference": -10.975011882878476,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9473067342780607,
+        "difference": 0.14615414686274333,
+        "paired": 100
+      }
+    },
+    "atlas_p25_s60_b2": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 61.04597735539535,
+        "difference": -10.544692040750833,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6935384390725359,
+        "difference": 0.10654515585405838,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 41.58810342210461,
+        "difference": -11.176895106014838,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9479261202105311,
+        "difference": 0.14677353279521377,
+        "paired": 100
+      }
+    },
+    "atlas_p50_s30_b0": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 61.925892540993544,
+        "difference": -9.664776855152645,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6942665555592578,
+        "difference": 0.10727327234078014,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 43.854431216779034,
+        "difference": -8.910567311340413,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9147765356377355,
+        "difference": 0.11362394822241825,
+        "paired": 100
+      }
+    },
+    "atlas_p50_s30_b2": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 62.22100832931522,
+        "difference": -9.369661066830975,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6894712255038731,
+        "difference": 0.10247794228539575,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 43.55549406640989,
+        "difference": -9.209504461709558,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9162014493442006,
+        "difference": 0.1150488619288832,
+        "paired": 100
+      }
+    },
+    "atlas_p50_s60_b0": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 61.30957517729886,
+        "difference": -10.281094218847334,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6832315461886396,
+        "difference": 0.09623826297016218,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 41.18478020360458,
+        "difference": -11.580218324514865,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.9492684406975119,
+        "difference": 0.14811585328219473,
+        "paired": 100
+      }
+    },
+    "atlas_p50_s60_b2": {
+      "recall_coverage": {
+        "baseline_mean": 71.59066939614618,
+        "corrected_mean": 60.428381955631686,
+        "difference": -11.162287440514506,
+        "paired": 100
+      },
+      "recall_amr": {
+        "baseline_mean": 0.5869932832184773,
+        "corrected_mean": 0.6886900598391654,
+        "difference": 0.10169677662068795,
+        "paired": 100
+      },
+      "precision_coverage": {
+        "baseline_mean": 52.76499852811944,
+        "corrected_mean": 40.842114331017044,
+        "difference": -11.922884197102407,
+        "paired": 100
+      },
+      "precision_amr": {
+        "baseline_mean": 0.8011525874153175,
+        "corrected_mean": 0.949845101676417,
+        "difference": 0.1486925142610995,
+        "paired": 100
+      }
+    }
+  },
+  "excluded": {}
+}

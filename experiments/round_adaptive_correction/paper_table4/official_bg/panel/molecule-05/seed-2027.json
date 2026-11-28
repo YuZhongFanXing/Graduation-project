@@ -1,0 +1,9 @@
+{
+  "smiles": "Clc1ccc(/C=C/c2ncc[nH]2)c(Cl)c1",
+  "seed": 2027,
+  "rotors": 3,
+  "importance_ess": 9.972635611280346,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 80,
+  "elapsed_seconds": 1.1460295412689447
+}

@@ -1,0 +1,234 @@
+{
+  "csv_row": 949,
+  "smiles": "O=C1C(NS(=O)(=O)c2ccc(Br)cc2)=C(N2CCCCC2)C(=O)c2ccccc21",
+  "generated": 30,
+  "references": 15,
+  "baseline": {
+    "recall_coverage": 1.0,
+    "recall_amr": 0.6492850453914035,
+    "precision_coverage": 0.4,
+    "precision_amr": 1.1595739980659194
+  },
+  "methods": {
+    "fixed": {
+      "metrics": {
+        "recall_coverage": 0.26666666666666666,
+        "recall_amr": 0.7808921339737845,
+        "precision_coverage": 0.3333333333333333,
+        "precision_amr": 1.1469662756792496
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 100,
+          "difference": 0
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 600,
+          "difference": 0
+        }
+      },
+      "correction_seconds": 0.05935416370630264
+    },
+    "difference": {
+      "metrics": {
+        "recall_coverage": 0.26666666666666666,
+        "recall_amr": 0.7694412877781949,
+        "precision_coverage": 0.3,
+        "precision_amr": 1.0868848441256136
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 54,
+          "difference": 24
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 313,
+          "difference": 287
+        }
+      },
+      "correction_seconds": 0.060263317078351974
+    },
+    "atlas_p25_s30_b0": {
+      "metrics": {
+        "recall_coverage": 0.4,
+        "recall_amr": 0.7611834982454434,
+        "precision_coverage": 0.23333333333333334,
+        "precision_amr": 1.089090353725507
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 21,
+          "gaussian": 41,
+          "difference": 30
+        },
+        "attempted": {
+          "global": 161,
+          "gaussian": 231,
+          "difference": 208
+        }
+      },
+      "correction_seconds": 0.08630377240478992
+    },
+    "atlas_p25_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.3333333333333333,
+        "recall_amr": 0.8376412639697243,
+        "precision_coverage": 0.23333333333333334,
+        "precision_amr": 1.0302177826884469
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 18,
+          "gaussian": 42,
+          "difference": 31
+        },
+        "attempted": {
+          "global": 161,
+          "gaussian": 231,
+          "difference": 208
+        }
+      },
+      "correction_seconds": 0.08633743599057198
+    },
+    "atlas_p25_s60_b0": {
+      "metrics": {
+        "recall_coverage": 0.13333333333333333,
+        "recall_amr": 0.8591431588671729,
+        "precision_coverage": 0.06666666666666667,
+        "precision_amr": 1.31480995342105
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 13,
+          "gaussian": 45,
+          "difference": 15
+        },
+        "attempted": {
+          "global": 160,
+          "gaussian": 242,
+          "difference": 198
+        }
+      },
+      "correction_seconds": 0.08762254379689693
+    },
+    "atlas_p25_s60_b2": {
+      "metrics": {
+        "recall_coverage": 0.06666666666666667,
+        "recall_amr": 0.886234596555926,
+        "precision_coverage": 0.03333333333333333,
+        "precision_amr": 1.242772310128079
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 15,
+          "gaussian": 46,
+          "difference": 16
+        },
+        "attempted": {
+          "global": 160,
+          "gaussian": 242,
+          "difference": 198
+        }
+      },
+      "correction_seconds": 0.08641461096704006
+    },
+    "atlas_p50_s30_b0": {
+      "metrics": {
+        "recall_coverage": 0.5333333333333333,
+        "recall_amr": 0.7579890461999702,
+        "precision_coverage": 0.16666666666666666,
+        "precision_amr": 1.1771878745662199
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 31,
+          "gaussian": 25,
+          "difference": 21
+        },
+        "attempted": {
+          "global": 306,
+          "gaussian": 157,
+          "difference": 137
+        }
+      },
+      "correction_seconds": 0.08806774951517582
+    },
+    "atlas_p50_s30_b2": {
+      "metrics": {
+        "recall_coverage": 0.13333333333333333,
+        "recall_amr": 0.8510236845080802,
+        "precision_coverage": 0.1,
+        "precision_amr": 1.1640943027434005
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 32,
+          "gaussian": 28,
+          "difference": 20
+        },
+        "attempted": {
+          "global": 306,
+          "gaussian": 157,
+          "difference": 137
+        }
+      },
+      "correction_seconds": 0.08836390823125839
+    },
+    "atlas_p50_s60_b0": {
+      "metrics": {
+        "recall_coverage": 0.3333333333333333,
+        "recall_amr": 0.8342505234420112,
+        "precision_coverage": 0.2,
+        "precision_amr": 1.3229661990787478
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 35,
+          "gaussian": 30,
+          "difference": 11
+        },
+        "attempted": {
+          "global": 305,
+          "gaussian": 136,
+          "difference": 159
+        }
+      },
+      "correction_seconds": 0.08804887346923351
+    },
+    "atlas_p50_s60_b2": {
+      "metrics": {
+        "recall_coverage": 0.3333333333333333,
+        "recall_amr": 0.8491178738526826,
+        "precision_coverage": 0.23333333333333334,
+        "precision_amr": 1.3914109539050634
+      },
+      "target_evaluations": 630,
+      "moves": {
+        "accepted": {
+          "global": 34,
+          "gaussian": 29,
+          "difference": 17
+        },
+        "attempted": {
+          "global": 305,
+          "gaussian": 136,
+          "difference": 159
+        }
+      },
+      "correction_seconds": 0.08791100606322289
+    }
+  }
+}

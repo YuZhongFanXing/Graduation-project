@@ -1,0 +1,18 @@
+{
+  "selected": "multiscale_p50_n75",
+  "confirm_controls": [
+    "atlas_p50_s30_b2",
+    "atlas_p50_s15_b2"
+  ],
+  "descriptive_control": "difference",
+  "pilot_molecules": 11,
+  "pilot_seeds_per_molecule": 10,
+  "pilot_mean_js": {
+    "difference": 0.3966440220831491,
+    "atlas_p50_s30_b2": 0.3793853267162405,
+    "atlas_p50_s15_b2": 0.3714889660104996,
+    "multiscale_p50_n75": 0.3639047736220178
+  },
+  "decision": "exploratory pilot selection, frozen before any independent confirm result",
+  "primary_rule": "both molecule-stratified paired JS differences versus confirm controls have one-sided bootstrap 99.5 percent upper bounds below zero"
+}

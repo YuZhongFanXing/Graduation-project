@@ -1,0 +1,9 @@
+{
+  "smiles": "C[NH+](C)c1ccc(CNC23CC4CC(CC(C4)C2)C3)cc1",
+  "seed": 2026,
+  "rotors": 6,
+  "importance_ess": 5.425079882214939,
+  "energy_calls": 32,
+  "network_forwards_per_batch": 140,
+  "elapsed_seconds": 2.012033462524414
+}

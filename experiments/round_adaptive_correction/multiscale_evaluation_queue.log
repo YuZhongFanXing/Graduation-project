@@ -1,0 +1,180 @@
+2026-11-24T02:59:47Z starting table1
+Table 1 holdout: 2/100 rows
+Table 1 holdout: 5/100 rows
+Table 1 holdout: 7/100 rows
+Table 1 holdout: 9/100 rows
+Table 1 holdout: 12/100 rows
+Table 1 holdout: 15/100 rows
+2026-11-24T03:15:22Z starting bg-generate
+BG confirm-3-01: generated
+BG confirm-3-02: generated
+BG confirm-3-03: generated
+BG confirm-3-04: generated
+BG confirm-3-05: generated
+BG confirm-3-06: generated
+BG confirm-3-07: generated
+BG confirm-3-08: generated
+BG confirm-3-09: generated
+BG confirm-3-10: generated
+BG confirm-3-11: generated
+BG confirm-3-12: generated
+BG confirm-3-13: generated
+BG confirm-3-14: generated
+BG confirm-3-15: generated
+BG confirm-3-16: generated
+BG confirm-3-17: generated
+BG confirm-3-18: generated
+BG confirm-3-19: generated
+BG confirm-3-20: generated
+BG confirm-3-21: generated
+BG confirm-3-22: generated
+BG confirm-3-23: generated
+BG confirm-3-24: generated
+BG confirm-3-25: generated
+BG confirm-3-26: generated
+BG confirm-3-27: generated
+BG confirm-3-28: generated
+BG confirm-3-29: generated
+BG confirm-3-30: generated
+BG confirm-4-01: generated
+BG confirm-4-02: generated
+BG confirm-4-03: generated
+BG confirm-4-04: generated
+BG confirm-4-06: generated
+BG confirm-4-08: generated
+BG confirm-4-09: generated
+BG confirm-4-11: generated
+BG confirm-4-13: generated
+BG confirm-4-14: generated
+BG confirm-4-15: generated
+BG confirm-4-16: generated
+BG confirm-4-18: generated
+BG confirm-4-19: generated
+BG confirm-4-20: generated
+BG confirm-4-21: generated
+BG confirm-4-22: generated
+BG confirm-4-23: generated
+BG confirm-4-24: generated
+BG confirm-4-25: generated
+BG confirm-4-26: generated
+BG confirm-4-27: generated
+BG confirm-4-28: generated
+BG confirm-4-29: generated
+BG confirm-4-30: generated
+BG confirm-4-33: generated
+BG confirm-4-34: generated
+BG confirm-4-35: generated
+BG confirm-4-36: generated
+BG confirm-4-37: generated
+2026-11-24T03:31:28Z finished bg-generate
+2026-11-24T03:32:13Z starting bg-score
+BG confirm-3-01: scored
+BG confirm-3-02: scored
+BG confirm-3-03: scored
+BG confirm-3-04: scored
+BG confirm-3-05: scored
+BG confirm-3-06: scored
+BG confirm-3-07: scored
+BG confirm-3-08: scored
+BG confirm-3-09: scored
+BG confirm-3-10: scored
+BG confirm-3-11: scored
+BG confirm-3-12: scored
+BG confirm-3-13: scored
+BG confirm-3-14: scored
+BG confirm-3-15: scored
+BG confirm-3-16: scored
+BG confirm-3-17: scored
+BG confirm-3-18: scored
+BG confirm-3-19: scored
+BG confirm-3-20: scored
+BG confirm-3-21: scored
+BG confirm-3-22: scored
+BG confirm-3-23: scored
+BG confirm-3-24: scored
+BG confirm-3-25: scored
+BG confirm-3-26: scored
+BG confirm-3-27: scored
+BG confirm-3-28: scored
+BG confirm-3-29: scored
+BG confirm-3-30: scored
+BG confirm-4-01: scored
+BG confirm-4-02: scored
+BG confirm-4-03: scored
+BG confirm-4-04: scored
+BG confirm-4-06: scored
+BG confirm-4-08: scored
+BG confirm-4-09: scored
+BG confirm-4-11: scored
+BG confirm-4-13: scored
+BG confirm-4-14: scored
+BG confirm-4-15: scored
+BG confirm-4-16: scored
+BG confirm-4-18: scored
+BG confirm-4-19: scored
+BG confirm-4-20: scored
+BG confirm-4-21: scored
+BG confirm-4-22: scored
+BG confirm-4-23: scored
+BG confirm-4-24: scored
+BG confirm-4-25: scored
+BG confirm-4-26: scored
+BG confirm-4-27: scored
+BG confirm-4-28: scored
+BG confirm-4-29: scored
+BG confirm-4-30: scored
+BG confirm-4-33: scored
+BG confirm-4-34: scored
+BG confirm-4-35: scored
+BG confirm-4-36: scored
+BG confirm-4-37: scored
+{
+  "molecules": 60,
+  "seeds_per_molecule": 10,
+  "inference": "descriptive; methods do not have equal total compute",
+  "means": {
+    "bg": {
+      "js": 0.4499880627138379,
+      "state_mae": 0.09850040681583491
+    },
+    "multiscale": {
+      "js": 0.37124348605949287,
+      "state_mae": 0.09214243637629899
+    }
+  },
+  "comparisons": {
+    "js": {
+      "stratified_mean_multiscale_minus_bg": -0.07874457665434512,
+      "descriptive_bootstrap_ci95": [
+        -0.10130007310055088,
+        -0.057013907683585434
+      ],
+      "molecules_improved": 50
+    },
+    "state_mae": {
+      "stratified_mean_multiscale_minus_bg": -0.00635797043953597,
+      "descriptive_bootstrap_ci95": [
+        -0.019724173086076505,
+        0.008204791115183966
+      ],
+      "molecules_improved": 40
+    }
+  },
+  "cost": {
+    "bg_energy_calls_per_seed": 32,
+    "bg_model_forwards_per_batch": "20 * (1 + rotors)",
+    "bg_median_generation_seconds": 1.469401833601296,
+    "multiscale_target_evaluations_per_seed": 672,
+    "multiscale_initialization_model_forwards_per_batch": 20,
+    "multiscale_median_correction_seconds": 0.07602362148463726,
+    "timing_note": "different GPU and CPU stages; timings are descriptive"
+  }
+}
+2026-11-24T03:32:41Z finished bg-score
+2026-11-24T03:35:24Z starting table1
+Table 1 holdout: 2/100 rows
+Table 1 holdout: 5/100 rows
+Table 1 holdout: 7/100 rows
+Table 1 holdout: 9/100 rows
+Table 1 holdout: 12/100 rows
+Table 1 holdout: 15/100 rows

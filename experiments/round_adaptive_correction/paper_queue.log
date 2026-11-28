@@ -1,0 +1,318 @@
+2026-11-22T10:36:40Z starting table1
+Could not find platform independent libraries <prefix>
+Could not find platform dependent libraries <exec_prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Python path configuration:
+  PYTHONHOME = (not set)
+  PYTHONPATH = (not set)
+  program name = '/home/jovyan/bishe/.envs/td-debug/bin/python'
+  isolated = 0
+  environment = 1
+  user site = 1
+  import site = 1
+  sys._base_executable = '/home/jovyan/bishe/.envs/td-debug/bin/python'
+  sys.base_prefix = '/opt/conda'
+  sys.base_exec_prefix = '/opt/conda'
+  sys.platlibdir = 'lib'
+  sys.executable = '/home/jovyan/bishe/.envs/td-debug/bin/python'
+  sys.prefix = '/opt/conda'
+  sys.exec_prefix = '/opt/conda'
+  sys.path = [
+    '/opt/conda/lib/python310.zip',
+    '/opt/conda/lib/python3.10',
+    '/opt/conda/lib/lib-dynload',
+  ]
+Fatal Python error: init_fs_encoding: failed to get the Python codec of the filesystem encoding
+Python runtime state: core initialized
+ModuleNotFoundError: No module named 'encodings'
+
+Current thread 0x00007dc95b760c40 (most recent call first):
+  <no Python frame>
+Using CPU Python: /home/jovyan/bishe/.envs/td-debug/bin/python
+Using GPU Python: /home/jovyan/bishe/.envs/td-cuda/bin/python
+2026-11-22T10:49:29Z starting check
+NVIDIA H200
+2026-11-22T10:49:34Z finished check
+Using CPU Python: /opt/venv/bin/python
+Using GPU Python: /opt/venv/bin/python
+2026-11-22T11:01:39Z starting check
+NVIDIA H200
+2026-11-22T11:01:41Z finished check
+2026-11-22T11:01:41Z starting table1
+0001-0020: 20/1000
+0021-0040: 40/1000
+0041-0060: 60/1000
+0061-0080: 80/1000
+0081-0100: 100/1000
+0101-0120: 120/1000
+0121-0140: 140/1000
+0141-0160: 160/1000
+0161-0180: 180/1000
+0181-0200: 200/1000
+0201-0220: 220/1000
+0221-0240: 240/1000
+0241-0260: 260/1000
+0261-0280: 280/1000
+0281-0300: 300/1000
+0301-0320: 320/1000
+0321-0340: 340/1000
+0341-0360: 360/1000
+0361-0380: 380/1000
+0381-0400: 400/1000
+0401-0420: 420/1000
+0421-0440: 440/1000
+0441-0460: 460/1000
+0461-0480: 480/1000
+0481-0500: 500/1000
+0501-0520: 520/1000
+0521-0540: 540/1000
+0541-0560: 560/1000
+0561-0580: 580/1000
+0581-0600: 600/1000
+0601-0620: 620/1000
+0621-0640: 640/1000
+0641-0660: 660/1000
+0661-0680: 680/1000
+0681-0700: 700/1000
+0701-0720: 720/1000
+0721-0740: 740/1000
+0741-0760: 760/1000
+0761-0780: 780/1000
+0781-0800: 800/1000
+0801-0820: 820/1000
+0821-0840: 840/1000
+0841-0860: 860/1000
+0861-0880: 880/1000
+0881-0900: 900/1000
+0901-0920: 920/1000
+0921-0940: 940/1000
+0941-0960: 960/1000
+0961-0980: 980/1000
+0981-1000: 1000/1000
+{
+  "rows_processed": 1000,
+  "status_counts": {
+    "ensemble_difference": 918,
+    "model_failure": 1,
+    "no_eligible_reference": 68,
+    "gaussian_two_conformers": 13
+  },
+  "energy_evaluations": 4284546,
+  "proposals_per_chain": 20,
+  "coverage_threshold_angstrom": 0.75,
+  "metrics": {
+    "recall_coverage": {
+      "paired_molecules": 932,
+      "baseline_mean": 72.25800939858354,
+      "corrected_mean": 62.2152571622574,
+      "baseline_median": 80.06410256410257,
+      "corrected_median": 66.66666666666666,
+      "mean_difference": -10.042752236326141,
+      "ci95": [
+        -11.094818717383207,
+        -8.984349854945433
+      ]
+    },
+    "recall_amr": {
+      "paired_molecules": 931,
+      "baseline_mean": 0.5833920641034159,
+      "corrected_mean": 0.69073878456472,
+      "baseline_median": 0.5653515329542326,
+      "corrected_median": 0.6564503268694868,
+      "mean_difference": 0.10734672046130414,
+      "ci95": [
+        0.09940971423672697,
+        0.11555016385186044
+      ]
+    },
+    "precision_coverage": {
+      "paired_molecules": 932,
+      "baseline_mean": 55.26353196385424,
+      "corrected_mean": 44.17071086466978,
+      "baseline_median": 57.692307692307686,
+      "corrected_median": 37.5,
+      "mean_difference": -11.09282109918445,
+      "ci95": [
+        -11.980071648279523,
+        -10.195059093682671
+      ]
+    },
+    "precision_amr": {
+      "paired_molecules": 931,
+      "baseline_mean": 0.7797618048326549,
+      "corrected_mean": 0.9230224612495691,
+      "baseline_median": 0.7338461985049944,
+      "corrected_median": 0.8526466558232018,
+      "mean_difference": 0.14326065641691405,
+      "ci95": [
+        0.13007957040960516,
+        0.15754198362955676
+      ]
+    }
+  }
+}
+2026-11-22T12:37:28Z finished table1
+2026-11-22T12:37:28Z starting ais
+Resuming with 243/453 saved molecules
+250/453 molecules
+275/453 molecules
+300/453 molecules
+325/453 molecules
+350/453 molecules
+375/453 molecules
+400/453 molecules
+425/453 molecules
+450/453 molecules
+{'temperature_K': 300, 'ais_steps': 20, 'samples_per_molecule': 32, 'molecule_count': 453, 'cached_energy_calls_per_molecule': 672, 'seed': 20261122, 'gaussian_standard_deviation': (0.25, 0.3, 0.5, 0.75, 1.0, 1.5, 2.0), 'median_importance_ess': [1.1881933224493781, 1.2869096654665884, 1.178650008668361, 1.3140988728579306, 1.2821337364999421, 1.2339888068554261, 1.1872990631970741], 'best_standard_deviation': 0.75, 'best_median_importance_ess': 1.3140988728579306, 'paper_median_importance_ess': 1.3}
+2026-11-22T12:39:00Z finished ais
+2026-11-22T12:39:00Z starting reference
+molecule-01 reference converged: False
+molecule-02 reference converged: True
+molecule-03 reference converged: True
+molecule-04 reference converged: True
+molecule-05 reference converged: True
+molecule-06 reference converged: True
+molecule-07 4 rotors: integrating
+2^18: between=[0.06491 0.05193], refinement=[0.05632 0.01692]
+2^19: between=[0.04806 0.01901], refinement=[0.02848 0.01173]
+2^20: between=[0.02831 0.00753], refinement=[0.01513 0.0016 ]
+molecule-07 reference converged: True
+molecule-08 4 rotors: integrating
+2^18: between=[0.04095 0.01796], refinement=[0.03941 0.00282]
+2^19: between=[0.03009 0.01817], refinement=[0.01914 0.00582]
+2^20: between=[0.01672 0.00844], refinement=[0.01149 0.00333]
+molecule-08 reference converged: True
+molecule-09 4 rotors: integrating
+2^16: between=[0.10667 0.03411], refinement=[inf inf]
+2^17: between=[0.08466 0.02586], refinement=[0.03918 0.01606]
+2^18: between=[0.0456  0.01538], refinement=[0.03735 0.00941]
+2^19: between=[0.02995 0.00658], refinement=[0.0216  0.00527]
+molecule-09 reference converged: True
+molecule-10 4 rotors: integrating
+2^16: between=[0.37556 0.13316], refinement=[inf inf]
+2^17: between=[0.17509 0.07242], refinement=[0.09273 0.01751]
+2^18: between=[0.1278 0.0326], refinement=[0.09004 0.02282]
+2^19: between=[0.10787 0.01848], refinement=[0.0397  0.00551]
+2^20: between=[0.05565 0.00958], refinement=[0.03989 0.0068 ]
+2^21: between=[0.03455 0.00596], refinement=[0.01818 0.00368]
+2^22: between=[0.01792 0.00149], refinement=[0.01913 0.00104]
+molecule-10 reference converged: True
+molecule-11 4 rotors: integrating
+2^16: between=[0.16114 0.03527], refinement=[inf inf]
+2^17: between=[0.14046 0.03675], refinement=[0.07389 0.05031]
+2^18: between=[0.08869 0.01513], refinement=[0.05252 0.01173]
+2^19: between=[0.04386 0.02382], refinement=[0.02441 0.00605]
+2^20: between=[0.03382 0.00841], refinement=[0.01409 0.00115]
+2^21: between=[0.03294 0.00651], refinement=[0.01154 0.00252]
+2^22: between=[0.00806 0.00254], refinement=[0.01129 0.0018 ]
+molecule-11 reference converged: True
+molecule-12 4 rotors: integrating
+2^16: between=[0.15633 0.03131], refinement=[inf inf]
+2^17: between=[0.08039 0.02331], refinement=[0.05004 0.00314]
+2^18: between=[0.04816 0.0269 ], refinement=[0.04683 0.00801]
+2^19: between=[0.03596 0.00964], refinement=[0.01279 0.00132]
+2^20: between=[0.02542 0.004  ], refinement=[0.01193 0.00437]
+molecule-12 reference converged: True
+2026-11-22T13:11:22Z finished reference
+2026-11-22T13:11:22Z starting bg-panel
+molecule-01: 10 decoded seeds
+molecule-02: 10 decoded seeds
+molecule-03: 10 decoded seeds
+molecule-04: 10 decoded seeds
+molecule-05: 10 decoded seeds
+molecule-06: 10 decoded seeds
+molecule-07: 10 decoded seeds
+molecule-08: 10 decoded seeds
+molecule-09: 10 decoded seeds
+molecule-10: 10 decoded seeds
+molecule-11: 10 decoded seeds
+molecule-12: 10 decoded seeds
+2026-11-22T13:14:44Z finished bg-panel
+2026-11-22T13:14:44Z starting compare
+molecule-02 evaluated
+molecule-03 evaluated
+molecule-04 evaluated
+molecule-05 evaluated
+molecule-06 evaluated
+molecule-07 evaluated
+molecule-08 evaluated
+molecule-09 evaluated
+molecule-10 evaluated
+molecule-11 evaluated
+molecule-12 evaluated
+2026-11-22T13:15:37Z finished compare
+2026-11-22T13:15:37Z starting compare-bg
+Traceback (most recent call last):
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 269, in <module>
+    main()
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 252, in main
+    compare_bg()
+  File "/home/jovyan/bishe/experiments/round_adaptive_correction/paper_table4/compare.py", line 224, in compare_bg
+    np.testing.assert_allclose(geometry.rotate(torsions), arrays["positions"], atol=2e-4, rtol=0)
+  File "/opt/venv/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/usr/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/opt/venv/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=0.0002
+
+Mismatched elements: 2176 / 2880 (75.6%)
+Max absolute difference: 0.67140358
+Max relative difference: 58.41881167
+ x: array([[[ 3.210448e+00,  1.992823e+00,  9.353988e-01],
+        [ 3.335854e+00,  5.916335e-01,  4.420369e-01],
+        [ 4.576560e+00, -3.176342e-02,  4.083895e-01],...
+ y: array([[[ 3.265191,  2.120613,  0.450207],
+        [ 3.361723,  0.652024,  0.212752],
+        [ 4.600461,  0.024031,  0.196559],...
+Using CPU Python: /home/jovyan/bishe/.envs/td-debug/bin/python
+Using GPU Python: /home/jovyan/bishe/.envs/td-cuda/bin/python
+2026-11-23T02:11:29Z starting bg-full
+molecule-01: 10 decoded seeds
+molecule-02: 10 decoded seeds
+molecule-03: 10 decoded seeds
+molecule-04: 10 decoded seeds
+molecule-05: 10 decoded seeds
+molecule-06: 10 decoded seeds
+molecule-07: 10 decoded seeds
+molecule-08: 10 decoded seeds
+molecule-09: 10 decoded seeds
+molecule-10: 10 decoded seeds
+molecule-11: 10 decoded seeds
+molecule-12: 10 decoded seeds
+25/453 molecules
+50/453 molecules
+75/453 molecules
+100/453 molecules
+125/453 molecules
+150/453 molecules
+175/453 molecules
+200/453 molecules
+225/453 molecules
+250/453 molecules
+275/453 molecules
+300/453 molecules
+325/453 molecules
+350/453 molecules
+375/453 molecules
+400/453 molecules
+425/453 molecules
+450/453 molecules
+453/453 molecules
+Median ESS 4.333253, paper 4.68
+2026-11-23T02:24:11Z finished bg-full
+[HAMI-core Msg(1001:138314123166784:libvgpu.c:837)]: Initializing.....
+[HAMI-core Warn(1001:138314123166784:multiprocess_memory_limit.c:501)]: Lock shrreg timeout, try fix (1001:912)
+[HAMI-core Warn(1001:138314123166784:multiprocess_memory_limit.c:505)]: Owner proc dead (912), try fix
+[HAMI-core Msg(1001:138314123166784:libvgpu.c:853)]: Initialized
+[HAMI-core Msg(1001:138314123166784:multiprocess_memory_limit.c:459)]: Calling exit handler 1001
+Using CPU Python: /opt/venv/bin/python
+Using GPU Python: /opt/venv/bin/python
+2026-11-28T06:04:53Z starting check
+[HAMI-core Msg(1007:138085777536064:libvgpu.c:837)]: Initializing.....
+[HAMI-core Msg(1007:138085777536064:libvgpu.c:853)]: Initialized
+NVIDIA H200
+[HAMI-core Msg(1007:138085777536064:multiprocess_memory_limit.c:459)]: Calling exit handler 1007
+2026-11-28T06:04:55Z finished check

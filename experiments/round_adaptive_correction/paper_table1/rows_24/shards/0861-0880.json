@@ -1,0 +1,23 @@
+[
+  {
+    "csv_row": 863,
+    "smiles": "O=C(Cn1cc2c(n1)CCCC2)N1CCc2ccccc21",
+    "status": "undefined_torsion_coordinates",
+    "generated": 22,
+    "references": 11,
+    "energy_evaluations": 0,
+    "acceptance": null,
+    "baseline": {
+      "recall_coverage": 0.8181818181818182,
+      "recall_amr": 0.4693623922882967,
+      "precision_coverage": 0.6818181818181818,
+      "precision_amr": 0.6391742590603849
+    },
+    "corrected": {
+      "recall_coverage": 0.8181818181818182,
+      "recall_amr": 0.4693623922882967,
+      "precision_coverage": 0.6818181818181818,
+      "precision_amr": 0.6391742590603849
+    }
+  }
+]

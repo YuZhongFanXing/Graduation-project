@@ -1,0 +1,101 @@
+{
+  "csv_row": 125,
+  "smiles": "CCC(=O)Oc1ccc2c(C)cc(=O)oc2c1C(=O)c1ccccc1",
+  "generated": 60,
+  "baseline": {
+    "recall_coverage": 1.0,
+    "recall_amr": 0.43738729565006995,
+    "precision_coverage": 0.9666666666666667,
+    "precision_amr": 0.4850970612360979
+  },
+  "methods": {
+    "difference": {
+      "metrics": {
+        "recall_coverage": 1.0,
+        "recall_amr": 0.45407059004586026,
+        "precision_coverage": 0.8833333333333333,
+        "precision_amr": 0.5516511460024165
+      },
+      "target_evaluations": 1260,
+      "moves": {
+        "accepted": {
+          "global": 0,
+          "gaussian": 63,
+          "difference": 67
+        },
+        "attempted": {
+          "global": 0,
+          "gaussian": 594,
+          "difference": 606
+        }
+      },
+      "correction_seconds": 0.1046823039650917
+    },
+    "atlas_p50_s30_b2": {
+      "metrics": {
+        "recall_coverage": 1.0,
+        "recall_amr": 0.48868904156208165,
+        "precision_coverage": 0.9666666666666667,
+        "precision_amr": 0.5349281804898146
+      },
+      "target_evaluations": 1260,
+      "moves": {
+        "accepted": {
+          "global": 51,
+          "gaussian": 40,
+          "difference": 35
+        },
+        "attempted": {
+          "global": 589,
+          "gaussian": 313,
+          "difference": 298
+        }
+      },
+      "correction_seconds": 0.13517572730779648
+    },
+    "atlas_p50_s15_b2": {
+      "metrics": {
+        "recall_coverage": 1.0,
+        "recall_amr": 0.4734809954211083,
+        "precision_coverage": 0.95,
+        "precision_amr": 0.5329089728556631
+      },
+      "target_evaluations": 1260,
+      "moves": {
+        "accepted": {
+          "global": 42,
+          "gaussian": 31,
+          "difference": 32
+        },
+        "attempted": {
+          "global": 594,
+          "gaussian": 310,
+          "difference": 296
+        }
+      },
+      "correction_seconds": 0.13442751951515675
+    },
+    "multiscale_p50_n75": {
+      "metrics": {
+        "recall_coverage": 1.0,
+        "recall_amr": 0.456284392547418,
+        "precision_coverage": 0.9666666666666667,
+        "precision_amr": 0.5150703646729061
+      },
+      "target_evaluations": 1260,
+      "moves": {
+        "accepted": {
+          "global": 61,
+          "gaussian": 26,
+          "difference": 30
+        },
+        "attempted": {
+          "global": 620,
+          "gaussian": 272,
+          "difference": 308
+        }
+      },
+      "correction_seconds": 0.13786271214485168
+    }
+  }
+}

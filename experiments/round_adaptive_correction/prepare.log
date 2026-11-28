@@ -1,0 +1,25 @@
+d4-row0097 CC1(C)CC(=O)N(c2ccc(C#N)cc2)C(=O)C1
+d3-row0098 C[C@]1(C)CC(=O)c2c(nc3[nH]c(=O)[nH]c(=O)c3c2-c2ccc(Br)cc2)C1
+d2-row0530 COc1ccc2c(c1)S(=O)(=O)c1ccccc1N2
+2^16: between=[1.06e-03 1.00e-05], refinement=[inf inf]
+2^16: between=[0.21552 0.01443], refinement=[inf inf]
+2^16: between=[0.01261 0.00089], refinement=[inf inf]
+2^17: between=[7.3e-04 1.0e-05], refinement=[0.00048 0.     ]
+d2-row0570 CSc1nc2c(ccc3ccccc32)o1
+2^17: between=[0.20751 0.01797], refinement=[0.01663 0.00585]
+2^16: between=[5.3e-04 1.0e-05], refinement=[inf inf]
+2^17: between=[0.0113  0.00092], refinement=[0.00248 0.00017]
+d3-row0118 C[C@@H]1Cc2ccccc2N1Cc1nc2cc(Cl)ccc2c(=O)[nH]1
+2^17: between=[0.00043 0.     ], refinement=[0.00035 0.     ]
+Prepared 2 dimension-2 references, exclusions: []
+2^18: between=[0.03086 0.00194], refinement=[0.06376 0.00549]
+2^16: between=[0.03302 0.01141], refinement=[inf inf]
+2^17: between=[0.01951 0.00674], refinement=[0.01877 0.00068]
+Prepared 2 dimension-3 references, exclusions: []
+2^19: between=[0.01147 0.00234], refinement=[0.01021 0.00082]
+d4-row0102 C[C@]1(C)CSC(Nc2ccc(F)c(Cl)c2)=N1
+2^16: between=[0.11865 0.04261], refinement=[inf inf]
+2^17: between=[0.13228 0.04289], refinement=[0.01693 0.01327]
+2^18: between=[0.02876 0.01264], refinement=[0.05371 0.01563]
+2^19: between=[0.01784 0.00498], refinement=[0.01   0.0018]
+Prepared 2 dimension-4 references, exclusions: []
